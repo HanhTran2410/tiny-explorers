@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { FamilyPerson } from '../art/Family';
 import { FoodIcon } from '../art/Food';
+import { SchoolIcon } from '../art/School';
 import { WeatherIcon } from '../art/Weather';
 import { Ball, BALL_COLORS, Teddy } from '../art/Home';
 import { Apple, Balloon, Eye, Flower, Shape } from '../art/Shapes';
@@ -42,6 +43,9 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
     case 'umbrella':
     case 'boot':
       return <WeatherIcon kind={kind} />;
+    case 'pencil':
+    case 'book':
+      return <SchoolIcon kind={kind} />;
     case 'family':
       return <FamilyPerson who={FAMILY_COUNT[n % FAMILY_COUNT.length]} />;
     default:

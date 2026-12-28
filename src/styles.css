@@ -340,10 +340,22 @@ button {
 }
 .album {
   display: flex;
-  justify-content: center;
+  justify-content: safe center;
   gap: 12px;
   min-height: 12vmin;
   align-items: center;
+  /* many stickers: the shelf scrolls sideways instead of overflowing */
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 6px 4vw;
+  margin-left: 18vw;
+  margin-right: 8vw;
+}
+.album::-webkit-scrollbar {
+  display: none;
+}
+.album .sticker {
+  flex-shrink: 0;
 }
 .album-empty {
   font-size: 7vmin;
@@ -648,6 +660,14 @@ button {
 .match .card .shape {
   width: 85%;
   height: 85%;
+}
+/* a row of 4 plus the slot must fit the iPad width */
+.match-row.seq {
+  gap: 2.5vw;
+}
+.match-row.seq .card {
+  width: 16vmin;
+  height: 16vmin;
 }
 .plus {
   font-size: 8vmin;

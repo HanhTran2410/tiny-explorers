@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.28-9",
+  "contentVersion": "2026.12.28-10",
   "units": [
     {
       "id": "L1-body-u01",
@@ -77,13 +77,24 @@
       },
       "path": "content/L1/clothes-weather/u01/unit.json",
       "sticker": "weather"
+    },
+    {
+      "id": "L1-school-u01",
+      "level": 1,
+      "world": "at-school",
+      "title": {
+        "en": "At School",
+        "vi": "Ở trường"
+      },
+      "path": "content/L1/at-school/u01/unit.json",
+      "sticker": "school"
     }
   ],
   "comingSoon": [
     {
       "title": {
-        "en": "At School",
-        "vi": "Ở trường"
+        "en": "Animals",
+        "vi": "Các con vật"
       }
     }
   ]

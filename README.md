@@ -1,7 +1,7 @@
 # Tiny Explorers – MVP 1
 
 App học tiếng Anh + toán tư duy cho bé 3–5 tuổi, chạy trên iPad dạng PWA (thêm vào Màn hình chính), không cần tài khoản.
-Hiện có 7 bài Level 1. Thế giới Me & My Body: **"I Can Move!"** (bài mẫu trong spec v0.3), **"My Face"** (mũi, miệng; see/hear/smell/eat; đếm táo, hoa; hình trái tim) và **"I Am Happy"** (happy/sad/angry/sleepy; đếm trái tim, bóng bay; ngôi sao). Thế giới My Family: **"My Family"** (mom, dad, grandma, grandpa, baby brother; to/nhỏ; đếm người). Thế giới My Home: **"My Home"** (house, bed, table, teddy bear, ball; màu đỏ/xanh/vàng; trên/dưới; tìm màu khác). Thế giới Yummy Food: **"Yummy Food"** (apple, banana, orange, watermelon, milk; I like / I drink; màu của trái cây; đĩa nào nhiều hơn). Thế giới Clothes & Weather: **"It Is Sunny"** (sunny/rainy/snowy; hat, umbrella, boots, coat; suy luận trời nào cần gì). Bài sau mở khi bé học xong bài trước (phụ huynh có thể mở khoá tất cả).
+Hiện có 8 bài Level 1. Thế giới Me & My Body: **"I Can Move!"** (bài mẫu trong spec v0.3), **"My Face"** (mũi, miệng; see/hear/smell/eat; đếm táo, hoa; hình trái tim) và **"I Am Happy"** (happy/sad/angry/sleepy; đếm trái tim, bóng bay; ngôi sao). Thế giới My Family: **"My Family"** (mom, dad, grandma, grandpa, baby brother; to/nhỏ; đếm người). Thế giới My Home: **"My Home"** (house, bed, table, teddy bear, ball; màu đỏ/xanh/vàng; trên/dưới; tìm màu khác). Thế giới Yummy Food: **"Yummy Food"** (apple, banana, orange, watermelon, milk; I like / I drink; màu của trái cây; đĩa nào nhiều hơn). Thế giới Clothes & Weather: **"It Is Sunny"** (sunny/rainy/snowy; hat, umbrella, boots, coat; suy luận trời nào cần gì). Thế giới At School: **"At School"** (school, bag, book, pencil, crayons; muốn đọc/vẽ thì cần gì; quy luật tiếp theo là gì). Bài sau mở khi bé học xong bài trước (phụ huynh có thể mở khoá tất cả).
 
 ## Link cho iPad
 
@@ -44,7 +44,8 @@ lưu một bản sao tiến độ (`progress_backup` trong IndexedDB).
 | `public/content/L1/my-home/u01/unit.json` | Bài "My Home" (schema v1) |
 | `public/content/L1/yummy-food/u01/unit.json` | Bài "Yummy Food" (schema v1) |
 | `public/content/L1/clothes-weather/u01/unit.json` | Bài "It Is Sunny" (schema v1) |
-| `src/art/Family.tsx`, `src/art/Home.tsx`, `src/art/Food.tsx`, `src/art/Weather.tsx`, `src/art/Picture.tsx` | Gia đình Momo, đồ vật trong nhà, đồ ăn, thời tiết và quần áo; `Picture` vẽ mọi tranh của bài theo id |
+| `public/content/L1/at-school/u01/unit.json` | Bài "At School" (schema v1) |
+| `src/art/Family.tsx`, `src/art/Home.tsx`, `src/art/Food.tsx`, `src/art/Weather.tsx`, `src/art/School.tsx`, `src/art/Picture.tsx` | Gia đình Momo, đồ vật trong nhà, đồ ăn, thời tiết và quần áo, đồ dùng học tập; `Picture` vẽ mọi tranh của bài theo id |
 | `src/content.ts` | Kiểu dữ liệu schema v1 và hàm tải bài |
 | `src/speech.ts` | Giọng đọc theo quy tắc EN/VI, hiệu ứng âm thanh, mở khoá âm thanh iPad |
 | `src/state.tsx`, `src/db.ts` | Cài đặt + tiến độ trong IndexedDB, `progressVersion` |

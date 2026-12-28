@@ -29,12 +29,13 @@ export type FoodPicId =
   | 'plate-apple-3'
   | 'plate-banana-1'
   | 'plate-banana-3';
+export type SchoolPicId = 'school' | 'bag' | 'book' | 'pencil' | 'crayons';
 export type WeatherPicId = 'sunny' | 'rainy' | 'snowy' | 'hat' | 'umbrella' | 'boots' | 'coat';
-export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId;
+export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId;
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
 export type ShapeItem = { id: string; shape: ShapeKind; color: string; size?: 'big' | 'small' };
-export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy' | 'orange' | 'banana' | 'umbrella' | 'boot';
+export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy' | 'orange' | 'banana' | 'umbrella' | 'boot' | 'pencil' | 'book';
 
 type Base = { id: string; skill: string };
 
@@ -65,7 +66,11 @@ export type CountTapActivity = Base & {
 export type PatternActivity = Base & {
   type: 'pattern';
   instruction: Say;
-  items: { target: ShapeItem; options: ShapeItem[]; answerId: string; conclusion: Say }[];
+  /**
+   * target: match the same shape ("target = ?").
+   * row: what comes next ("red, blue, red, blue, ?"); the slot follows the row.
+   */
+  items: { target?: ShapeItem; row?: ShapeItem[]; options: ShapeItem[]; answerId: string; conclusion: Say }[];
 };
 export type OddOneOutActivity = Base & {
   type: 'odd_one_out';

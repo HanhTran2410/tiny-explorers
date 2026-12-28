@@ -9,6 +9,7 @@ const STICKERS: Record<string, { pic: Pic; bg: string }> = {
   'my-home': { pic: 'house', bg: '#fff0c2' },
   'yummy-food': { pic: 'eat', bg: '#ffe0e0' },
   'weather': { pic: 'rainy', bg: '#d3dde8' },
+  'school': { pic: 'school', bg: '#dff1ff' },
 };
 
 export function StickerBadge({ id, className = '' }: { id: string; className?: string }) {

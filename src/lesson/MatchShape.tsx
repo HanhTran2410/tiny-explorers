@@ -9,7 +9,7 @@ const DRAG_THRESHOLD_PX = 10;
 type Drag = { id: string; el: HTMLElement; x0: number; y0: number; moved: boolean };
 
 /**
- * Pattern level 1: put the matching shape in the empty slot.
+ * Pattern: put the matching shape in the empty slot, or the shape that comes next in a row.
  * Works by dragging or by tap-to-place (tap a shape, then tap the slot),
  * because many 3-year-olds lift the finger mid-drag.
  */
@@ -106,11 +106,21 @@ export function MatchShape({ act, onDone }: ActivityProps<PatternActivity>) {
 
   return (
     <div className="match">
-      <div className="match-row">
-        <div className="card target">
-          <Shape shape={item.target.shape} color={item.target.color} />
-        </div>
-        <span className="plus">=</span>
+      <div className={`match-row${item.row ? ' seq' : ''}`}>
+        {item.row ? (
+          item.row.map((r, k) => (
+            <div key={`${index}-row-${k}`} className="card target">
+              <Shape shape={r.shape} color={r.color} />
+            </div>
+          ))
+        ) : item.target ? (
+          <>
+            <div className="card target">
+              <Shape shape={item.target.shape} color={item.target.color} />
+            </div>
+            <span className="plus">=</span>
+          </>
+        ) : null}
         <div
           ref={slotRef}
           className={`card slot${selected ? ' ready' : ''}${placed ? ' right' : ''}`}
@@ -137,6 +147,7 @@ export function MatchShape({ act, onDone }: ActivityProps<PatternActivity>) {
               onPointerMove={onMove}
               onPointerUp={onUp}
               onPointerCancel={onUp}
+              data-id={o.id}
               aria-label={o.shape}
             >
               <Shape shape={o.shape} color={o.color} />
