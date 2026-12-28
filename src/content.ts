@@ -19,11 +19,21 @@ export type HomePicId =
   | 'ball-under-bed'
   | 'teddy-on-table'
   | 'teddy-under-table';
-export type Pic = Pose | FamilyMember | 'family' | HomePicId;
+export type FoodPicId =
+  | 'apple'
+  | 'banana'
+  | 'orange'
+  | 'watermelon'
+  | 'milk'
+  | 'plate-apple-1'
+  | 'plate-apple-3'
+  | 'plate-banana-1'
+  | 'plate-banana-3';
+export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId;
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
 export type ShapeItem = { id: string; shape: ShapeKind; color: string; size?: 'big' | 'small' };
-export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy';
+export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy' | 'orange' | 'banana';
 
 type Base = { id: string; skill: string };
 

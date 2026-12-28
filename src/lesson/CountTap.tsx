@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { FamilyPerson } from '../art/Family';
+import { FoodIcon } from '../art/Food';
 import { Ball, BALL_COLORS, Teddy } from '../art/Home';
 import { Apple, Balloon, Eye, Flower, Shape } from '../art/Shapes';
 import type { CountObject, CountTapActivity } from '../content';
@@ -34,6 +35,9 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
           <Teddy x={60} y={154} s={1} />
         </svg>
       );
+    case 'orange':
+    case 'banana':
+      return <FoodIcon kind={kind} />;
     case 'family':
       return <FamilyPerson who={FAMILY_COUNT[n % FAMILY_COUNT.length]} />;
     default:

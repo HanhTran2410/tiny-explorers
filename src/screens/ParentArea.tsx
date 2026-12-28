@@ -20,6 +20,8 @@ const SKILL_NAMES: Record<string, string> = {
   'vocab:colors': 'Màu sắc',
   'math:position': 'Trên và dưới',
   'math:color-sort': 'Tìm màu khác nhóm',
+  'vocab:food': 'Từ vựng đồ ăn',
+  'math:more': 'Nhiều hơn',
   speaking: 'Nói theo',
   'math:count-3': 'Đếm đến 3',
   'math:match-shape': 'Ghép hình giống nhau',

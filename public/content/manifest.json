@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.28-7",
+  "contentVersion": "2026.12.28-8",
   "units": [
     {
       "id": "L1-body-u01",
@@ -55,13 +55,24 @@
       },
       "path": "content/L1/my-home/u01/unit.json",
       "sticker": "my-home"
+    },
+    {
+      "id": "L1-food-u01",
+      "level": 1,
+      "world": "yummy-food",
+      "title": {
+        "en": "Yummy Food",
+        "vi": "Món ngon"
+      },
+      "path": "content/L1/yummy-food/u01/unit.json",
+      "sticker": "yummy-food"
     }
   ],
   "comingSoon": [
     {
       "title": {
-        "en": "Yummy Food",
-        "vi": "Món ngon"
+        "en": "It Is Sunny",
+        "vi": "Trời nắng rồi"
       }
     }
   ]
