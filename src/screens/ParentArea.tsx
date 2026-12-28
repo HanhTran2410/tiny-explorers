@@ -14,6 +14,8 @@ const SKILL_NAMES: Record<string, string> = {
   listening: 'Nghe hiểu câu',
   'vocab:body': 'Từ vựng cơ thể',
   'vocab:face': 'Từ vựng khuôn mặt',
+  'vocab:family': 'Từ vựng gia đình',
+  'math:big-small': 'To và nhỏ',
   speaking: 'Nói theo',
   'math:count-3': 'Đếm đến 3',
   'math:match-shape': 'Ghép hình giống nhau',

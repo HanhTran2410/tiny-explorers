@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import { Momo } from '../art/Momo';
+import { Picture } from '../art/Picture';
 import type { StoryActivity } from '../content';
 import { say, sfx, stopSpeech } from '../speech';
 import { useReplay, type ActivityProps } from './kit';
@@ -36,7 +36,7 @@ export function Story({ act, onDone }: ActivityProps<StoryActivity>) {
   return (
     <div className="story">
       <div className="story-stage" onPointerDown={() => void play()}>
-        <Momo pose={p.pose} highlight={p.highlight ?? null} className="momo-xl" />
+        <Picture pic={p.pose} highlight={p.highlight ?? null} className="momo-xl" />
       </div>
       <div className="story-text" aria-live="polite">
         {p.text.en.split(/\s+/).map((w, i) => (

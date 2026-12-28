@@ -1,17 +1,18 @@
-import { Momo } from '../art/Momo';
-import type { Pose } from '../content';
+import { Picture } from '../art/Picture';
+import type { Pic } from '../content';
 
-const STICKERS: Record<string, { pose: Pose; bg: string }> = {
-  'momo-jump': { pose: 'jump', bg: '#ffe28a' },
-  'momo-smell': { pose: 'smell', bg: '#d6f0d0' },
-  'momo-happy': { pose: 'clap', bg: '#ffd6e4' },
+const STICKERS: Record<string, { pic: Pic; bg: string }> = {
+  'momo-jump': { pic: 'jump', bg: '#ffe28a' },
+  'momo-smell': { pic: 'smell', bg: '#d6f0d0' },
+  'momo-happy': { pic: 'clap', bg: '#ffd6e4' },
+  'my-family': { pic: 'family', bg: '#d8ecff' },
 };
 
 export function StickerBadge({ id, className = '' }: { id: string; className?: string }) {
-  const s = STICKERS[id] ?? { pose: 'happy' as Pose, bg: '#d8ecff' };
+  const s = STICKERS[id] ?? { pic: 'happy' as Pic, bg: '#d8ecff' };
   return (
     <div className={`sticker ${className}`} style={{ background: s.bg }}>
-      <Momo pose={s.pose} />
+      <Picture pic={s.pic} />
     </div>
   );
 }

@@ -264,25 +264,36 @@ button {
 /* ---------- home ---------- */
 
 .home .map {
-  position: relative;
   flex: 1;
   display: flex;
   align-items: center;
-  justify-content: space-around;
-  padding: 0 4vw 0 22vw;
+  margin-left: 22vw;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
 }
-.home .path {
+.home .map::-webkit-scrollbar {
+  display: none;
+}
+/* lessons sit on a dotted trail that scrolls sideways as more lessons arrive */
+.home .track {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 5vw;
+  padding: 5vh 5vw 5vh 2vw;
+}
+.home .track::before {
+  content: '';
   position: absolute;
-  inset: 20% 2vw 20% 18vw;
-  width: auto;
-  height: 60%;
+  left: 10vmin;
+  right: 15vmin;
+  top: 50%;
+  border-top: 2vmin dotted #f3c79d;
 }
-.home .path path {
-  fill: none;
-  stroke: #f3c79d;
-  stroke-width: 18;
-  stroke-dasharray: 2 28;
-  stroke-linecap: round;
+.home .node {
+  flex-shrink: 0;
 }
 .node {
   position: relative;
@@ -350,6 +361,17 @@ button {
 .sticker .momo {
   height: 72%;
   margin-top: 6%;
+}
+.sticker .family-scene {
+  width: 94%;
+  height: auto;
+  margin-top: 0;
+}
+/* the family scene is wide: let the story stage give it the width, not the height */
+.story-stage .family-scene {
+  height: auto;
+  width: min(80vw, 900px);
+  max-height: min(62vh, 520px);
 }
 .sticker.small {
   width: 11vmin;
@@ -477,6 +499,17 @@ button {
 }
 .pick .card .momo {
   height: calc(min(30vw, 46vh) - 5vmin);
+}
+/* three cards (odd one out) must fit the iPad width */
+.pick:has(> .card:nth-child(3)) {
+  gap: 4vw;
+}
+.pick:has(> .card:nth-child(3)) .card {
+  width: min(26vw, 42vh);
+  height: min(26vw, 42vh);
+}
+.pick:has(> .card:nth-child(3)) .card .momo {
+  height: calc(min(26vw, 42vh) - 5vmin);
 }
 .pick .card .shape {
   width: 80%;

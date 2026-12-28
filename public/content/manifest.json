@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.28-5",
+  "contentVersion": "2026.12.28-6",
   "units": [
     {
       "id": "L1-body-u01",
@@ -33,13 +33,24 @@
       },
       "path": "content/L1/me-and-my-body/u03/unit.json",
       "sticker": "momo-happy"
+    },
+    {
+      "id": "L1-family-u01",
+      "level": 1,
+      "world": "my-family",
+      "title": {
+        "en": "My Family",
+        "vi": "Gia đình tớ"
+      },
+      "path": "content/L1/my-family/u01/unit.json",
+      "sticker": "my-family"
     }
   ],
   "comingSoon": [
     {
       "title": {
-        "en": "My Family",
-        "vi": "Gia đình tớ"
+        "en": "My Home",
+        "vi": "Nhà của tớ"
       }
     }
   ]

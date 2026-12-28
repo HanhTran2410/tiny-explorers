@@ -1,4 +1,4 @@
-import type { PointerEvent } from 'react';
+import type { PointerEvent, ReactNode } from 'react';
 import type { BodyPart, Pose } from '../content';
 
 type Pt = [number, number];
@@ -77,15 +77,27 @@ function armPath([sx, sy]: Pt, [hx, hy]: Pt, side: 1 | -1, ctrl?: Pt) {
   return `M${sx} ${sy} Q${cx.toFixed(1)} ${cy.toFixed(1)} ${hx} ${hy}`;
 }
 
+function Frame({ asGroup, className, label, children }: { asGroup: boolean; className: string; label: string; children: ReactNode }) {
+  return asGroup ? (
+    <g className={className}>{children}</g>
+  ) : (
+    <svg viewBox="0 0 200 270" className={className} role="img" aria-label={label}>
+      {children}
+    </svg>
+  );
+}
+
 type Props = {
   pose?: Pose;
   highlight?: BodyPart | null;
   onPartTap?: (part: BodyPart) => void;
   className?: string;
+  /** Draw into a parent SVG (as a <g> in the 200 x 270 box) instead of as its own <svg>. */
+  asGroup?: boolean;
 };
 
 /** Momo, the red panda who leads every lesson. Original character drawn for this app. */
-export function Momo({ pose = 'stand', highlight = null, onPartTap, className = '' }: Props) {
+export function Momo({ pose = 'stand', highlight = null, onPartTap, className = '', asGroup = false }: Props) {
   const def = POSES[pose];
   const lift = def.lift ?? 0;
   const mouth = def.mouth ?? 'open';
@@ -114,7 +126,7 @@ export function Momo({ pose = 'stand', highlight = null, onPartTap, className = 
   };
 
   return (
-    <svg viewBox="0 0 200 270" className={`momo pose-${pose} ${className}`} role="img" aria-label={`Momo ${pose}`}>
+    <Frame asGroup={asGroup} className={`momo pose-${pose} ${className}`} label={`Momo ${pose}`}>
       {/* ground shadow: smaller when Momo is in the air */}
       <ellipse className="shadow" cx="100" cy="261" rx={lift ? 30 : 48} ry="6" fill="#000" opacity={lift ? 0.08 : 0.12} />
 
@@ -318,6 +330,6 @@ export function Momo({ pose = 'stand', highlight = null, onPartTap, className = 
           )}
         </g>
       </g>
-    </svg>
+    </Frame>
   );
 }

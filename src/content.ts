@@ -5,16 +5,19 @@ export type Lang = 'en' | 'vi';
 export type Say = { en: string; vi?: string };
 
 export type Pose = 'stand' | 'wave' | 'clap' | 'jump' | 'happy' | 'see' | 'hear' | 'smell' | 'eat' | 'sad' | 'angry' | 'sleepy';
+export type FamilyMember = 'mom' | 'dad' | 'grandma' | 'grandpa' | 'baby';
+/** A picture a lesson can show: Momo in a pose, a family member, or the whole family. */
+export type Pic = Pose | FamilyMember | 'family';
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
-export type ShapeItem = { id: string; shape: ShapeKind; color: string };
-export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart';
+export type ShapeItem = { id: string; shape: ShapeKind; color: string; size?: 'big' | 'small' };
+export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family';
 
 type Base = { id: string; skill: string };
 
 export type StoryActivity = Base & {
   type: 'story';
-  pages: { pose: Pose; highlight?: BodyPart; text: Say }[];
+  pages: { pose: Pic; highlight?: BodyPart; text: Say }[];
 };
 export type TapExploreActivity = Base & {
   type: 'tap_explore';
@@ -24,7 +27,7 @@ export type TapExploreActivity = Base & {
 export type ListenPickActivity = Base & {
   type: 'listen_pick';
   instruction: Say;
-  items: { prompt: Say; options: Pose[]; answerId: Pose }[];
+  items: { prompt: Say; options: Pic[]; answerId: Pic }[];
 };
 export type SayItActivity = Base & {
   type: 'say_it';

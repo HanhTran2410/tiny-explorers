@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Momo } from '../art/Momo';
+import { Picture } from '../art/Picture';
 import { shuffle, type ListenPickActivity } from '../content';
 import { say, sfx, sleep, stopSpeech } from '../speech';
 import { useLesson, useReplay, useShake, useTries, type ActivityProps } from './kit';
@@ -74,7 +74,7 @@ export function ListenPick({ act, onDone }: ActivityProps<ListenPickActivity>) {
         ].join(' ');
         return (
           <button key={`${index}-${pose}`} className={cls} onClick={() => choose(pose)} aria-label={pose}>
-            <Momo pose={pose} />
+            <Picture pic={pose} />
           </button>
         );
       })}

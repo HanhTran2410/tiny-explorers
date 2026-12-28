@@ -13,15 +13,17 @@ function starPath(cx: number, cy: number, outer: number, inner: number) {
 const STAR = starPath(50, 54, 44, 19);
 const HEART = 'M50 88 C12 62 8 32 28 20 C40 13 50 22 50 32 C50 22 60 13 72 20 C92 32 88 62 50 88Z';
 
-export function Shape({ shape, color }: { shape: ShapeKind; color: string }) {
+export function Shape({ shape, color, size = 'big' }: { shape: ShapeKind; color: string; size?: 'big' | 'small' }) {
   const common = { fill: color, stroke: 'rgba(0,0,0,0.18)', strokeWidth: 4, strokeLinejoin: 'round' as const };
   return (
-    <svg viewBox="0 0 100 100" className="shape" aria-label={shape}>
+    <svg viewBox="0 0 100 100" className="shape" aria-label={size === 'small' ? `small ${shape}` : shape}>
+      <g transform={size === 'small' ? 'translate(50 50) scale(0.5) translate(-50 -50)' : undefined}>
       {shape === 'circle' && <circle cx="50" cy="50" r="40" {...common} />}
       {shape === 'square' && <rect x="12" y="12" width="76" height="76" rx="10" {...common} />}
       {shape === 'triangle' && <path d="M50 10 L92 86 L8 86 Z" {...common} />}
       {shape === 'star' && <path d={STAR} {...common} />}
       {shape === 'heart' && <path d={HEART} {...common} />}
+      </g>
     </svg>
   );
 }

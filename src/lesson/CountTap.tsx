@@ -1,10 +1,12 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { FamilyPerson } from '../art/Family';
 import { Apple, Balloon, Eye, Flower, Shape } from '../art/Shapes';
 import type { CountObject, CountTapActivity } from '../content';
 import { numberWord, say, sfx, sleep, stopSpeech } from '../speech';
 import { useLesson, useReplay, useShake, useTries, type ActivityProps } from './kit';
 
 const BALLOON_COLORS = ['#ef6b5b', '#4f9be8', '#f5c02e', '#5cbf6e', '#b07ce8'];
+const FAMILY_COUNT = ['dad', 'mom', 'baby', 'grandma'] as const;
 const FLOWER_COLORS = ['#ff8fb8', '#b07ce8', '#4f9be8', '#ef6b5b'];
 
 function Thing({ kind, n }: { kind: CountObject; n: number }) {
@@ -17,6 +19,8 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
       return <Flower color={FLOWER_COLORS[n % FLOWER_COLORS.length]} />;
     case 'heart':
       return <Shape shape="heart" color="#ff6f91" />;
+    case 'family':
+      return <FamilyPerson who={FAMILY_COUNT[n % FAMILY_COUNT.length]} />;
     default:
       return <Balloon color={BALLOON_COLORS[n % BALLOON_COLORS.length]} />;
   }
