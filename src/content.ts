@@ -7,11 +7,23 @@ export type Say = { en: string; vi?: string };
 export type Pose = 'stand' | 'wave' | 'clap' | 'jump' | 'happy' | 'see' | 'hear' | 'smell' | 'eat' | 'sad' | 'angry' | 'sleepy';
 export type FamilyMember = 'mom' | 'dad' | 'grandma' | 'grandpa' | 'baby';
 /** A picture a lesson can show: Momo in a pose, a family member, or the whole family. */
-export type Pic = Pose | FamilyMember | 'family';
+export type HomePicId =
+  | 'house'
+  | 'bed'
+  | 'table'
+  | 'teddy'
+  | 'ball-red'
+  | 'ball-blue'
+  | 'ball-yellow'
+  | 'ball-on-bed'
+  | 'ball-under-bed'
+  | 'teddy-on-table'
+  | 'teddy-under-table';
+export type Pic = Pose | FamilyMember | 'family' | HomePicId;
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
 export type ShapeItem = { id: string; shape: ShapeKind; color: string; size?: 'big' | 'small' };
-export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family';
+export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy';
 
 type Base = { id: string; skill: string };
 

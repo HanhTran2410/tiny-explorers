@@ -18,9 +18,11 @@ export function Home({ manifest, onOpenUnit, onParent }: Props) {
   const { progress, lang, settings } = useApp();
   const trackRef = useRef<HTMLDivElement>(null);
 
-  // Bring the lesson to play next into view on the scrolling trail.
+  // Bring the lesson to play next (or, when all are done, the last one finished) into view on the scrolling trail.
   useEffect(() => {
-    trackRef.current?.querySelector('.node.current')?.scrollIntoView({ inline: 'center', block: 'nearest' });
+    const track = trackRef.current;
+    const target = track?.querySelector('.node.current') ?? [...(track?.querySelectorAll('.node.done') ?? [])].pop();
+    target?.scrollIntoView({ inline: 'center', block: 'nearest' });
   }, []);
 
   useEffect(() => {

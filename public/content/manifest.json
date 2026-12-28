@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.28-6",
+  "contentVersion": "2026.12.28-7",
   "units": [
     {
       "id": "L1-body-u01",
@@ -44,13 +44,24 @@
       },
       "path": "content/L1/my-family/u01/unit.json",
       "sticker": "my-family"
+    },
+    {
+      "id": "L1-home-u01",
+      "level": 1,
+      "world": "my-home",
+      "title": {
+        "en": "My Home",
+        "vi": "Nhà của tớ"
+      },
+      "path": "content/L1/my-home/u01/unit.json",
+      "sticker": "my-home"
     }
   ],
   "comingSoon": [
     {
       "title": {
-        "en": "My Home",
-        "vi": "Nhà của tớ"
+        "en": "Yummy Food",
+        "vi": "Món ngon"
       }
     }
   ]

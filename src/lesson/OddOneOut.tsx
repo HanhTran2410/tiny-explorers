@@ -65,7 +65,7 @@ export function OddOneOut({ act, onDone }: ActivityProps<OddOneOutActivity>) {
           tries.hint && !solved && isAnswer ? 'hint' : '',
         ].join(' ');
         return (
-          <button key={`${index}-${o.id}`} className={cls} onClick={() => choose(o.id)} aria-label={o.size === 'small' ? `small ${o.shape}` : o.shape}>
+          <button key={`${index}-${o.id}`} className={cls} onClick={() => choose(o.id)} data-id={o.id} aria-label={o.size === 'small' ? `small ${o.shape}` : o.shape}>
             <Shape shape={o.shape} color={o.color} size={o.size} />
           </button>
         );

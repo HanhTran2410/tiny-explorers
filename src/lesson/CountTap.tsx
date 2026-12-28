@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { FamilyPerson } from '../art/Family';
+import { Ball, BALL_COLORS, Teddy } from '../art/Home';
 import { Apple, Balloon, Eye, Flower, Shape } from '../art/Shapes';
 import type { CountObject, CountTapActivity } from '../content';
 import { numberWord, say, sfx, sleep, stopSpeech } from '../speech';
@@ -19,6 +20,20 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
       return <Flower color={FLOWER_COLORS[n % FLOWER_COLORS.length]} />;
     case 'heart':
       return <Shape shape="heart" color="#ff6f91" />;
+    case 'ball': {
+      const colors = Object.values(BALL_COLORS);
+      return (
+        <svg viewBox="0 0 100 100" aria-label="ball">
+          <Ball cx={50} cy={50} r={42} color={colors[n % colors.length]} />
+        </svg>
+      );
+    }
+    case 'teddy':
+      return (
+        <svg viewBox="0 0 120 160" aria-label="teddy bear">
+          <Teddy x={60} y={154} s={1} />
+        </svg>
+      );
     case 'family':
       return <FamilyPerson who={FAMILY_COUNT[n % FAMILY_COUNT.length]} />;
     default:

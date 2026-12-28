@@ -6,6 +6,7 @@ const STICKERS: Record<string, { pic: Pic; bg: string }> = {
   'momo-smell': { pic: 'smell', bg: '#d6f0d0' },
   'momo-happy': { pic: 'clap', bg: '#ffd6e4' },
   'my-family': { pic: 'family', bg: '#d8ecff' },
+  'my-home': { pic: 'house', bg: '#fff0c2' },
 };
 
 export function StickerBadge({ id, className = '' }: { id: string; className?: string }) {
