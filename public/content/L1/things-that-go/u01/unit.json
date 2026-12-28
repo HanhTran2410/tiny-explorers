@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-vehicles-u01",
+  "level": 1,
+  "world": "things-that-go",
+  "title": {
+    "en": "Things That Go",
+    "vi": "Xe cộ"
+  },
+  "patterns": [
+    "The {thing} is big.",
+    "I go by {thing}.",
+    "The {thing} goes on the {place}."
+  ],
+  "vocab": [
+    "bus",
+    "car",
+    "bike",
+    "train",
+    "plane",
+    "boat",
+    "big",
+    "small",
+    "road",
+    "water",
+    "sky"
+  ],
+  "sticker": "vehicles",
+  "outro": {
+    "en": "Beep, beep! Bye-bye!",
+    "vi": "Bim bim! Tạm biệt bé nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Look at the things that go!",
+            "vi": "Chào bạn! Tớ là Momo. Bé nhìn xe cộ này!"
+          }
+        },
+        {
+          "pose": "bus",
+          "text": {
+            "en": "This is a bus. The bus is big.",
+            "vi": "Đây là xe buýt. Xe buýt to lắm."
+          }
+        },
+        {
+          "pose": "car",
+          "text": {
+            "en": "This is a car. The car is small. Beep, beep!",
+            "vi": "Đây là ô tô. Ô tô nhỏ hơn. Bim bim!"
+          }
+        },
+        {
+          "pose": "bike",
+          "text": {
+            "en": "This is a bike. I ride my bike.",
+            "vi": "Đây là xe đạp. Tớ đạp xe đạp."
+          }
+        },
+        {
+          "pose": "train",
+          "text": {
+            "en": "This is a train. The train says choo choo!",
+            "vi": "Đây là tàu hoả. Tàu hoả kêu xình xịch!"
+          }
+        },
+        {
+          "pose": "plane",
+          "text": {
+            "en": "This is a plane. The plane goes in the sky.",
+            "vi": "Đây là máy bay. Máy bay bay trên trời."
+          }
+        },
+        {
+          "pose": "boat",
+          "text": {
+            "en": "This is a boat. The boat goes on the water.",
+            "vi": "Đây là thuyền. Thuyền đi trên nước."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "vocab:vehicles",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "This is a bus."
+          },
+          "options": [
+            "car",
+            "bus"
+          ],
+          "answerId": "bus"
+        },
+        {
+          "prompt": {
+            "en": "This is a train."
+          },
+          "options": [
+            "train",
+            "bike"
+          ],
+          "answerId": "train"
+        },
+        {
+          "prompt": {
+            "en": "This is a boat."
+          },
+          "options": [
+            "plane",
+            "boat"
+          ],
+          "answerId": "boat"
+        },
+        {
+          "prompt": {
+            "en": "This is a bike."
+          },
+          "options": [
+            "bike",
+            "car"
+          ],
+          "answerId": "bike"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "The bus is big.",
+          "vi": "Xe buýt to lắm."
+        },
+        {
+          "en": "This is a bus. The bus is big.",
+          "vi": "Đây là xe buýt. Xe buýt to lắm."
+        },
+        {
+          "en": "I ride my bike.",
+          "vi": "Tớ đạp xe đạp."
+        },
+        {
+          "en": "This is a bike. I ride my bike.",
+          "vi": "Đây là xe đạp. Tớ đạp xe đạp."
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "type": "listen_pick",
+      "skill": "logic:where-go",
+      "instruction": {
+        "en": "Where does it go? Think and tap.",
+        "vi": "Xe này đi ở đâu nhỉ? Bé nghĩ rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Which one goes in the sky?"
+          },
+          "options": [
+            "bus",
+            "plane"
+          ],
+          "answerId": "plane",
+          "conclusion": {
+            "en": "The plane goes in the sky.",
+            "vi": "Máy bay bay trên trời."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Which one goes on the water?"
+          },
+          "options": [
+            "boat",
+            "car"
+          ],
+          "answerId": "boat",
+          "conclusion": {
+            "en": "The boat goes on the water.",
+            "vi": "Thuyền đi trên nước."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Which one has two wheels?"
+          },
+          "options": [
+            "car",
+            "bike"
+          ],
+          "answerId": "bike",
+          "conclusion": {
+            "en": "The bike has two wheels.",
+            "vi": "Xe đạp có hai bánh."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-3",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many cars? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc ô tô nào?"
+          },
+          "object": "car",
+          "count": 3,
+          "options": [
+            3,
+            1,
+            2
+          ],
+          "conclusion": {
+            "en": "Three cars. Beep, beep, beep!",
+            "vi": "Ba chiếc ô tô. Bim, bim, bim!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many bikes? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc xe đạp nào?"
+          },
+          "object": "bike",
+          "count": 2,
+          "options": [
+            1,
+            3,
+            2
+          ],
+          "conclusion": {
+            "en": "Two bikes. I ride my bike.",
+            "vi": "Hai chiếc xe đạp. Tớ đạp xe đạp."
+          }
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:big-small",
+      "instruction": {
+        "en": "Which one is small? Tap it.",
+        "vi": "Hình nào nhỏ? Bé chạm vào nhé!"
+      },
+      "items": [
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#e8564a",
+              "size": "small"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#e8564a"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "This circle is small.",
+            "vi": "Hình tròn này nhỏ."
+          }
+        },
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "star",
+              "color": "#f5c02e",
+              "size": "small"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "star",
+              "color": "#f5c02e"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "This star is small.",
+            "vi": "Ngôi sao này nhỏ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "type": "pattern",
+      "skill": "math:pattern",
+      "instruction": {
+        "en": "What comes next? Find it and put it in the box.",
+        "vi": "Tiếp theo là hình gì? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "square",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r2",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r3",
+              "shape": "square",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r4",
+              "shape": "circle",
+              "color": "#e8564a"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "square",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "triangle",
+              "color": "#4f9be8"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Square, circle, square, circle, square!",
+            "vi": "Vuông, tròn, vuông, tròn, vuông!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "star",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "r2",
+              "shape": "star",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "r3",
+              "shape": "heart",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "r4",
+              "shape": "star",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "r5",
+              "shape": "star",
+              "color": "#4f9be8"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "star",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "c",
+              "shape": "heart",
+              "color": "#ff6f91"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "Star, star, heart. Star, star, heart!",
+            "vi": "Sao, sao, tim. Sao, sao, tim!"
+          }
+        }
+      ]
+    }
+  ]
+}

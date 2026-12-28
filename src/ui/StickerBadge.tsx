@@ -10,6 +10,9 @@ const STICKERS: Record<string, { pic: Pic; bg: string }> = {
   'yummy-food': { pic: 'eat', bg: '#ffe0e0' },
   'weather': { pic: 'rainy', bg: '#d3dde8' },
   'school': { pic: 'school', bg: '#dff1ff' },
+  'animals': { pic: 'dog', bg: '#e6f4dc' },
+  'vehicles': { pic: 'bus', bg: '#fff3d6' },
+  'playground': { pic: 'kite', bg: '#dff1ff' },
 };
 
 export function StickerBadge({ id, className = '' }: { id: string; className?: string }) {

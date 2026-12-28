@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-play-u01",
+  "level": 1,
+  "world": "playground",
+  "title": {
+    "en": "Playground",
+    "vi": "Sân chơi"
+  },
+  "patterns": [
+    "I go {up/down} the {thing}.",
+    "I can {verb} the {thing}."
+  ],
+  "vocab": [
+    "slide",
+    "swing",
+    "seesaw",
+    "ball",
+    "kite",
+    "up",
+    "down",
+    "kick",
+    "run"
+  ],
+  "sticker": "playground",
+  "outro": {
+    "en": "I love the playground! Bye-bye!",
+    "vi": "Tớ thích sân chơi lắm! Tạm biệt bé nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Let us go to the playground!",
+            "vi": "Chào bạn! Tớ là Momo. Mình ra sân chơi nhé!"
+          }
+        },
+        {
+          "pose": "slide",
+          "text": {
+            "en": "This is a slide. I go up and I go down. Whee!",
+            "vi": "Đây là cầu trượt. Tớ leo lên rồi trượt xuống. Vèo!"
+          }
+        },
+        {
+          "pose": "swing",
+          "text": {
+            "en": "This is a swing. I swing up high.",
+            "vi": "Đây là xích đu. Tớ đu lên thật cao."
+          }
+        },
+        {
+          "pose": "seesaw",
+          "text": {
+            "en": "This is a seesaw. Up and down, up and down.",
+            "vi": "Đây là bập bênh. Lên rồi xuống, lên rồi xuống."
+          }
+        },
+        {
+          "pose": "soccer",
+          "text": {
+            "en": "This is a ball. I can kick the ball.",
+            "vi": "Đây là quả bóng. Tớ biết đá bóng."
+          }
+        },
+        {
+          "pose": "kite",
+          "text": {
+            "en": "This is my kite. I fly my kite.",
+            "vi": "Đây là con diều của tớ. Tớ thả diều."
+          }
+        },
+        {
+          "pose": "jump",
+          "text": {
+            "en": "I can run and jump. I am happy!",
+            "vi": "Tớ biết chạy và nhảy. Tớ vui lắm!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "vocab:playground",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "This is a slide."
+          },
+          "options": [
+            "swing",
+            "slide"
+          ],
+          "answerId": "slide"
+        },
+        {
+          "prompt": {
+            "en": "This is a kite."
+          },
+          "options": [
+            "kite",
+            "soccer"
+          ],
+          "answerId": "kite"
+        },
+        {
+          "prompt": {
+            "en": "This is a seesaw."
+          },
+          "options": [
+            "seesaw",
+            "swing"
+          ],
+          "answerId": "seesaw"
+        },
+        {
+          "prompt": {
+            "en": "This is a swing."
+          },
+          "options": [
+            "slide",
+            "swing"
+          ],
+          "answerId": "swing"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I fly my kite.",
+          "vi": "Tớ thả diều."
+        },
+        {
+          "en": "This is my kite. I fly my kite.",
+          "vi": "Đây là con diều của tớ. Tớ thả diều."
+        },
+        {
+          "en": "I can kick the ball.",
+          "vi": "Tớ biết đá bóng."
+        },
+        {
+          "en": "This is a ball. I can kick the ball.",
+          "vi": "Đây là quả bóng. Tớ biết đá bóng."
+        }
+      ]
+    },
+    {
+      "id": "need",
+      "type": "listen_pick",
+      "skill": "logic:what-for",
+      "instruction": {
+        "en": "What does Momo need? Think and tap.",
+        "vi": "Momo cần gì nhỉ? Bé nghĩ rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "I want to kick. What do I need?"
+          },
+          "options": [
+            "kite",
+            "soccer"
+          ],
+          "answerId": "soccer",
+          "conclusion": {
+            "en": "I want to kick. I need a ball.",
+            "vi": "Tớ muốn đá. Tớ cần quả bóng."
+          }
+        },
+        {
+          "prompt": {
+            "en": "It is windy. What can I fly?"
+          },
+          "options": [
+            "kite",
+            "book"
+          ],
+          "answerId": "kite",
+          "conclusion": {
+            "en": "It is windy. I fly my kite.",
+            "vi": "Trời có gió. Tớ thả diều."
+          }
+        },
+        {
+          "prompt": {
+            "en": "I want to go down. Whee! What do I need?"
+          },
+          "options": [
+            "seesaw",
+            "slide"
+          ],
+          "answerId": "slide",
+          "conclusion": {
+            "en": "I go down the slide. Whee!",
+            "vi": "Tớ trượt xuống cầu trượt. Vèo!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-3",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many kites? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con diều nào?"
+          },
+          "object": "kite",
+          "count": 3,
+          "options": [
+            1,
+            2,
+            3
+          ],
+          "conclusion": {
+            "en": "Three kites! They fly up high.",
+            "vi": "Ba con diều! Diều bay thật cao."
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many balls? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả bóng nào?"
+          },
+          "object": "soccer",
+          "count": 2,
+          "options": [
+            2,
+            3,
+            1
+          ],
+          "conclusion": {
+            "en": "Two balls. I kick the ball.",
+            "vi": "Hai quả bóng. Tớ đá bóng."
+          }
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:odd-one-out",
+      "instruction": {
+        "en": "Which one is different? Tap it.",
+        "vi": "Hình nào khác các hình còn lại? Bé chạm nhé!"
+      },
+      "items": [
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "triangle",
+              "color": "#f59a2e"
+            },
+            {
+              "id": "b",
+              "shape": "triangle",
+              "color": "#f59a2e"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#f59a2e"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "A circle. The others are triangles.",
+            "vi": "Hình tròn. Các hình kia là tam giác."
+          }
+        },
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "heart",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "b",
+              "shape": "heart",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "c",
+              "shape": "heart",
+              "color": "#ff6f91"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "The blue heart. The others are pink.",
+            "vi": "Trái tim màu xanh. Các trái tim kia màu hồng."
+          }
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "type": "pattern",
+      "skill": "math:pattern",
+      "instruction": {
+        "en": "What comes next? Find it and put it in the box.",
+        "vi": "Tiếp theo là hình gì? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "circle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "r2",
+              "shape": "circle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "r3",
+              "shape": "square",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r4",
+              "shape": "circle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "r5",
+              "shape": "circle",
+              "color": "#5cbf6e"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "square",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "c",
+              "shape": "star",
+              "color": "#f5c02e"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Circle, circle, square. Circle, circle, square!",
+            "vi": "Tròn, tròn, vuông. Tròn, tròn, vuông!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r2",
+              "shape": "triangle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "r3",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r4",
+              "shape": "triangle",
+              "color": "#4f9be8"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "triangle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "b",
+              "shape": "heart",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "c",
+              "shape": "star",
+              "color": "#f5c02e"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "Star, triangle, star, triangle, star!",
+            "vi": "Sao, tam giác, sao, tam giác, sao!"
+          }
+        }
+      ]
+    }
+  ]
+}

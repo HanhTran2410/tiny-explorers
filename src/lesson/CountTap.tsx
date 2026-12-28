@@ -1,7 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { AnimalIcon } from '../art/Animals';
 import { FamilyPerson } from '../art/Family';
 import { FoodIcon } from '../art/Food';
+import { PlayIcon } from '../art/Playground';
 import { SchoolIcon } from '../art/School';
+import { VehicleIcon } from '../art/Vehicles';
 import { WeatherIcon } from '../art/Weather';
 import { Ball, BALL_COLORS, Teddy } from '../art/Home';
 import { Apple, Balloon, Eye, Flower, Shape } from '../art/Shapes';
@@ -46,6 +49,15 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
     case 'pencil':
     case 'book':
       return <SchoolIcon kind={kind} />;
+    case 'duck':
+    case 'fish':
+      return <AnimalIcon kind={kind} />;
+    case 'car':
+    case 'bike':
+      return <VehicleIcon kind={kind} />;
+    case 'kite':
+    case 'soccer':
+      return <PlayIcon kind={kind} />;
     case 'family':
       return <FamilyPerson who={FAMILY_COUNT[n % FAMILY_COUNT.length]} />;
     default:

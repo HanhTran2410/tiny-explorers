@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.28-10",
+  "contentVersion": "2026.12.28-13",
   "units": [
     {
       "id": "L1-body-u01",
@@ -88,13 +88,46 @@
       },
       "path": "content/L1/at-school/u01/unit.json",
       "sticker": "school"
+    },
+    {
+      "id": "L1-animals-u01",
+      "level": 1,
+      "world": "animals",
+      "title": {
+        "en": "Animals",
+        "vi": "Các con vật"
+      },
+      "path": "content/L1/animals/u01/unit.json",
+      "sticker": "animals"
+    },
+    {
+      "id": "L1-vehicles-u01",
+      "level": 1,
+      "world": "things-that-go",
+      "title": {
+        "en": "Things That Go",
+        "vi": "Xe cộ"
+      },
+      "path": "content/L1/things-that-go/u01/unit.json",
+      "sticker": "vehicles"
+    },
+    {
+      "id": "L1-play-u01",
+      "level": 1,
+      "world": "playground",
+      "title": {
+        "en": "Playground",
+        "vi": "Sân chơi"
+      },
+      "path": "content/L1/playground/u01/unit.json",
+      "sticker": "playground"
     }
   ],
   "comingSoon": [
     {
       "title": {
-        "en": "Animals",
-        "vi": "Các con vật"
+        "en": "Nature & Garden",
+        "vi": "Thiên nhiên & khu vườn"
       }
     }
   ]

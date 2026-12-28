@@ -1,0 +1,401 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-animals-u01",
+  "level": 1,
+  "world": "animals",
+  "title": {
+    "en": "Animals",
+    "vi": "Các con vật"
+  },
+  "patterns": [
+    "The {animal} says {sound}.",
+    "The {animal} can {verb}."
+  ],
+  "vocab": [
+    "dog",
+    "cat",
+    "cow",
+    "duck",
+    "fish",
+    "bird",
+    "swim",
+    "fly"
+  ],
+  "sticker": "animals",
+  "outro": {
+    "en": "I love animals! Bye-bye!",
+    "vi": "Tớ yêu các con vật! Tạm biệt bé nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. I love animals.",
+            "vi": "Chào bạn! Tớ là Momo. Tớ yêu các con vật."
+          }
+        },
+        {
+          "pose": "dog",
+          "text": {
+            "en": "This is a dog. The dog says woof!",
+            "vi": "Đây là con chó. Con chó kêu gâu gâu!"
+          }
+        },
+        {
+          "pose": "cat",
+          "text": {
+            "en": "This is a cat. The cat says meow!",
+            "vi": "Đây là con mèo. Con mèo kêu meo meo!"
+          }
+        },
+        {
+          "pose": "cow",
+          "text": {
+            "en": "This is a cow. The cow says moo!",
+            "vi": "Đây là con bò. Con bò kêu ò ò!"
+          }
+        },
+        {
+          "pose": "duck",
+          "text": {
+            "en": "This is a duck. The duck says quack!",
+            "vi": "Đây là con vịt. Con vịt kêu cạp cạp!"
+          }
+        },
+        {
+          "pose": "fish",
+          "text": {
+            "en": "This is a fish. The fish can swim.",
+            "vi": "Đây là con cá. Con cá biết bơi."
+          }
+        },
+        {
+          "pose": "bird",
+          "text": {
+            "en": "This is a bird. The bird can fly.",
+            "vi": "Đây là con chim. Con chim biết bay."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "vocab:animals",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "This is a dog."
+          },
+          "options": [
+            "dog",
+            "cat"
+          ],
+          "answerId": "dog"
+        },
+        {
+          "prompt": {
+            "en": "This is a duck."
+          },
+          "options": [
+            "cow",
+            "duck"
+          ],
+          "answerId": "duck"
+        },
+        {
+          "prompt": {
+            "en": "This is a bird."
+          },
+          "options": [
+            "fish",
+            "bird"
+          ],
+          "answerId": "bird"
+        },
+        {
+          "prompt": {
+            "en": "This is a cow."
+          },
+          "options": [
+            "cat",
+            "cow"
+          ],
+          "answerId": "cow"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "The dog says woof.",
+          "vi": "Con chó kêu gâu gâu."
+        },
+        {
+          "en": "This is a dog. The dog says woof!",
+          "vi": "Đây là con chó. Con chó kêu gâu gâu!"
+        },
+        {
+          "en": "The cat says meow.",
+          "vi": "Con mèo kêu meo meo."
+        },
+        {
+          "en": "This is a cat. The cat says meow!",
+          "vi": "Đây là con mèo. Con mèo kêu meo meo!"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "type": "listen_pick",
+      "skill": "logic:animal-sounds",
+      "instruction": {
+        "en": "Listen to the sound. Who says it?",
+        "vi": "Bé nghe tiếng kêu. Con nào kêu thế nhỉ?"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Moo! Moo! Who says moo?"
+          },
+          "options": [
+            "dog",
+            "cow"
+          ],
+          "answerId": "cow",
+          "conclusion": {
+            "en": "The cow says moo!",
+            "vi": "Con bò kêu ò ò!"
+          }
+        },
+        {
+          "prompt": {
+            "en": "Quack! Quack! Who says quack?"
+          },
+          "options": [
+            "duck",
+            "cat"
+          ],
+          "answerId": "duck",
+          "conclusion": {
+            "en": "The duck says quack!",
+            "vi": "Con vịt kêu cạp cạp!"
+          }
+        },
+        {
+          "prompt": {
+            "en": "Woof! Woof! Who says woof?"
+          },
+          "options": [
+            "cow",
+            "dog"
+          ],
+          "answerId": "dog",
+          "conclusion": {
+            "en": "The dog says woof!",
+            "vi": "Con chó kêu gâu gâu!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "can",
+      "type": "listen_pick",
+      "skill": "logic:can",
+      "instruction": {
+        "en": "Think and tap.",
+        "vi": "Bé nghĩ rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Which one can fly?"
+          },
+          "options": [
+            "fish",
+            "bird"
+          ],
+          "answerId": "bird",
+          "conclusion": {
+            "en": "The bird can fly.",
+            "vi": "Con chim biết bay."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Which one can swim?"
+          },
+          "options": [
+            "cow",
+            "fish"
+          ],
+          "answerId": "fish",
+          "conclusion": {
+            "en": "The fish can swim.",
+            "vi": "Con cá biết bơi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-3",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many ducks? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con vịt nào?"
+          },
+          "object": "duck",
+          "count": 3,
+          "options": [
+            2,
+            3,
+            1
+          ],
+          "conclusion": {
+            "en": "Three ducks. Quack, quack, quack!",
+            "vi": "Ba con vịt. Cạp, cạp, cạp!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many fish? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con cá nào?"
+          },
+          "object": "fish",
+          "count": 2,
+          "options": [
+            1,
+            2,
+            3
+          ],
+          "conclusion": {
+            "en": "Two fish. The fish can swim.",
+            "vi": "Hai con cá. Cá biết bơi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "type": "pattern",
+      "skill": "math:pattern",
+      "instruction": {
+        "en": "What comes next? Find it and put it in the box.",
+        "vi": "Tiếp theo là hình gì? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "triangle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "r2",
+              "shape": "square",
+              "color": "#f59a2e"
+            },
+            {
+              "id": "r3",
+              "shape": "triangle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "r4",
+              "shape": "square",
+              "color": "#f59a2e"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "square",
+              "color": "#f59a2e"
+            },
+            {
+              "id": "b",
+              "shape": "triangle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#4f9be8"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Triangle, square, triangle, square, triangle!",
+            "vi": "Tam giác, vuông, tam giác, vuông, tam giác!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "heart",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "r2",
+              "shape": "circle",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r3",
+              "shape": "heart",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "r4",
+              "shape": "circle",
+              "color": "#f5c02e"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "heart",
+              "color": "#ff6f91"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "Heart, circle, heart, circle, heart!",
+            "vi": "Trái tim, tròn, trái tim, tròn, trái tim!"
+          }
+        }
+      ]
+    }
+  ]
+}
