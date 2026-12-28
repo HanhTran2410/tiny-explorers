@@ -1,7 +1,7 @@
 # Tiny Explorers – MVP 1
 
 App học tiếng Anh + toán tư duy cho bé 3–5 tuổi, chạy trên iPad dạng PWA (thêm vào Màn hình chính), không cần tài khoản.
-MVP 1 gồm một bài: **"I Can Move!"** (Level 1 – Me & My Body), đúng theo bài mẫu trong spec v0.3.
+Hiện có 2 bài Level 1 – Me & My Body: **"I Can Move!"** (bài mẫu trong spec v0.3) và **"My Face"** (mũi, miệng; see/hear/smell/eat; đếm táo, hoa; hình trái tim). Bài sau mở khi bé học xong bài trước.
 
 ## Link cho iPad
 
@@ -38,6 +38,7 @@ lưu một bản sao tiến độ (`progress_backup` trong IndexedDB).
 | --- | --- |
 | `public/content/manifest.json` | Danh sách unit + `contentVersion` |
 | `public/content/L1/me-and-my-body/u01/unit.json` | Bài "I Can Move!" (schema v1) |
+| `public/content/L1/me-and-my-body/u02/unit.json` | Bài "My Face" (schema v1) |
 | `src/content.ts` | Kiểu dữ liệu schema v1 và hàm tải bài |
 | `src/speech.ts` | Giọng đọc theo quy tắc EN/VI, hiệu ứng âm thanh, mở khoá âm thanh iPad |
 | `src/state.tsx`, `src/db.ts` | Cài đặt + tiến độ trong IndexedDB, `progressVersion` |
@@ -54,4 +55,4 @@ lưu một bản sao tiến độ (`progress_backup` trong IndexedDB).
 - **Tô sáng từng từ:** dùng sự kiện từ của giọng đọc nếu có, không thì ước lượng theo độ dài câu.
 - **Hình:** Momo và hình khối tự vẽ SVG, chưa dùng bộ vector mua.
 - **Cache offline:** MVP 1 chỉ có 1 unit nên cache toàn bộ; cơ chế "unit đang học + 1 unit kế" làm khi có nhiều unit.
-- **sort:** chưa làm vì bài "I Can Move!" không dùng.
+- **sort:** chưa làm vì hai bài hiện có không dùng.

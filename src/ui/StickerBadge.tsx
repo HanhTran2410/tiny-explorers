@@ -3,6 +3,7 @@ import type { Pose } from '../content';
 
 const STICKERS: Record<string, { pose: Pose; bg: string }> = {
   'momo-jump': { pose: 'jump', bg: '#ffe28a' },
+  'momo-smell': { pose: 'smell', bg: '#d6f0d0' },
 };
 
 export function StickerBadge({ id, className = '' }: { id: string; className?: string }) {

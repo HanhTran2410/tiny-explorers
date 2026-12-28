@@ -1,17 +1,35 @@
 {
-  "contentVersion": "2026.12.28-1",
+  "contentVersion": "2026.12.28-2",
   "units": [
     {
       "id": "L1-body-u01",
       "level": 1,
       "world": "me-and-my-body",
-      "title": { "en": "I Can Move!", "vi": "Tớ biết vận động!" },
+      "title": {
+        "en": "I Can Move!",
+        "vi": "Tớ biết vận động!"
+      },
       "path": "content/L1/me-and-my-body/u01/unit.json",
       "sticker": "momo-jump"
+    },
+    {
+      "id": "L1-body-u02",
+      "level": 1,
+      "world": "me-and-my-body",
+      "title": {
+        "en": "My Face",
+        "vi": "Khuôn mặt của tớ"
+      },
+      "path": "content/L1/me-and-my-body/u02/unit.json",
+      "sticker": "momo-smell"
     }
   ],
   "comingSoon": [
-    { "title": { "en": "My Face", "vi": "Khuôn mặt của tớ" } },
-    { "title": { "en": "I Am Happy", "vi": "Tớ vui lắm" } }
+    {
+      "title": {
+        "en": "I Am Happy",
+        "vi": "Tớ vui lắm"
+      }
+    }
   ]
 }

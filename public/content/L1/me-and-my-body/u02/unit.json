@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-body-u02",
+  "level": 1,
+  "world": "me-and-my-body",
+  "title": { "en": "My Face", "vi": "Khuôn mặt của tớ" },
+  "patterns": ["This is my {noun}.", "I have one {noun}.", "I can {verb}."],
+  "vocab": ["nose", "mouth", "eyes", "ears", "see", "hear", "smell", "eat"],
+  "sticker": "momo-smell",
+  "outro": { "en": "I can smell a flower! Bye-bye!", "vi": "Tớ ngửi được bông hoa! Tạm biệt bé nhé!" },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        { "pose": "wave", "text": { "en": "Hi! I am Momo.", "vi": "Chào bạn! Tớ là Momo." } },
+        { "pose": "stand", "highlight": "nose", "text": { "en": "This is my nose.", "vi": "Đây là cái mũi của tớ." } },
+        { "pose": "stand", "highlight": "mouth", "text": { "en": "This is my mouth.", "vi": "Đây là cái miệng của tớ." } },
+        { "pose": "see", "text": { "en": "I can see.", "vi": "Tớ nhìn được." } },
+        { "pose": "hear", "text": { "en": "I can hear.", "vi": "Tớ nghe được." } },
+        { "pose": "smell", "text": { "en": "I can smell.", "vi": "Tớ ngửi được." } },
+        { "pose": "eat", "text": { "en": "I can eat. Yum!", "vi": "Tớ ăn được. Ngon quá!" } }
+      ]
+    },
+    {
+      "id": "explore",
+      "type": "tap_explore",
+      "skill": "vocab:face",
+      "instruction": {
+        "en": "Tap Momo's eyes, ears, nose and mouth.",
+        "vi": "Bé chạm vào mắt, tai, mũi và miệng của Momo nhé!"
+      },
+      "spots": [
+        { "part": "eyes", "say": { "en": "I have two eyes.", "vi": "Tớ có hai con mắt." } },
+        { "part": "ears", "say": { "en": "I have two ears.", "vi": "Tớ có hai cái tai." } },
+        { "part": "nose", "say": { "en": "I have one nose.", "vi": "Tớ có một cái mũi." } },
+        { "part": "mouth", "say": { "en": "I have one mouth.", "vi": "Tớ có một cái miệng." } }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening",
+      "instruction": { "en": "Listen and tap the right picture.", "vi": "Bé nghe và chạm vào tranh đúng nhé!" },
+      "items": [
+        { "prompt": { "en": "I can see." }, "options": ["see", "eat"], "answerId": "see" },
+        { "prompt": { "en": "I can smell." }, "options": ["hear", "smell"], "answerId": "smell" },
+        { "prompt": { "en": "I can eat." }, "options": ["eat", "smell"], "answerId": "eat" },
+        { "prompt": { "en": "I can hear." }, "options": ["see", "hear"], "answerId": "hear" }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": { "en": "Listen and say it with Momo.", "vi": "Bé nghe rồi nói theo Momo nhé!" },
+      "lines": [
+        { "en": "nose", "vi": "cái mũi" },
+        { "en": "This is my nose.", "vi": "Đây là cái mũi của tớ." },
+        { "en": "eat", "vi": "ăn" },
+        { "en": "I can eat.", "vi": "Tớ ăn được." }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-3",
+      "items": [
+        {
+          "instruction": { "en": "How many apples? Tap and count.", "vi": "Bé chạm và đếm xem có mấy quả táo nào?" },
+          "object": "apple",
+          "count": 2,
+          "options": [2, 1, 3],
+          "conclusion": { "en": "Two apples! Yum!", "vi": "Hai quả táo! Ngon quá!" }
+        },
+        {
+          "instruction": { "en": "How many flowers? Tap and count.", "vi": "Bé chạm và đếm xem có mấy bông hoa nào?" },
+          "object": "flower",
+          "count": 3,
+          "options": [1, 3, 2],
+          "conclusion": { "en": "Three flowers!", "vi": "Ba bông hoa!" }
+        }
+      ]
+    },
+    {
+      "id": "match",
+      "type": "pattern",
+      "skill": "math:match-shape",
+      "instruction": { "en": "Find the same shape.", "vi": "Bé tìm hình giống hệt rồi đặt vào ô trống nhé!" },
+      "items": [
+        {
+          "target": { "id": "t1", "shape": "heart", "color": "#ef6b5b" },
+          "options": [
+            { "id": "a", "shape": "circle", "color": "#ef6b5b" },
+            { "id": "b", "shape": "star", "color": "#f5c02e" },
+            { "id": "c", "shape": "heart", "color": "#ef6b5b" }
+          ],
+          "answerId": "c",
+          "conclusion": { "en": "A heart and a heart. Same!", "vi": "Trái tim và trái tim. Giống nhau rồi!" }
+        },
+        {
+          "target": { "id": "t2", "shape": "square", "color": "#4f9be8" },
+          "options": [
+            { "id": "a", "shape": "square", "color": "#4f9be8" },
+            { "id": "b", "shape": "heart", "color": "#b07ce8" },
+            { "id": "c", "shape": "triangle", "color": "#5cbf6e" }
+          ],
+          "answerId": "a",
+          "conclusion": { "en": "A square and a square. Same!", "vi": "Hình vuông và hình vuông. Giống nhau rồi!" }
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:odd-one-out",
+      "instruction": { "en": "Which one is not a heart?", "vi": "Hình nào không phải trái tim?" },
+      "items": [
+        {
+          "options": [
+            { "id": "a", "shape": "heart", "color": "#ff8fb8" },
+            { "id": "b", "shape": "heart", "color": "#ff8fb8" },
+            { "id": "c", "shape": "circle", "color": "#ff8fb8" }
+          ],
+          "answerId": "c",
+          "conclusion": { "en": "A circle. It is not a heart.", "vi": "Hình tròn. Không phải trái tim." }
+        },
+        {
+          "options": [
+            { "id": "a", "shape": "triangle", "color": "#ef6b5b" },
+            { "id": "b", "shape": "heart", "color": "#ef6b5b" },
+            { "id": "c", "shape": "heart", "color": "#4f9be8" }
+          ],
+          "answerId": "a",
+          "conclusion": { "en": "A triangle. It is not a heart.", "vi": "Hình tam giác. Không phải trái tim." }
+        }
+      ]
+    }
+  ]
+}

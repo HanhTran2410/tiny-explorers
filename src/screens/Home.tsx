@@ -12,6 +12,7 @@ type Props = { manifest: Manifest; onOpenUnit: (u: UnitEntry) => void; onParent:
 // Let Momo's greeting from the start screen finish first.
 const HELLO_DONE_MS = 4500;
 const PICK = { en: "Let's play! Tap the star.", vi: 'Mình cùng chơi nhé! Bé chạm vào ngôi sao nào.' };
+const LOCKED = { en: 'Play this one first!', vi: 'Bé chơi bài này trước nhé!' };
 
 export function Home({ manifest, onOpenUnit, onParent }: Props) {
   const { progress, lang } = useApp();
@@ -35,18 +36,26 @@ export function Home({ manifest, onOpenUnit, onParent }: Props) {
         <svg className="path" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
           <path d="M60 220 C 250 40, 400 300, 560 150 S 860 60, 960 180" />
         </svg>
-        {manifest.units.map((u) => {
+        {manifest.units.map((u, i) => {
           const p = progress.units[u.id];
+          // Units open one after another: the next one unlocks when the one before it is finished.
+          const open = i === 0 || !!progress.units[manifest.units[i - 1].id]?.completed;
+          const current = open && !p?.completed;
           return (
             <button
               key={u.id}
-              className={`node current${p?.completed ? ' done' : ''}`}
+              className={`node${current ? ' current' : ''}${p?.completed ? ' done' : ''}${open ? '' : ' locked'}`}
               onClick={() => {
+                if (!open) {
+                  sfx('wrong');
+                  void say(LOCKED, 'instruction');
+                  return;
+                }
                 sfx('tap');
                 onOpenUnit(u);
               }}
             >
-              <span className="star">{p?.completed ? '★' : '☆'}</span>
+              <span className="star">{!open ? '🔒' : p?.completed ? '★' : '☆'}</span>
               <span className="label">{u.title.en}</span>
               {lang === 'vi' && u.title.vi && <small>{u.title.vi}</small>}
             </button>

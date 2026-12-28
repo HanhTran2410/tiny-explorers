@@ -1,13 +1,23 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Balloon, Eye } from '../art/Shapes';
+import { Apple, Balloon, Eye, Flower } from '../art/Shapes';
 import type { CountObject, CountTapActivity } from '../content';
 import { numberWord, say, sfx, sleep, stopSpeech } from '../speech';
 import { useLesson, useReplay, useShake, useTries, type ActivityProps } from './kit';
 
 const BALLOON_COLORS = ['#ef6b5b', '#4f9be8', '#f5c02e', '#5cbf6e', '#b07ce8'];
+const FLOWER_COLORS = ['#ff8fb8', '#b07ce8', '#4f9be8', '#ef6b5b'];
 
 function Thing({ kind, n }: { kind: CountObject; n: number }) {
-  return kind === 'eye' ? <Eye /> : <Balloon color={BALLOON_COLORS[n % BALLOON_COLORS.length]} />;
+  switch (kind) {
+    case 'eye':
+      return <Eye />;
+    case 'apple':
+      return <Apple />;
+    case 'flower':
+      return <Flower color={FLOWER_COLORS[n % FLOWER_COLORS.length]} />;
+    default:
+      return <Balloon color={BALLOON_COLORS[n % BALLOON_COLORS.length]} />;
+  }
 }
 
 export function CountTap({ act, onDone }: ActivityProps<CountTapActivity>) {

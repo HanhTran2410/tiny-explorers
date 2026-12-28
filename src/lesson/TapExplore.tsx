@@ -5,7 +5,7 @@ import { say, sfx, sleep, stopSpeech } from '../speech';
 import { useLesson, useReplay, type ActivityProps } from './kit';
 
 const PRAISE = { en: 'Great job!', vi: 'Bé giỏi quá!' };
-const LABEL: Record<BodyPart, string> = { eyes: '👀', ears: '👂', hands: '👐', feet: '🦶' };
+const LABEL: Record<BodyPart, string> = { eyes: '👀', ears: '👂', hands: '👐', feet: '🦶', nose: '👃', mouth: '👄' };
 
 export function TapExplore({ act, onDone }: ActivityProps<TapExploreActivity>) {
   const { log } = useLesson();

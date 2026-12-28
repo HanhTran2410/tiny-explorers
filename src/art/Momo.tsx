@@ -2,15 +2,33 @@ import type { PointerEvent } from 'react';
 import type { BodyPart, Pose } from '../content';
 
 type Pt = [number, number];
-type PoseDef = { left: Pt; right: Pt; lift: number; tuck: boolean };
+type PoseDef = {
+  left: Pt;
+  right: Pt;
+  /** Elbow control points; without one the arm gets a small outward bend. */
+  ctrlL?: Pt;
+  ctrlR?: Pt;
+  lift?: number;
+  tuck?: boolean;
+  eyes?: 'open' | 'closed';
+  mouth?: 'smile' | 'open' | 'wide';
+};
 
 // Hand positions per pose (viewBox 200 x 270). Shoulders sit at (62,158) and (138,158).
 const POSES: Record<Pose, PoseDef> = {
-  stand: { left: [52, 206], right: [148, 206], lift: 0, tuck: false },
-  happy: { left: [32, 172], right: [168, 172], lift: 0, tuck: false },
-  wave: { left: [52, 206], right: [170, 104], lift: 0, tuck: false },
-  clap: { left: [89, 176], right: [111, 176], lift: 0, tuck: false },
+  stand: { left: [52, 206], right: [148, 206], mouth: 'smile' },
+  happy: { left: [32, 172], right: [168, 172] },
+  wave: { left: [52, 206], right: [170, 104] },
+  clap: { left: [89, 176], right: [111, 176] },
   jump: { left: [34, 108], right: [166, 108], lift: 26, tuck: true },
+  // hands make "binoculars" around the eyes
+  see: { left: [80, 115], right: [120, 115], ctrlL: [30, 146], ctrlR: [170, 146] },
+  // hand cupped behind the ear, sound waves coming in
+  hear: { left: [52, 206], right: [160, 72], ctrlR: [192, 140] },
+  // a flower held under the nose, eyes closed
+  smell: { left: [52, 206], right: [130, 150], ctrlR: [180, 200], eyes: 'closed', mouth: 'smile' },
+  // an apple at the open mouth
+  eat: { left: [52, 206], right: [128, 152], ctrlR: [180, 200], mouth: 'wide' },
 };
 
 const SHOULDER_L: Pt = [62, 158];
@@ -31,17 +49,24 @@ const C = {
   eye: '#3a2418',
   blush: '#ff9f8c',
   motion: '#f7b32b',
+  apple: '#e8564a',
+  leaf: '#5cbf6e',
+  petal: '#ff8fb8',
 };
 
-/** Arm from shoulder to hand with a slight outward elbow bend. */
-function armPath([sx, sy]: Pt, [hx, hy]: Pt, side: 1 | -1) {
-  const mx = (sx + hx) / 2;
-  const my = (sy + hy) / 2;
-  const len = Math.hypot(hx - sx, hy - sy) || 1;
-  // Perpendicular, pointing away from the body on each side.
-  const px = (-(hy - sy) / len) * 10 * side;
-  const py = ((hx - sx) / len) * 10 * side;
-  return `M${sx} ${sy} Q${(mx + px).toFixed(1)} ${(my + py).toFixed(1)} ${hx} ${hy}`;
+/** Arm from shoulder to hand: through the given elbow control, or with a slight outward bend. */
+function armPath([sx, sy]: Pt, [hx, hy]: Pt, side: 1 | -1, ctrl?: Pt) {
+  let cx: number;
+  let cy: number;
+  if (ctrl) {
+    [cx, cy] = ctrl;
+  } else {
+    const len = Math.hypot(hx - sx, hy - sy) || 1;
+    // Perpendicular, pointing away from the body on each side.
+    cx = (sx + hx) / 2 + (-(hy - sy) / len) * 10 * side;
+    cy = (sy + hy) / 2 + ((hx - sx) / len) * 10 * side;
+  }
+  return `M${sx} ${sy} Q${cx.toFixed(1)} ${cy.toFixed(1)} ${hx} ${hy}`;
 }
 
 type Props = {
@@ -54,6 +79,8 @@ type Props = {
 /** Momo, the red panda who leads every lesson. Original character drawn for this app. */
 export function Momo({ pose = 'stand', highlight = null, onPartTap, className = '' }: Props) {
   const def = POSES[pose];
+  const lift = def.lift ?? 0;
+  const mouth = def.mouth ?? 'open';
   const part = (p: BodyPart) => ({
     className: `part part-${p}${highlight === p ? ' glow' : ''}${onPartTap ? ' tappable' : ''}`,
     onPointerDown: onPartTap
@@ -63,19 +90,25 @@ export function Momo({ pose = 'stand', highlight = null, onPartTap, className = 
         }
       : undefined,
   });
-  const clap = pose === 'clap';
 
-  const hand = ([x, y]: Pt) => (
-    <g {...part('hands')}>
-      <circle cx={x} cy={y} r="20" fill="transparent" />
-      {clap ? <ellipse cx={x} cy={y} rx="12" ry="20" fill={C.paw} /> : <circle cx={x} cy={y} r="12" fill={C.paw} />}
-    </g>
-  );
+  const hand = ([x, y]: Pt, side: 'l' | 'r') => {
+    let shape;
+    if (pose === 'clap') shape = <ellipse cx={x} cy={y} rx="12" ry="20" fill={C.paw} />;
+    else if (pose === 'see') shape = <circle cx={x} cy={y - 15} r="15" fill="none" stroke={C.paw} strokeWidth="8" />;
+    else if (pose === 'hear' && side === 'r') shape = <ellipse cx={x} cy={y} rx="11" ry="16" fill={C.paw} />;
+    else shape = <circle cx={x} cy={y} r="12" fill={C.paw} />;
+    return (
+      <g {...part('hands')}>
+        <circle cx={x} cy={y} r="20" fill="transparent" />
+        {shape}
+      </g>
+    );
+  };
 
   return (
     <svg viewBox="0 0 200 270" className={`momo pose-${pose} ${className}`} role="img" aria-label={`Momo ${pose}`}>
       {/* ground shadow: smaller when Momo is in the air */}
-      <ellipse className="shadow" cx="100" cy="261" rx={def.lift ? 30 : 48} ry="6" fill="#000" opacity={def.lift ? 0.08 : 0.12} />
+      <ellipse className="shadow" cx="100" cy="261" rx={lift ? 30 : 48} ry="6" fill="#000" opacity={lift ? 0.08 : 0.12} />
 
       {pose === 'jump' && (
         <g stroke={C.motion} strokeWidth="4" strokeLinecap="round">
@@ -85,7 +118,7 @@ export function Momo({ pose = 'stand', highlight = null, onPartTap, className = 
         </g>
       )}
 
-      <g transform={`translate(0 ${-def.lift})`}>
+      <g transform={`translate(0 ${-lift})`}>
         <g className="momo-body">
           {/* tail */}
           <g transform="rotate(35 150 210)">
@@ -137,33 +170,62 @@ export function Momo({ pose = 'stand', highlight = null, onPartTap, className = 
           <circle cx="134" cy="124" r="7" fill={C.blush} opacity="0.6" />
 
           <g {...part('eyes')}>
-            <rect x="60" y="82" width="80" height="34" fill="transparent" />
-            <g className="blink">
-              <circle cx="80" cy="100" r="9" fill={C.eye} />
-              <circle cx="83" cy="97" r="3" fill="#fff" />
-              <circle cx="120" cy="100" r="9" fill={C.eye} />
-              <circle cx="123" cy="97" r="3" fill="#fff" />
-            </g>
+            <rect x="62" y="84" width="76" height="28" fill="transparent" />
+            {def.eyes === 'closed' ? (
+              <g stroke={C.eye} strokeWidth="4" fill="none" strokeLinecap="round">
+                <path d="M71 101 q9 -9 18 0" />
+                <path d="M111 101 q9 -9 18 0" />
+              </g>
+            ) : (
+              <g className="blink">
+                <circle cx="80" cy="100" r="9" fill={C.eye} />
+                <circle cx="83" cy="97" r="3" fill="#fff" />
+                <circle cx="120" cy="100" r="9" fill={C.eye} />
+                <circle cx="123" cy="97" r="3" fill="#fff" />
+              </g>
+            )}
           </g>
-          <ellipse cx="100" cy="118" rx="8" ry="6" fill={C.eye} />
-          {pose === 'stand' ? (
-            <path d="M91 128 q9 9 18 0" stroke={C.eye} strokeWidth="3" fill="none" strokeLinecap="round" />
-          ) : (
-            // open happy mouth for actions
-            <path d="M90 127 q10 14 20 0 z" fill={C.eye} />
+          <g {...part('nose')}>
+            <ellipse cx="100" cy="118" rx="12" ry="9" fill="transparent" />
+            <ellipse cx="100" cy="118" rx="8" ry="6" fill={C.eye} />
+          </g>
+          <g {...part('mouth')}>
+            <ellipse cx="100" cy="133" rx="15" ry="9" fill="transparent" />
+            {mouth === 'smile' && <path d="M91 128 q9 9 18 0" stroke={C.eye} strokeWidth="3" fill="none" strokeLinecap="round" />}
+            {mouth === 'open' && <path d="M90 127 q10 14 20 0 z" fill={C.eye} />}
+            {mouth === 'wide' && <ellipse cx="98" cy="134" rx="9" ry="8" fill={C.eye} />}
+          </g>
+
+          {/* props held in the right hand sit under the hand */}
+          {pose === 'smell' && (
+            <g>
+              <path d="M130 150 q2 -14 -8 -24" stroke={C.leaf} strokeWidth="4" fill="none" strokeLinecap="round" />
+              <ellipse cx="138" cy="140" rx="8" ry="4" fill={C.leaf} transform="rotate(-30 138 140)" />
+              {[0, 72, 144, 216, 288].map((a) => (
+                <circle key={a} cx={120 + 11 * Math.cos(((a - 90) * Math.PI) / 180)} cy={124 + 11 * Math.sin(((a - 90) * Math.PI) / 180)} r="8" fill={C.petal} />
+              ))}
+              <circle cx="120" cy="124" r="6" fill={C.motion} />
+            </g>
+          )}
+          {pose === 'eat' && (
+            <g>
+              <circle cx="122" cy="138" r="14" fill={C.apple} />
+              <path d="M122 125 q1 -6 -2 -10" stroke={C.paw} strokeWidth="3" fill="none" strokeLinecap="round" />
+              <ellipse cx="128" cy="119" rx="6" ry="3" fill={C.leaf} transform="rotate(-25 128 119)" />
+            </g>
           )}
 
           {/* arms: the group carries the CSS animation around the shoulder */}
           <g className="arm arm-l">
-            <path d={armPath(SHOULDER_L, def.left, 1)} stroke={C.limb} strokeWidth="17" strokeLinecap="round" fill="none" />
-            {hand(def.left)}
+            <path d={armPath(SHOULDER_L, def.left, 1, def.ctrlL)} stroke={C.limb} strokeWidth="17" strokeLinecap="round" fill="none" />
+            {hand(def.left, 'l')}
           </g>
           <g className="arm arm-r">
-            <path d={armPath(SHOULDER_R, def.right, -1)} stroke={C.limb} strokeWidth="17" strokeLinecap="round" fill="none" />
-            {hand(def.right)}
+            <path d={armPath(SHOULDER_R, def.right, -1, def.ctrlR)} stroke={C.limb} strokeWidth="17" strokeLinecap="round" fill="none" />
+            {hand(def.right, 'r')}
           </g>
 
-          {clap && (
+          {pose === 'clap' && (
             <g className="motion" stroke={C.motion} strokeWidth="5" strokeLinecap="round">
               <line x1="70" y1="160" x2="56" y2="148" />
               <line x1="66" y1="178" x2="48" y2="178" />
@@ -177,6 +239,33 @@ export function Momo({ pose = 'stand', highlight = null, onPartTap, className = 
             <g className="motion" stroke={C.motion} strokeWidth="4" strokeLinecap="round" fill="none">
               <path d="M186 90 q9 16 0 32" />
               <path d="M152 90 q-9 16 0 32" />
+            </g>
+          )}
+          {pose === 'see' && (
+            <g className="motion" stroke={C.motion} strokeWidth="4" strokeLinecap="round">
+              <line x1="66" y1="74" x2="58" y2="64" />
+              <line x1="100" y1="70" x2="100" y2="58" />
+              <line x1="134" y1="74" x2="142" y2="64" />
+            </g>
+          )}
+          {pose === 'hear' && (
+            <g className="motion">
+              <g stroke={C.motion} strokeWidth="4" strokeLinecap="round" fill="none">
+                <path d="M178 52 q8 12 0 24" />
+                <path d="M190 44 q12 20 0 40" />
+              </g>
+              {/* a music note */}
+              <g fill={C.paw}>
+                <ellipse cx="180" cy="30" rx="7" ry="5" transform="rotate(-20 180 30)" />
+                <rect x="185" y="4" width="3.5" height="26" rx="1.5" />
+                <path d="M188 4 q10 4 8 14 q-2 -6 -8 -6 z" />
+              </g>
+            </g>
+          )}
+          {pose === 'smell' && (
+            <g className="motion" stroke={C.motion} strokeWidth="3" strokeLinecap="round" fill="none">
+              <path d="M106 110 q-4 -5 0 -10 q4 -5 0 -10" />
+              <path d="M140 108 q4 -5 0 -10 q-4 -5 0 -10" />
             </g>
           )}
         </g>

@@ -47,3 +47,27 @@ export function Eye() {
     </svg>
   );
 }
+
+export function Apple() {
+  return (
+    <svg viewBox="0 0 100 100" className="apple" aria-label="apple">
+      <path d="M50 28 C30 14 8 26 10 52 C12 78 32 96 50 88 C68 96 88 78 90 52 C92 26 70 14 50 28Z" fill="#e8564a" />
+      <path d="M50 28 q2 -12 -4 -20" stroke="#6b4331" strokeWidth="5" fill="none" strokeLinecap="round" />
+      <ellipse cx="62" cy="14" rx="12" ry="6" fill="#5cbf6e" transform="rotate(-25 62 14)" />
+      <ellipse cx="30" cy="44" rx="6" ry="11" fill="#fff" opacity="0.4" transform="rotate(20 30 44)" />
+    </svg>
+  );
+}
+
+export function Flower({ color }: { color: string }) {
+  return (
+    <svg viewBox="0 0 100 100" className="flower" aria-label="flower">
+      <path d="M50 58 L50 98" stroke="#5cbf6e" strokeWidth="6" strokeLinecap="round" />
+      <ellipse cx="62" cy="82" rx="12" ry="6" fill="#5cbf6e" transform="rotate(-30 62 82)" />
+      {[0, 72, 144, 216, 288].map((a) => (
+        <circle key={a} cx={50 + 18 * Math.cos(((a - 90) * Math.PI) / 180)} cy={38 + 18 * Math.sin(((a - 90) * Math.PI) / 180)} r="14" fill={color} />
+      ))}
+      <circle cx="50" cy="38" r="11" fill="#f7b32b" />
+    </svg>
+  );
+}
