@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-body-u01",
+  "level": 1,
+  "world": "me-and-my-body",
+  "title": { "en": "I Can Move!", "vi": "Tớ biết vận động!" },
+  "patterns": ["I have two {noun}.", "I can {verb}."],
+  "vocab": ["eyes", "ears", "hands", "feet", "clap", "jump", "wave"],
+  "sticker": "momo-jump",
+  "outro": { "en": "I can jump! Bye-bye!", "vi": "Tớ biết nhảy! Tạm biệt bé nhé!" },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        { "pose": "wave", "text": { "en": "Hi! I am Momo.", "vi": "Chào bạn! Tớ là Momo." } },
+        { "pose": "stand", "highlight": "eyes", "text": { "en": "I have two eyes.", "vi": "Tớ có hai con mắt." } },
+        { "pose": "happy", "highlight": "hands", "text": { "en": "I have two hands.", "vi": "Tớ có hai bàn tay." } },
+        { "pose": "clap", "text": { "en": "I can clap.", "vi": "Tớ biết vỗ tay." } },
+        { "pose": "jump", "text": { "en": "I can jump.", "vi": "Tớ biết nhảy." } },
+        { "pose": "wave", "text": { "en": "I can wave. Bye-bye!", "vi": "Tớ biết vẫy tay. Tạm biệt!" } }
+      ]
+    },
+    {
+      "id": "explore",
+      "type": "tap_explore",
+      "skill": "vocab:body",
+      "instruction": {
+        "en": "Tap Momo's eyes, ears, hands and feet.",
+        "vi": "Bé chạm vào mắt, tai, tay và chân của Momo nhé!"
+      },
+      "spots": [
+        { "part": "eyes", "say": { "en": "I have two eyes.", "vi": "Tớ có hai con mắt." } },
+        { "part": "ears", "say": { "en": "I have two ears.", "vi": "Tớ có hai cái tai." } },
+        { "part": "hands", "say": { "en": "I have two hands.", "vi": "Tớ có hai bàn tay." } },
+        { "part": "feet", "say": { "en": "I have two feet.", "vi": "Tớ có hai bàn chân." } }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening",
+      "instruction": { "en": "Listen and tap the right picture.", "vi": "Bé nghe và chạm vào tranh đúng nhé!" },
+      "items": [
+        { "prompt": { "en": "I can jump." }, "options": ["jump", "clap"], "answerId": "jump" },
+        { "prompt": { "en": "I can clap." }, "options": ["wave", "clap"], "answerId": "clap" },
+        { "prompt": { "en": "I can wave." }, "options": ["wave", "jump"], "answerId": "wave" }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": { "en": "Listen and say it with Momo.", "vi": "Bé nghe rồi nói theo Momo nhé!" },
+      "lines": [
+        { "en": "clap", "vi": "vỗ tay" },
+        { "en": "I can clap.", "vi": "Tớ biết vỗ tay." },
+        { "en": "jump", "vi": "nhảy" },
+        { "en": "I can jump.", "vi": "Tớ biết nhảy." }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-3",
+      "items": [
+        {
+          "instruction": { "en": "How many eyes? Tap and count.", "vi": "Bé chạm và đếm xem Momo có mấy con mắt nào?" },
+          "object": "eye",
+          "count": 2,
+          "options": [1, 2, 3],
+          "conclusion": { "en": "I have two eyes.", "vi": "Tớ có hai con mắt." }
+        },
+        {
+          "instruction": { "en": "How many balloons? Tap and count.", "vi": "Bé chạm và đếm xem có mấy quả bóng bay nào?" },
+          "object": "balloon",
+          "count": 3,
+          "options": [2, 3, 1],
+          "conclusion": { "en": "Three balloons!", "vi": "Ba quả bóng bay!" }
+        }
+      ]
+    },
+    {
+      "id": "match",
+      "type": "pattern",
+      "skill": "math:match-shape",
+      "instruction": { "en": "Find the same shape.", "vi": "Bé tìm hình giống hệt rồi đặt vào ô trống nhé!" },
+      "items": [
+        {
+          "target": { "id": "t1", "shape": "circle", "color": "#ef6b5b" },
+          "options": [
+            { "id": "a", "shape": "circle", "color": "#ef6b5b" },
+            { "id": "b", "shape": "square", "color": "#4f9be8" },
+            { "id": "c", "shape": "triangle", "color": "#f5c02e" }
+          ],
+          "answerId": "a",
+          "conclusion": { "en": "A circle and a circle. Same!", "vi": "Hình tròn và hình tròn. Giống nhau rồi!" }
+        },
+        {
+          "target": { "id": "t2", "shape": "triangle", "color": "#5cbf6e" },
+          "options": [
+            { "id": "a", "shape": "circle", "color": "#ef6b5b" },
+            { "id": "b", "shape": "triangle", "color": "#5cbf6e" },
+            { "id": "c", "shape": "star", "color": "#f5c02e" }
+          ],
+          "answerId": "b",
+          "conclusion": { "en": "A triangle and a triangle. Same!", "vi": "Hình tam giác và hình tam giác. Giống nhau rồi!" }
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:odd-one-out",
+      "instruction": { "en": "Which one is not a circle?", "vi": "Hình nào không phải hình tròn?" },
+      "items": [
+        {
+          "options": [
+            { "id": "a", "shape": "circle", "color": "#4f9be8" },
+            { "id": "b", "shape": "square", "color": "#4f9be8" },
+            { "id": "c", "shape": "circle", "color": "#4f9be8" }
+          ],
+          "answerId": "b",
+          "conclusion": { "en": "A square. It is not a circle.", "vi": "Hình vuông. Không phải hình tròn." }
+        },
+        {
+          "options": [
+            { "id": "a", "shape": "circle", "color": "#ef6b5b" },
+            { "id": "b", "shape": "circle", "color": "#f5c02e" },
+            { "id": "c", "shape": "star", "color": "#ef6b5b" }
+          ],
+          "answerId": "c",
+          "conclusion": { "en": "A star. It is not a circle.", "vi": "Ngôi sao. Không phải hình tròn." }
+        }
+      ]
+    }
+  ]
+}

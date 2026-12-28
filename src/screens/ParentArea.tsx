@@ -1,0 +1,208 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { exportBackup, readBackup } from '../backup';
+import type { Manifest } from '../content';
+import { isPersisted } from '../db';
+import { pickVoice } from '../speech';
+import { today, useApp } from '../state';
+import { applyUpdate, checkForUpdate, useUpdateState, type UpdateState } from '../update';
+
+// The parent area is for Vietnamese parents, so its text is Vietnamese.
+
+const LIMITS = [10, 15, 20, 30, 45, 60];
+
+const SKILL_NAMES: Record<string, string> = {
+  listening: 'Nghe hiểu câu',
+  'vocab:body': 'Từ vựng cơ thể',
+  speaking: 'Nói theo',
+  'math:count-3': 'Đếm đến 3',
+  'math:match-shape': 'Ghép hình giống nhau',
+  'math:odd-one-out': 'Tìm hình khác nhóm',
+};
+
+function updateText(u: UpdateState, contentVersion: string) {
+  switch (u.status) {
+    case 'dev':
+      return 'Bản chạy thử trên máy dev, không kiểm tra cập nhật.';
+    case 'checking':
+      return 'Đang kiểm tra…';
+    case 'available':
+      return `Có bản mới${u.remote ? `: app ${u.remote.app} · nội dung ${u.remote.content}` : ''}.`;
+    case 'latest':
+      return `Đang dùng bản mới nhất (nội dung ${contentVersion}).`;
+    case 'offline':
+      return 'Chưa kiểm tra được, đang học offline.';
+    default:
+      return 'Chưa kiểm tra.';
+  }
+}
+
+export function ParentArea({ manifest, onClose }: { manifest: Manifest; onClose: () => void }) {
+  const { settings, progress, updateSettings, replaceAll } = useApp();
+  const upd = useUpdateState();
+  const [persisted, setPersisted] = useState<boolean | null>(null);
+  const [message, setMessage] = useState('');
+  const fileRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    void isPersisted().then(setPersisted);
+    void checkForUpdate(true);
+  }, []);
+
+  const minutesToday = progress.usage.date === today() ? Math.round(progress.usage.seconds / 60) : 0;
+
+  const skills = useMemo(() => {
+    const by = new Map<string, { n: number; first: number }>();
+    for (const a of progress.log) {
+      const s = by.get(a.skill) ?? { n: 0, first: 0 };
+      s.n++;
+      if (a.correct) s.first++;
+      by.set(a.skill, s);
+    }
+    return [...by.entries()];
+  }, [progress.log]);
+
+  const enVoice = pickVoice('en');
+  const viVoice = pickVoice('vi');
+
+  const doImport = async (file: File | undefined) => {
+    if (!file) return;
+    try {
+      const data = await readBackup(file);
+      if (!window.confirm('Thay tiến độ hiện tại bằng dữ liệu trong file sao lưu?')) return;
+      replaceAll(data.settings, data.progress);
+      setMessage('Đã nhập tiến độ từ file sao lưu.');
+    } catch (e) {
+      setMessage(
+        (e as Error).message === 'newer-version'
+          ? 'File sao lưu được tạo từ bản app mới hơn. Hãy cập nhật app trước.'
+          : 'File này không phải file sao lưu của Tiny Explorers.',
+      );
+    }
+  };
+
+  return (
+    <div className="parent">
+      <div className="parent-panel">
+        <header>
+          <h2>Khu vực phụ huynh</h2>
+          <button className="close" onClick={onClose} aria-label="Đóng">
+            ✕
+          </button>
+        </header>
+
+        <section>
+          <h3>Ngôn ngữ nghe</h3>
+          <div className="seg">
+            {(['vi', 'en'] as const).map((l) => (
+              <button
+                key={l}
+                className={settings.lang === l && !settings.langLocked ? 'on' : ''}
+                onClick={() => updateSettings({ lang: l, langDefault: l })}
+              >
+                {l === 'vi' ? 'Có tiếng Việt' : 'Chỉ tiếng Anh'}
+              </button>
+            ))}
+          </div>
+          <label className="check-row">
+            <input type="checkbox" checked={settings.langLocked} onChange={(e) => updateSettings({ langLocked: e.target.checked })} />
+            Khoá chỉ nghe tiếng Anh (ẩn nút EN/VI của bé)
+          </label>
+          <p className="muted">
+            Giọng tiếng Anh: {enVoice ? enVoice.name : 'không tìm thấy'} · Giọng tiếng Việt:{' '}
+            {viVoice ? viVoice.name : 'chưa có — tải trong Cài đặt > Trợ năng > Nội dung được đọc > Giọng nói > Tiếng Việt'}
+          </p>
+        </section>
+
+        <section>
+          <h3>Thời gian học mỗi ngày</h3>
+          <div className="seg">
+            {LIMITS.map((m) => (
+              <button key={m} className={settings.dailyLimitMin === m ? 'on' : ''} onClick={() => updateSettings({ dailyLimitMin: m })}>
+                {m} phút
+              </button>
+            ))}
+          </div>
+          <p className="muted">Hôm nay bé đã học khoảng {minutesToday} phút.</p>
+        </section>
+
+        <section>
+          <h3>Tiến độ</h3>
+          {manifest.units.map((u) => {
+            const p = progress.units[u.id];
+            return (
+              <p key={u.id}>
+                <b>{u.title.en}</b>:{' '}
+                {p?.completed
+                  ? `đã học xong ${p.plays} lần`
+                  : p
+                    ? `đang ở hoạt động ${p.activityIndex + 1}`
+                    : 'chưa học'}
+              </p>
+            );
+          })}
+          {skills.length > 0 && (
+            <table className="skills">
+              <thead>
+                <tr>
+                  <th>Kỹ năng</th>
+                  <th>Số câu</th>
+                  <th>Đúng ngay lần đầu</th>
+                </tr>
+              </thead>
+              <tbody>
+                {skills.map(([skill, s]) => (
+                  <tr key={skill}>
+                    <td>{SKILL_NAMES[skill] ?? skill}</td>
+                    <td>{s.n}</td>
+                    <td>{Math.round((s.first / s.n) * 100)}%</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
+        </section>
+
+        <section>
+          <h3>Sao lưu tiến độ</h3>
+          <p className="muted">
+            Nên xuất file mỗi tuần và lưu vào Tệp. iPad có thể xoá dữ liệu khi máy gần đầy bộ nhớ.
+            {persisted === false && ' Lưu ý: trình duyệt chưa xác nhận giữ dữ liệu lâu dài, hãy mở app từ Màn hình chính.'}
+          </p>
+          <div className="row">
+            <button className="btn" onClick={() => void exportBackup(settings, progress)}>
+              Xuất file sao lưu
+            </button>
+            <button className="btn ghost" onClick={() => fileRef.current?.click()}>
+              Nhập file sao lưu
+            </button>
+            <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={(e) => void doImport(e.target.files?.[0])} />
+          </div>
+          {message && <p className="note">{message}</p>}
+        </section>
+
+        <section>
+          <h3>Phiên bản</h3>
+          <p>
+            App {__APP_VERSION__} · Nội dung {manifest.contentVersion}
+            <span className="muted"> · build {new Date(__BUILT_AT__).toLocaleString('vi-VN')}</span>
+          </p>
+          <p className="muted">
+            {updateText(upd, manifest.contentVersion)}
+            {upd.lastCheck && ` Kiểm tra lúc ${new Date(upd.lastCheck).toLocaleTimeString('vi-VN')}.`}
+          </p>
+          {upd.status === 'available' && upd.remote?.notes?.vi && <p className="note">{upd.remote.notes.vi}</p>}
+          <div className="row">
+            <button className="btn ghost" onClick={() => void checkForUpdate(true)} disabled={upd.status === 'checking' || upd.status === 'dev'}>
+              Kiểm tra cập nhật
+            </button>
+            {upd.status === 'available' && (
+              <button className="btn" onClick={() => void applyUpdate()}>
+                Cập nhật ngay
+              </button>
+            )}
+          </div>
+        </section>
+      </div>
+    </div>
+  );
+}

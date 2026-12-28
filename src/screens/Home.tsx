@@ -1,0 +1,72 @@
+import { useEffect } from 'react';
+import { Momo } from '../art/Momo';
+import type { Manifest, UnitEntry } from '../content';
+import { say, sfx, stopSpeech } from '../speech';
+import { useApp } from '../state';
+import { LangToggle } from '../ui/LangToggle';
+import { ParentGate } from '../ui/ParentGate';
+import { StickerBadge } from '../ui/StickerBadge';
+
+type Props = { manifest: Manifest; onOpenUnit: (u: UnitEntry) => void; onParent: () => void };
+
+// Let Momo's greeting from the start screen finish first.
+const HELLO_DONE_MS = 4500;
+const PICK = { en: "Let's play! Tap the star.", vi: 'Mình cùng chơi nhé! Bé chạm vào ngôi sao nào.' };
+
+export function Home({ manifest, onOpenUnit, onParent }: Props) {
+  const { progress, lang } = useApp();
+
+  useEffect(() => {
+    const id = window.setTimeout(() => void say(PICK, 'instruction'), HELLO_DONE_MS);
+    return () => {
+      window.clearTimeout(id);
+      stopSpeech();
+    };
+  }, []);
+
+  return (
+    <div className="screen home">
+      <header className="topbar">
+        <ParentGate onOpen={onParent} />
+        <div className="grow" />
+        <LangToggle onChange={() => void say(PICK, 'instruction')} />
+      </header>
+      <div className="map">
+        <svg className="path" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M60 220 C 250 40, 400 300, 560 150 S 860 60, 960 180" />
+        </svg>
+        {manifest.units.map((u) => {
+          const p = progress.units[u.id];
+          return (
+            <button
+              key={u.id}
+              className={`node current${p?.completed ? ' done' : ''}`}
+              onClick={() => {
+                sfx('tap');
+                onOpenUnit(u);
+              }}
+            >
+              <span className="star">{p?.completed ? '★' : '☆'}</span>
+              <span className="label">{u.title.en}</span>
+              {lang === 'vi' && u.title.vi && <small>{u.title.vi}</small>}
+            </button>
+          );
+        })}
+        {(manifest.comingSoon ?? []).map((c, i) => (
+          <div key={i} className="node locked" aria-label="Coming soon">
+            <span className="star">🔒</span>
+            <span className="label">{c.title.en}</span>
+          </div>
+        ))}
+      </div>
+      <Momo pose="happy" className="home-momo" />
+      <footer className="album">
+        {progress.stickers.length === 0 ? (
+          <div className="album-empty">⭐</div>
+        ) : (
+          progress.stickers.map((s) => <StickerBadge key={s} id={s} className="small" />)
+        )}
+      </footer>
+    </div>
+  );
+}

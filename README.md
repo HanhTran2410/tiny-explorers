@@ -1,0 +1,52 @@
+# Tiny Explorers – MVP 1
+
+App học tiếng Anh + toán tư duy cho bé 3–5 tuổi, chạy trên iPad dạng PWA (thêm vào Màn hình chính), không cần tài khoản.
+MVP 1 gồm một bài: **"I Can Move!"** (Level 1 – Me & My Body), đúng theo bài mẫu trong spec v0.3.
+
+## Chạy thử
+
+```bash
+npm install
+npm run dev          # http://localhost:5173 và địa chỉ mạng LAN để mở trên iPad
+npm run build        # ra thư mục dist/ (kèm service worker và version.json)
+npm run preview      # chạy bản build ở http://localhost:4173
+```
+
+Mở bằng địa chỉ LAN trên iPad (cùng Wi-Fi) là học thử được ngay. Để **cài lên Màn hình chính và học offline**,
+iPad cần HTTPS: đưa thư mục `dist/` lên Cloudflare Pages, Netlify hoặc GitHub Pages
+(kéo thả thư mục `dist/` vào Netlify Drop là cách nhanh nhất), rồi Safari → Chia sẻ → Thêm vào MH chính.
+
+## Ra bản mới
+
+1. Sửa nội dung hoặc code.
+2. Tăng `version` trong `package.json` (app) và/hoặc `contentVersion` trong `public/content/manifest.json` (nội dung).
+3. Ghi chú thay đổi vào `release-notes.json` (hiện cho bố mẹ trong khu phụ huynh).
+4. `npm run build` rồi đưa `dist/` lên hosting.
+
+App đọc `version.json` khi mở (tối đa 1 lần/giờ) hoặc khi bố mẹ bấm **Kiểm tra cập nhật**. Có bản mới thì khu phụ huynh
+hiện nút **Cập nhật ngay**; nếu không bấm, bản mới tự áp dụng ở màn hình mở đầu lần sau. Trước khi cập nhật, app tự
+lưu một bản sao tiến độ (`progress_backup` trong IndexedDB).
+
+## Cấu trúc
+
+| Đường dẫn | Nội dung |
+| --- | --- |
+| `public/content/manifest.json` | Danh sách unit + `contentVersion` |
+| `public/content/L1/me-and-my-body/u01/unit.json` | Bài "I Can Move!" (schema v1) |
+| `src/content.ts` | Kiểu dữ liệu schema v1 và hàm tải bài |
+| `src/speech.ts` | Giọng đọc theo quy tắc EN/VI, hiệu ứng âm thanh, mở khoá âm thanh iPad |
+| `src/state.tsx`, `src/db.ts` | Cài đặt + tiến độ trong IndexedDB, `progressVersion` |
+| `src/update.ts` | Kiểm tra `version.json`, service worker, cập nhật |
+| `src/lesson/*` | 7 dạng hoạt động: story, tap_explore, listen_pick, say_it, count_tap, pattern, odd_one_out |
+| `src/screens/*` | Màn mở đầu, bản đồ, bài học, sticker, hết giờ, khu phụ huynh |
+| `src/art/*` | Momo và hình khối vẽ bằng SVG |
+| `scripts/make-icons.mjs` | Vẽ icon PNG (`npm run icons`) |
+
+## Tạm thời trong MVP 1 (khác spec, sẽ thay sau)
+
+- **Giọng đọc:** dùng giọng có sẵn của iPadOS (Web Speech), chưa phải file audio Azure TTS. Giọng tiếng Việt cần tải trên
+  iPad: Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Việt (Linh). Chưa có giọng Việt thì app tự đọc tiếng Anh.
+- **Tô sáng từng từ:** dùng sự kiện từ của giọng đọc nếu có, không thì ước lượng theo độ dài câu.
+- **Hình:** Momo và hình khối tự vẽ SVG, chưa dùng bộ vector mua.
+- **Cache offline:** MVP 1 chỉ có 1 unit nên cache toàn bộ; cơ chế "unit đang học + 1 unit kế" làm khi có nhiều unit.
+- **sort:** chưa làm vì bài "I Can Move!" không dùng.

@@ -1,0 +1,99 @@
+// Content schema v1. Lessons are data: the app only plays what the pipeline packaged.
+
+export type Lang = 'en' | 'vi';
+/** Everything spoken has an English text and, for the EN/VI switch, a Vietnamese one. */
+export type Say = { en: string; vi?: string };
+
+export type Pose = 'stand' | 'wave' | 'clap' | 'jump' | 'happy';
+export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet';
+export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
+export type ShapeItem = { id: string; shape: ShapeKind; color: string };
+export type CountObject = 'eye' | 'balloon';
+
+type Base = { id: string; skill: string };
+
+export type StoryActivity = Base & {
+  type: 'story';
+  pages: { pose: Pose; highlight?: BodyPart; text: Say }[];
+};
+export type TapExploreActivity = Base & {
+  type: 'tap_explore';
+  instruction: Say;
+  spots: { part: BodyPart; say: Say }[];
+};
+export type ListenPickActivity = Base & {
+  type: 'listen_pick';
+  instruction: Say;
+  items: { prompt: Say; options: Pose[]; answerId: Pose }[];
+};
+export type SayItActivity = Base & {
+  type: 'say_it';
+  instruction: Say;
+  lines: Say[];
+};
+export type CountTapActivity = Base & {
+  type: 'count_tap';
+  items: { instruction: Say; object: CountObject; count: number; options: number[]; conclusion: Say }[];
+};
+export type PatternActivity = Base & {
+  type: 'pattern';
+  instruction: Say;
+  items: { target: ShapeItem; options: ShapeItem[]; answerId: string; conclusion: Say }[];
+};
+export type OddOneOutActivity = Base & {
+  type: 'odd_one_out';
+  instruction: Say;
+  items: { options: ShapeItem[]; answerId: string; conclusion: Say }[];
+};
+
+export type Activity =
+  | StoryActivity
+  | TapExploreActivity
+  | ListenPickActivity
+  | SayItActivity
+  | CountTapActivity
+  | PatternActivity
+  | OddOneOutActivity;
+
+export type Unit = {
+  schemaVersion: 1;
+  id: string;
+  level: 1 | 2 | 3;
+  world: string;
+  title: Say;
+  sticker: string;
+  outro: Say;
+  activities: Activity[];
+};
+
+export type UnitEntry = { id: string; level: number; world: string; title: Say; path: string; sticker: string };
+export type Manifest = { contentVersion: string; units: UnitEntry[]; comingSoon?: { title: Say }[] };
+
+const SUPPORTED_SCHEMA = 1;
+
+async function getJson<T>(path: string): Promise<T> {
+  const res = await fetch(path);
+  if (!res.ok) throw new Error(`Cannot load ${path}: HTTP ${res.status}`);
+  return (await res.json()) as T;
+}
+
+export function loadManifest(): Promise<Manifest> {
+  return getJson<Manifest>('content/manifest.json');
+}
+
+export async function loadUnit(entry: UnitEntry): Promise<Unit> {
+  const unit = await getJson<Unit>(entry.path);
+  if (unit.schemaVersion !== SUPPORTED_SCHEMA) {
+    throw new Error(`Unit ${entry.id} uses schema ${unit.schemaVersion}, this app reads schema ${SUPPORTED_SCHEMA}`);
+  }
+  return unit;
+}
+
+export function shuffle<T>(items: readonly T[]): T[] {
+  const out = [...items];
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}

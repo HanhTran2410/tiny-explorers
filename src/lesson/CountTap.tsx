@@ -1,0 +1,125 @@
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { Balloon, Eye } from '../art/Shapes';
+import type { CountObject, CountTapActivity } from '../content';
+import { numberWord, say, sfx, sleep, stopSpeech } from '../speech';
+import { useLesson, useReplay, useShake, useTries, type ActivityProps } from './kit';
+
+const BALLOON_COLORS = ['#ef6b5b', '#4f9be8', '#f5c02e', '#5cbf6e', '#b07ce8'];
+
+function Thing({ kind, n }: { kind: CountObject; n: number }) {
+  return kind === 'eye' ? <Eye /> : <Balloon color={BALLOON_COLORS[n % BALLOON_COLORS.length]} />;
+}
+
+export function CountTap({ act, onDone }: ActivityProps<CountTapActivity>) {
+  const { log } = useLesson();
+  const [index, setIndex] = useState(0);
+  const item = act.items[index];
+  // counted[k] = the number said when object k was tapped (0 = not counted yet)
+  const [counted, setCounted] = useState<number[]>(() => Array(item.count).fill(0));
+  const countedRef = useRef<number[]>(counted);
+  const tries = useTries();
+  const { shaking, shake } = useShake();
+  const [solved, setSolved] = useState(false);
+  const busy = useRef(false);
+
+  const ask = useCallback((slow = false) => void say(item.instruction, 'instruction', { slow }), [item]);
+
+  useEffect(() => {
+    ask();
+    return () => stopSpeech();
+  }, [ask]);
+
+  useReplay((slow) => ask(slow));
+
+  const setCount = (next: number[]) => {
+    countedRef.current = next;
+    setCounted(next);
+  };
+
+  const tapThing = (k: number) => {
+    if (busy.current || countedRef.current[k]) return;
+    const n = Math.max(0, ...countedRef.current) + 1;
+    const next = [...countedRef.current];
+    next[k] = n;
+    setCount(next);
+    sfx('tap');
+    void say({ en: numberWord(n) }, 'word');
+  };
+
+  /** Momo counts every object aloud, then picks the number. */
+  const demoCount = async () => {
+    setCount(Array(item.count).fill(0));
+    for (let k = 0; k < item.count; k++) {
+      await sleep(250);
+      const next = [...countedRef.current];
+      next[k] = k + 1;
+      setCount(next);
+      await say({ en: numberWord(k + 1) }, 'word');
+    }
+  };
+
+  const finishItem = async (demo: boolean) => {
+    busy.current = true;
+    if (demo) await demoCount();
+    setSolved(true);
+    sfx('right');
+    log(act, index, { tries: tries.triesRef.current + 1, hint: tries.hint, demo });
+    await say(item.conclusion, 'learn');
+    await sleep(300);
+    if (index + 1 >= act.items.length) {
+      onDone();
+      return;
+    }
+    const nextItem = act.items[index + 1];
+    tries.reset();
+    setSolved(false);
+    setCount(Array(nextItem.count).fill(0));
+    busy.current = false;
+    setIndex(index + 1);
+  };
+
+  const choose = (n: number) => {
+    if (busy.current) return;
+    if (n === item.count) {
+      void finishItem(false);
+      return;
+    }
+    sfx('wrong');
+    void shake(String(n));
+    const step = tries.wrong();
+    if (step === 'demo') void finishItem(true);
+    else if (step === 'hint') {
+      setCount(Array(item.count).fill(0));
+      void say({ en: "Let's count together.", vi: 'Mình cùng đếm lại nhé!' }, 'instruction');
+    } else ask();
+  };
+
+  return (
+    <div className="count">
+      <div className={`things things-${item.object}`}>
+        {counted.map((c, k) => (
+          <button key={`${index}-${k}`} className={`thing${c ? ' counted' : ''}${tries.hint && !c ? ' hint' : ''}`} onClick={() => tapThing(k)}>
+            <Thing kind={item.object} n={k} />
+            {c > 0 && <span className="badge">{c}</span>}
+          </button>
+        ))}
+      </div>
+      <div className="numbers">
+        {item.options.map((n) => (
+          <button
+            key={`${index}-${n}`}
+            className={['num', shaking === String(n) ? 'shake' : '', solved && n === item.count ? 'right' : '', solved && n !== item.count ? 'fade' : ''].join(' ')}
+            onClick={() => choose(n)}
+          >
+            <span className="digit">{n}</span>
+            <span className="dots">
+              {Array.from({ length: n }, (_, i) => (
+                <i key={i} />
+              ))}
+            </span>
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}

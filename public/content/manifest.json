@@ -1,0 +1,17 @@
+{
+  "contentVersion": "2026.12.28-1",
+  "units": [
+    {
+      "id": "L1-body-u01",
+      "level": 1,
+      "world": "me-and-my-body",
+      "title": { "en": "I Can Move!", "vi": "Tớ biết vận động!" },
+      "path": "content/L1/me-and-my-body/u01/unit.json",
+      "sticker": "momo-jump"
+    }
+  ],
+  "comingSoon": [
+    { "title": { "en": "My Face", "vi": "Khuôn mặt của tớ" } },
+    { "title": { "en": "I Am Happy", "vi": "Tớ vui lắm" } }
+  ]
+}
