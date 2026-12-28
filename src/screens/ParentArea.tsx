@@ -39,6 +39,8 @@ const SKILL_NAMES: Record<string, string> = {
   'logic:grow': 'Suy luận: cây lớn lên theo thứ tự',
   'vocab:jobs': 'Nghề nghiệp',
   'logic:who-helps': 'Suy luận: ai giúp mình',
+  'vocab:party': 'Lễ hội, sinh nhật',
+  'math:age-candles': 'Đếm nến theo tuổi',
   speaking: 'Nói theo',
   'math:count-3': 'Đếm đến 3',
   'math:match-shape': 'Ghép hình giống nhau',

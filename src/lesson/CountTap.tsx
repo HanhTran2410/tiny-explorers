@@ -3,6 +3,7 @@ import { AnimalIcon } from '../art/Animals';
 import { FamilyPerson } from '../art/Family';
 import { FoodIcon } from '../art/Food';
 import { GardenIcon } from '../art/Garden';
+import { PartyIcon } from '../art/Party';
 import { PlayIcon } from '../art/Playground';
 import { SchoolIcon } from '../art/School';
 import { VehicleIcon } from '../art/Vehicles';
@@ -66,6 +67,10 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
     case 'carrot':
     case 'helmet':
       return <JobIcon kind={kind} />;
+    case 'candle':
+    case 'gift':
+    case 'lantern':
+      return <PartyIcon kind={kind} n={n} />;
     case 'family':
       return <FamilyPerson who={FAMILY_COUNT[n % FAMILY_COUNT.length]} />;
     default:

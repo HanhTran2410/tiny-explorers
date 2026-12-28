@@ -1,0 +1,426 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-party-u01",
+  "level": 1,
+  "world": "festivals-fun",
+  "title": {
+    "en": "Party Time!",
+    "vi": "Ngày hội vui"
+  },
+  "patterns": [
+    "It is my birthday!",
+    "This is a {thing}.",
+    "Thank you!"
+  ],
+  "vocab": [
+    "birthday",
+    "cake",
+    "candles",
+    "gift",
+    "star lantern",
+    "fireworks",
+    "thank you"
+  ],
+  "sticker": "party",
+  "outro": {
+    "en": "Happy birthday! Bye-bye!",
+    "vi": "Chúc mừng sinh nhật! Tạm biệt bé nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. I love parties!",
+            "vi": "Chào bạn! Tớ là Momo. Tớ thích ngày hội lắm!"
+          }
+        },
+        {
+          "pose": "party",
+          "text": {
+            "en": "It is my birthday! Happy birthday to me!",
+            "vi": "Hôm nay là sinh nhật tớ! Chúc mừng sinh nhật tớ!"
+          }
+        },
+        {
+          "pose": "cake",
+          "text": {
+            "en": "This is my cake. I am four!",
+            "vi": "Đây là bánh của tớ. Tớ bốn tuổi rồi!"
+          }
+        },
+        {
+          "pose": "gift",
+          "text": {
+            "en": "This is a gift for me. Thank you!",
+            "vi": "Đây là quà cho tớ. Cảm ơn bạn!"
+          }
+        },
+        {
+          "pose": "lantern",
+          "text": {
+            "en": "This is a star lantern. It glows at night.",
+            "vi": "Đây là đèn ông sao. Đèn sáng vào ban đêm."
+          }
+        },
+        {
+          "pose": "fireworks",
+          "text": {
+            "en": "Look at the fireworks! Boom, boom!",
+            "vi": "Nhìn pháo hoa kìa! Bùm, bùm!"
+          }
+        },
+        {
+          "pose": "clap",
+          "text": {
+            "en": "Let us sing and clap. Yay!",
+            "vi": "Mình cùng hát và vỗ tay nào. Yay!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "vocab:party",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "This is a cake."
+          },
+          "options": [
+            "gift",
+            "cake"
+          ],
+          "answerId": "cake"
+        },
+        {
+          "prompt": {
+            "en": "This is a star lantern."
+          },
+          "options": [
+            "lantern",
+            "fireworks"
+          ],
+          "answerId": "lantern"
+        },
+        {
+          "prompt": {
+            "en": "This is a gift."
+          },
+          "options": [
+            "gift",
+            "party"
+          ],
+          "answerId": "gift"
+        },
+        {
+          "prompt": {
+            "en": "Look at the fireworks!"
+          },
+          "options": [
+            "cake",
+            "fireworks"
+          ],
+          "answerId": "fireworks"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "Happy birthday!",
+          "vi": "Chúc mừng sinh nhật!"
+        },
+        {
+          "en": "It is my birthday! Happy birthday!",
+          "vi": "Hôm nay là sinh nhật tớ! Chúc mừng sinh nhật!"
+        },
+        {
+          "en": "Thank you!",
+          "vi": "Cảm ơn bạn!"
+        },
+        {
+          "en": "This is a gift for me. Thank you!",
+          "vi": "Đây là quà cho tớ. Cảm ơn bạn!"
+        }
+      ]
+    },
+    {
+      "id": "need",
+      "type": "listen_pick",
+      "skill": "logic:what-for",
+      "instruction": {
+        "en": "Think and tap.",
+        "vi": "Bé nghĩ rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "It is my birthday. What do I need?"
+          },
+          "options": [
+            "umbrella",
+            "cake"
+          ],
+          "answerId": "cake",
+          "conclusion": {
+            "en": "It is my birthday. I need a cake!",
+            "vi": "Sinh nhật tớ. Tớ cần bánh kem!"
+          }
+        },
+        {
+          "prompt": {
+            "en": "It is dark. What can glow?"
+          },
+          "options": [
+            "lantern",
+            "gift"
+          ],
+          "answerId": "lantern",
+          "conclusion": {
+            "en": "The star lantern glows at night.",
+            "vi": "Đèn ông sao sáng vào ban đêm."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Boom, boom! What is it?"
+          },
+          "options": [
+            "fireworks",
+            "cake"
+          ],
+          "answerId": "fireworks",
+          "conclusion": {
+            "en": "Fireworks! Boom, boom!",
+            "vi": "Pháo hoa! Bùm, bùm!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:age-candles",
+      "items": [
+        {
+          "instruction": {
+            "en": "Momo is four. How many candles? Tap and count.",
+            "vi": "Momo bốn tuổi. Bé chạm và đếm xem có mấy cây nến nào?"
+          },
+          "object": "candle",
+          "count": 4,
+          "options": [
+            3,
+            4,
+            2
+          ],
+          "conclusion": {
+            "en": "Four candles. I am four!",
+            "vi": "Bốn cây nến. Tớ bốn tuổi!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many gifts? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy hộp quà nào?"
+          },
+          "object": "gift",
+          "count": 3,
+          "options": [
+            3,
+            2,
+            4
+          ],
+          "conclusion": {
+            "en": "Three gifts! Thank you!",
+            "vi": "Ba hộp quà! Cảm ơn nhé!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:odd-one-out",
+      "instruction": {
+        "en": "Which one is different? Tap it.",
+        "vi": "Hình nào khác các hình còn lại? Bé chạm nhé!"
+      },
+      "items": [
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#e8564a"
+            },
+            {
+              "id": "c",
+              "shape": "star",
+              "color": "#f5c02e"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "The red star. The others are yellow.",
+            "vi": "Ngôi sao màu đỏ. Các ngôi sao kia màu vàng."
+          }
+        },
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "triangle",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "b",
+              "shape": "heart",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "c",
+              "shape": "heart",
+              "color": "#ff6f91"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "A triangle. The others are hearts.",
+            "vi": "Hình tam giác. Các hình kia là trái tim."
+          }
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "type": "pattern",
+      "skill": "math:pattern",
+      "instruction": {
+        "en": "What comes next? Find it and put it in the box.",
+        "vi": "Tiếp theo là hình gì? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "star",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r2",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r3",
+              "shape": "star",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r4",
+              "shape": "star",
+              "color": "#f5c02e"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "star",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "heart",
+              "color": "#e8564a"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Red, yellow, red, yellow, red!",
+            "vi": "Đỏ, vàng, đỏ, vàng, đỏ!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "circle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "r2",
+              "shape": "heart",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "r3",
+              "shape": "heart",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "r4",
+              "shape": "circle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "r5",
+              "shape": "heart",
+              "color": "#ff6f91"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "b",
+              "shape": "heart",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "c",
+              "shape": "square",
+              "color": "#5cbf6e"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Circle, heart, heart. Circle, heart, heart!",
+            "vi": "Tròn, tim, tim. Tròn, tim, tim!"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -29,6 +29,7 @@ export type FoodPicId =
   | 'plate-apple-3'
   | 'plate-banana-1'
   | 'plate-banana-3';
+export type PartyPicId = 'cake' | 'gift' | 'lantern' | 'fireworks' | 'party';
 export type JobPicId = 'doctor' | 'firefighter' | 'chef' | 'farmer' | 'teacher';
 export type GardenPicId = 'tree' | 'flower' | 'leaf' | 'butterfly' | 'bee' | 'seed' | 'sprout' | 'bloom';
 export type PlayPicId = 'slide' | 'swing' | 'seesaw' | 'soccer' | 'kite';
@@ -36,11 +37,11 @@ export type VehiclePicId = 'bus' | 'car' | 'bike' | 'train' | 'plane' | 'boat';
 export type AnimalPicId = 'dog' | 'cat' | 'cow' | 'duck' | 'fish' | 'bird';
 export type SchoolPicId = 'school' | 'bag' | 'book' | 'pencil' | 'crayons';
 export type WeatherPicId = 'sunny' | 'rainy' | 'snowy' | 'hat' | 'umbrella' | 'boots' | 'coat';
-export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId;
+export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId;
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
 export type ShapeItem = { id: string; shape: ShapeKind; color: string; size?: 'big' | 'small' };
-export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy' | 'orange' | 'banana' | 'umbrella' | 'boot' | 'pencil' | 'book' | 'duck' | 'fish' | 'car' | 'bike' | 'kite' | 'soccer' | 'butterfly' | 'bee' | 'carrot' | 'helmet';
+export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy' | 'orange' | 'banana' | 'umbrella' | 'boot' | 'pencil' | 'book' | 'duck' | 'fish' | 'car' | 'bike' | 'kite' | 'soccer' | 'butterfly' | 'bee' | 'carrot' | 'helmet' | 'candle' | 'gift' | 'lantern';
 
 type Base = { id: string; skill: string };
 

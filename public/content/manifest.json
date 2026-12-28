@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.28-15",
+  "contentVersion": "2026.12.28-16",
   "units": [
     {
       "id": "L1-body-u01",
@@ -143,14 +143,18 @@
       },
       "path": "content/L1/jobs-helpers/u01/unit.json",
       "sticker": "jobs"
+    },
+    {
+      "id": "L1-party-u01",
+      "level": 1,
+      "world": "festivals-fun",
+      "title": {
+        "en": "Party Time!",
+        "vi": "Ngày hội vui"
+      },
+      "path": "content/L1/festivals-fun/u01/unit.json",
+      "sticker": "party"
     }
   ],
-  "comingSoon": [
-    {
-      "title": {
-        "en": "Festivals & Fun",
-        "vi": "Lễ hội vui vẻ"
-      }
-    }
-  ]
+  "comingSoon": []
 }
