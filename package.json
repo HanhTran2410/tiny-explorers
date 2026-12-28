@@ -8,7 +8,8 @@
     "icons": "node scripts/make-icons.mjs",
     "typecheck": "tsc --noEmit",
     "build": "tsc --noEmit && vite build",
-    "preview": "vite preview --host"
+    "preview": "vite preview --host",
+    "deploy": "sh scripts/deploy-pages.sh"
   },
   "dependencies": {
     "react": "^19.3.1",

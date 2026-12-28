@@ -3,6 +3,11 @@
 App học tiếng Anh + toán tư duy cho bé 3–5 tuổi, chạy trên iPad dạng PWA (thêm vào Màn hình chính), không cần tài khoản.
 MVP 1 gồm một bài: **"I Can Move!"** (Level 1 – Me & My Body), đúng theo bài mẫu trong spec v0.3.
 
+## Link cho iPad
+
+**https://hanhtran2410.github.io/tiny-explorers/** — mở bằng Safari trên iPad → Chia sẻ → Thêm vào MH chính.
+Đăng bản mới: `npm run deploy` (build rồi đẩy `dist/` lên nhánh `gh-pages`; GitHub Pages lấy từ nhánh đó).
+
 ## Chạy thử
 
 ```bash
