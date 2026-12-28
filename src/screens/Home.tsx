@@ -15,7 +15,7 @@ const PICK = { en: "Let's play! Tap the star.", vi: 'Mình cùng chơi nhé! Bé
 const LOCKED = { en: 'Play this one first!', vi: 'Bé chơi bài này trước nhé!' };
 
 export function Home({ manifest, onOpenUnit, onParent }: Props) {
-  const { progress, lang } = useApp();
+  const { progress, lang, settings } = useApp();
 
   useEffect(() => {
     const id = window.setTimeout(() => void say(PICK, 'instruction'), HELLO_DONE_MS);
@@ -39,7 +39,7 @@ export function Home({ manifest, onOpenUnit, onParent }: Props) {
         {manifest.units.map((u, i) => {
           const p = progress.units[u.id];
           // Units open one after another: the next one unlocks when the one before it is finished.
-          const open = i === 0 || !!progress.units[manifest.units[i - 1].id]?.completed;
+          const open = settings.unlockAll || i === 0 || !!progress.units[manifest.units[i - 1].id]?.completed;
           const current = open && !p?.completed;
           return (
             <button
@@ -76,6 +76,7 @@ export function Home({ manifest, onOpenUnit, onParent }: Props) {
           progress.stickers.map((s) => <StickerBadge key={s} id={s} className="small" />)
         )}
       </footer>
+      <div className="version-faint">v{__APP_VERSION__}</div>
     </div>
   );
 }

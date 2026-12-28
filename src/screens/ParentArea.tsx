@@ -13,6 +13,7 @@ const LIMITS = [10, 15, 20, 30, 45, 60];
 const SKILL_NAMES: Record<string, string> = {
   listening: 'Nghe hiểu câu',
   'vocab:body': 'Từ vựng cơ thể',
+  'vocab:face': 'Từ vựng khuôn mặt',
   speaking: 'Nói theo',
   'math:count-3': 'Đếm đến 3',
   'math:match-shape': 'Ghép hình giống nhau',
@@ -127,6 +128,10 @@ export function ParentArea({ manifest, onClose }: { manifest: Manifest; onClose:
 
         <section>
           <h3>Tiến độ</h3>
+          <label className="check-row">
+            <input type="checkbox" checked={settings.unlockAll} onChange={(e) => updateSettings({ unlockAll: e.target.checked })} />
+            Mở khoá tất cả bài (bỏ chọn để bé học lần lượt từng bài)
+          </label>
           {manifest.units.map((u) => {
             const p = progress.units[u.id];
             return (

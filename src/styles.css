@@ -252,10 +252,13 @@ button {
 }
 .version-faint {
   position: absolute;
-  right: 20px;
-  bottom: 12px;
-  font-size: 12px;
-  opacity: 0.3;
+  right: max(20px, env(safe-area-inset-right));
+  bottom: max(12px, env(safe-area-inset-bottom));
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  opacity: 0.75;
+  pointer-events: none;
 }
 
 /* ---------- home ---------- */

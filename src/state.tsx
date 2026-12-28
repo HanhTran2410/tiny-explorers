@@ -11,6 +11,8 @@ export type Settings = {
   /** Parent lock: English only, the EN/VI button is hidden. */
   langLocked: boolean;
   dailyLimitMin: number;
+  /** Parent switch: every lesson is open, not only the next one in order. */
+  unlockAll: boolean;
 };
 
 export type UnitProgress = { activityIndex: number; completed: boolean; plays: number; completedAt?: string };
@@ -39,7 +41,7 @@ export type Progress = {
   usage: { date: string; seconds: number };
 };
 
-export const DEFAULT_SETTINGS: Settings = { langDefault: 'vi', lang: 'vi', langLocked: false, dailyLimitMin: 20 };
+export const DEFAULT_SETTINGS: Settings = { langDefault: 'vi', lang: 'vi', langLocked: false, dailyLimitMin: 20, unlockAll: false };
 
 export const today = () => new Date().toLocaleDateString('sv-SE'); // YYYY-MM-DD, local time
 
