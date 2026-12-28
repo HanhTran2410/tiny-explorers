@@ -30,6 +30,8 @@ const POSES: Record<Pose, PoseDef> = {
   smell: { left: [52, 206], right: [130, 150], ctrlR: [180, 200], eyes: 'closed', mouth: 'smile' },
   // an apple at the open mouth
   eat: { left: [52, 206], right: [128, 152], ctrlR: [180, 200], mouth: 'wide' },
+  // right hand up holding something (an umbrella), no waving marks
+  hold: { left: [52, 206], right: [170, 104] },
   // feelings
   sad: { left: [60, 214], right: [140, 214], ctrlL: [50, 190], ctrlR: [150, 190], mouth: 'frown', brows: 'sad' },
   angry: { left: [60, 196], right: [140, 196], ctrlL: [8, 168], ctrlR: [192, 168], mouth: 'frown', brows: 'angry' },

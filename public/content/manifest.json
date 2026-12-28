@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.28-8",
+  "contentVersion": "2026.12.28-9",
   "units": [
     {
       "id": "L1-body-u01",
@@ -66,13 +66,24 @@
       },
       "path": "content/L1/yummy-food/u01/unit.json",
       "sticker": "yummy-food"
+    },
+    {
+      "id": "L1-weather-u01",
+      "level": 1,
+      "world": "clothes-weather",
+      "title": {
+        "en": "It Is Sunny",
+        "vi": "Trời nắng rồi"
+      },
+      "path": "content/L1/clothes-weather/u01/unit.json",
+      "sticker": "weather"
     }
   ],
   "comingSoon": [
     {
       "title": {
-        "en": "It Is Sunny",
-        "vi": "Trời nắng rồi"
+        "en": "At School",
+        "vi": "Ở trường"
       }
     }
   ]

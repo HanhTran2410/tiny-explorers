@@ -4,7 +4,7 @@ export type Lang = 'en' | 'vi';
 /** Everything spoken has an English text and, for the EN/VI switch, a Vietnamese one. */
 export type Say = { en: string; vi?: string };
 
-export type Pose = 'stand' | 'wave' | 'clap' | 'jump' | 'happy' | 'see' | 'hear' | 'smell' | 'eat' | 'sad' | 'angry' | 'sleepy';
+export type Pose = 'stand' | 'wave' | 'clap' | 'jump' | 'happy' | 'see' | 'hear' | 'smell' | 'eat' | 'sad' | 'angry' | 'sleepy' | 'hold';
 export type FamilyMember = 'mom' | 'dad' | 'grandma' | 'grandpa' | 'baby';
 /** A picture a lesson can show: Momo in a pose, a family member, or the whole family. */
 export type HomePicId =
@@ -29,11 +29,12 @@ export type FoodPicId =
   | 'plate-apple-3'
   | 'plate-banana-1'
   | 'plate-banana-3';
-export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId;
+export type WeatherPicId = 'sunny' | 'rainy' | 'snowy' | 'hat' | 'umbrella' | 'boots' | 'coat';
+export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId;
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
 export type ShapeItem = { id: string; shape: ShapeKind; color: string; size?: 'big' | 'small' };
-export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy' | 'orange' | 'banana';
+export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy' | 'orange' | 'banana' | 'umbrella' | 'boot';
 
 type Base = { id: string; skill: string };
 
@@ -49,7 +50,8 @@ export type TapExploreActivity = Base & {
 export type ListenPickActivity = Base & {
   type: 'listen_pick';
   instruction: Say;
-  items: { prompt: Say; options: Pic[]; answerId: Pic }[];
+  /** conclusion: what Momo says after the right answer (default: the prompt again). */
+  items: { prompt: Say; options: Pic[]; answerId: Pic; conclusion?: Say }[];
 };
 export type SayItActivity = Base & {
   type: 'say_it';

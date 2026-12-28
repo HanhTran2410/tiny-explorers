@@ -37,7 +37,7 @@ export function ListenPick({ act, onDone }: ActivityProps<ListenPickActivity>) {
     setSolved(true);
     sfx('right');
     log(act, index, { tries: tries.triesRef.current + 1, hint: tries.hint, demo });
-    await say(item.prompt, 'learn');
+    await say(item.conclusion ?? item.prompt, 'learn');
     await sleep(300);
     if (index + 1 >= act.items.length) {
       onDone();
