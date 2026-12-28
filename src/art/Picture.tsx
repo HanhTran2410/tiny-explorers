@@ -1,8 +1,10 @@
-import type { AnimalPicId, BodyPart, FamilyMember, FoodPicId, HomePicId, Pic, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
+import type { AnimalPicId, BodyPart, FamilyMember, FoodPicId, GardenPicId, HomePicId, JobPicId, Pic, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
 import { AnimalPic } from './Animals';
 import { FamilyPerson, FamilyScene } from './Family';
 import { FoodPic } from './Food';
+import { GardenPic } from './Garden';
 import { HomePic } from './Home';
+import { JobPic } from './Jobs';
 import { Momo } from './Momo';
 import { PlayPic } from './Playground';
 import { SchoolPic } from './School';
@@ -21,12 +23,16 @@ const SCHOOL: readonly string[] = ['school', 'bag', 'book', 'pencil', 'crayons']
 const ANIMALS: readonly string[] = ['dog', 'cat', 'cow', 'duck', 'fish', 'bird'] satisfies AnimalPicId[];
 const VEHICLES: readonly string[] = ['bus', 'car', 'bike', 'train', 'plane', 'boat'] satisfies VehiclePicId[];
 const PLAY: readonly string[] = ['slide', 'swing', 'seesaw', 'soccer', 'kite'] satisfies PlayPicId[];
+const GARDEN: readonly string[] = ['tree', 'flower', 'leaf', 'butterfly', 'bee', 'seed', 'sprout', 'bloom'] satisfies GardenPicId[];
+const JOBS: readonly string[] = ['doctor', 'firefighter', 'chef', 'farmer', 'teacher'] satisfies JobPicId[];
 
 /** Draws any lesson picture: Momo in a pose, the family scene, one family member, a thing at home, or food. */
 export function Picture({ pic, highlight = null, className = '' }: { pic: Pic; highlight?: BodyPart | null; className?: string }) {
   if (pic === 'family') return <FamilyScene className={className} />;
   if (FAMILY.includes(pic)) return <FamilyPerson who={pic as FamilyMember} className={className} />;
   if (POSES.includes(pic)) return <Momo pose={pic as Pose} highlight={highlight} className={className} />;
+  if (JOBS.includes(pic)) return <JobPic id={pic as JobPicId} className={className} />;
+  if (GARDEN.includes(pic)) return <GardenPic id={pic as GardenPicId} className={className} />;
   if (PLAY.includes(pic)) return <PlayPic id={pic as PlayPicId} className={className} />;
   if (VEHICLES.includes(pic)) return <VehiclePic id={pic as VehiclePicId} className={className} />;
   if (ANIMALS.includes(pic)) return <AnimalPic id={pic as AnimalPicId} className={className} />;

@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-jobs-u01",
+  "level": 1,
+  "world": "jobs-helpers",
+  "title": {
+    "en": "Helpers",
+    "vi": "Người giúp đỡ"
+  },
+  "patterns": [
+    "I am a {job}.",
+    "I {verb} ...",
+    "Who can help?"
+  ],
+  "vocab": [
+    "doctor",
+    "firefighter",
+    "cook",
+    "farmer",
+    "teacher",
+    "help",
+    "sick",
+    "fire"
+  ],
+  "sticker": "jobs",
+  "outro": {
+    "en": "Thank you, helpers! Bye-bye!",
+    "vi": "Cảm ơn các cô chú! Tạm biệt bé nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Today I am a helper!",
+            "vi": "Chào bạn! Tớ là Momo. Hôm nay tớ làm người giúp đỡ!"
+          }
+        },
+        {
+          "pose": "doctor",
+          "text": {
+            "en": "I am a doctor. I help sick people.",
+            "vi": "Tớ là bác sĩ. Tớ giúp người bị ốm."
+          }
+        },
+        {
+          "pose": "firefighter",
+          "text": {
+            "en": "I am a firefighter. I put out fires.",
+            "vi": "Tớ là lính cứu hoả. Tớ dập lửa."
+          }
+        },
+        {
+          "pose": "chef",
+          "text": {
+            "en": "I am a cook. I cook yummy food.",
+            "vi": "Tớ là đầu bếp. Tớ nấu món ngon."
+          }
+        },
+        {
+          "pose": "farmer",
+          "text": {
+            "en": "I am a farmer. I grow carrots.",
+            "vi": "Tớ là nông dân. Tớ trồng cà rốt."
+          }
+        },
+        {
+          "pose": "teacher",
+          "text": {
+            "en": "I am a teacher. I teach A, B, C.",
+            "vi": "Tớ là cô giáo. Tớ dạy A, B, C."
+          }
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "We help people. Thank you, helpers!",
+            "vi": "Chúng tớ giúp mọi người. Cảm ơn các cô chú!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "vocab:jobs",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "I am a doctor."
+          },
+          "options": [
+            "chef",
+            "doctor"
+          ],
+          "answerId": "doctor"
+        },
+        {
+          "prompt": {
+            "en": "I am a farmer."
+          },
+          "options": [
+            "farmer",
+            "teacher"
+          ],
+          "answerId": "farmer"
+        },
+        {
+          "prompt": {
+            "en": "I am a firefighter."
+          },
+          "options": [
+            "firefighter",
+            "doctor"
+          ],
+          "answerId": "firefighter"
+        },
+        {
+          "prompt": {
+            "en": "I am a cook."
+          },
+          "options": [
+            "teacher",
+            "chef"
+          ],
+          "answerId": "chef"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I am a doctor.",
+          "vi": "Tớ là bác sĩ."
+        },
+        {
+          "en": "I am a doctor. I help sick people.",
+          "vi": "Tớ là bác sĩ. Tớ giúp người bị ốm."
+        },
+        {
+          "en": "I am a farmer.",
+          "vi": "Tớ là nông dân."
+        },
+        {
+          "en": "I am a farmer. I grow carrots.",
+          "vi": "Tớ là nông dân. Tớ trồng cà rốt."
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "type": "listen_pick",
+      "skill": "logic:who-helps",
+      "instruction": {
+        "en": "Who can help? Think and tap.",
+        "vi": "Ai giúp được nhỉ? Bé nghĩ rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Fire! Fire! Who can help?"
+          },
+          "options": [
+            "chef",
+            "firefighter"
+          ],
+          "answerId": "firefighter",
+          "conclusion": {
+            "en": "The firefighter puts out the fire.",
+            "vi": "Chú lính cứu hoả dập lửa."
+          }
+        },
+        {
+          "prompt": {
+            "en": "I am sick. Who can help me?"
+          },
+          "options": [
+            "doctor",
+            "farmer"
+          ],
+          "answerId": "doctor",
+          "conclusion": {
+            "en": "I am sick. The doctor helps me.",
+            "vi": "Tớ bị ốm. Bác sĩ giúp tớ."
+          }
+        },
+        {
+          "prompt": {
+            "en": "I am hungry. Who cooks for me?"
+          },
+          "options": [
+            "teacher",
+            "chef"
+          ],
+          "answerId": "chef",
+          "conclusion": {
+            "en": "The cook cooks yummy food.",
+            "vi": "Đầu bếp nấu món ngon."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-3",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many carrots? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy củ cà rốt nào?"
+          },
+          "object": "carrot",
+          "count": 3,
+          "options": [
+            2,
+            1,
+            3
+          ],
+          "conclusion": {
+            "en": "Three carrots! I grow carrots.",
+            "vi": "Ba củ cà rốt! Tớ trồng cà rốt."
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many helmets? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy cái mũ nào?"
+          },
+          "object": "helmet",
+          "count": 2,
+          "options": [
+            2,
+            3,
+            1
+          ],
+          "conclusion": {
+            "en": "Two red helmets.",
+            "vi": "Hai cái mũ màu đỏ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:odd-one-out",
+      "instruction": {
+        "en": "Which one is different? Tap it.",
+        "vi": "Hình nào khác các hình còn lại? Bé chạm nhé!"
+      },
+      "items": [
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "square",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "b",
+              "shape": "square",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "c",
+              "shape": "star",
+              "color": "#4f9be8"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "A star. The others are squares.",
+            "vi": "Ngôi sao. Các hình kia là hình vuông."
+          }
+        },
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#f5c02e",
+              "size": "small"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "This circle is small. The others are big.",
+            "vi": "Hình tròn này nhỏ. Các hình kia to."
+          }
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "type": "pattern",
+      "skill": "math:pattern",
+      "instruction": {
+        "en": "What comes next? Find it and put it in the box.",
+        "vi": "Tiếp theo là hình gì? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r2",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r3",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r4",
+              "shape": "star",
+              "color": "#f5c02e"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "b",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "c",
+              "shape": "heart",
+              "color": "#4f9be8"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Heart, star, heart, star, heart!",
+            "vi": "Tim, sao, tim, sao, tim!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "square",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "r2",
+              "shape": "circle",
+              "color": "#f59a2e"
+            },
+            {
+              "id": "r3",
+              "shape": "circle",
+              "color": "#f59a2e"
+            },
+            {
+              "id": "r4",
+              "shape": "square",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "r5",
+              "shape": "circle",
+              "color": "#f59a2e"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#f59a2e"
+            },
+            {
+              "id": "b",
+              "shape": "square",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "c",
+              "shape": "triangle",
+              "color": "#5cbf6e"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Square, circle, circle. Square, circle, circle!",
+            "vi": "Vuông, tròn, tròn. Vuông, tròn, tròn!"
+          }
+        }
+      ]
+    }
+  ]
+}

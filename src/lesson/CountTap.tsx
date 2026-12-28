@@ -2,11 +2,13 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { AnimalIcon } from '../art/Animals';
 import { FamilyPerson } from '../art/Family';
 import { FoodIcon } from '../art/Food';
+import { GardenIcon } from '../art/Garden';
 import { PlayIcon } from '../art/Playground';
 import { SchoolIcon } from '../art/School';
 import { VehicleIcon } from '../art/Vehicles';
 import { WeatherIcon } from '../art/Weather';
 import { Ball, BALL_COLORS, Teddy } from '../art/Home';
+import { JobIcon } from '../art/Jobs';
 import { Apple, Balloon, Eye, Flower, Shape } from '../art/Shapes';
 import type { CountObject, CountTapActivity } from '../content';
 import { numberWord, say, sfx, sleep, stopSpeech } from '../speech';
@@ -58,6 +60,12 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
     case 'kite':
     case 'soccer':
       return <PlayIcon kind={kind} />;
+    case 'butterfly':
+    case 'bee':
+      return <GardenIcon kind={kind} />;
+    case 'carrot':
+    case 'helmet':
+      return <JobIcon kind={kind} />;
     case 'family':
       return <FamilyPerson who={FAMILY_COUNT[n % FAMILY_COUNT.length]} />;
     default:

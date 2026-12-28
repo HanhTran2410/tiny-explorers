@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.28-13",
+  "contentVersion": "2026.12.28-15",
   "units": [
     {
       "id": "L1-body-u01",
@@ -121,13 +121,35 @@
       },
       "path": "content/L1/playground/u01/unit.json",
       "sticker": "playground"
+    },
+    {
+      "id": "L1-garden-u01",
+      "level": 1,
+      "world": "nature-garden",
+      "title": {
+        "en": "My Garden",
+        "vi": "Khu vườn của tớ"
+      },
+      "path": "content/L1/nature-garden/u01/unit.json",
+      "sticker": "garden"
+    },
+    {
+      "id": "L1-jobs-u01",
+      "level": 1,
+      "world": "jobs-helpers",
+      "title": {
+        "en": "Helpers",
+        "vi": "Người giúp đỡ"
+      },
+      "path": "content/L1/jobs-helpers/u01/unit.json",
+      "sticker": "jobs"
     }
   ],
   "comingSoon": [
     {
       "title": {
-        "en": "Nature & Garden",
-        "vi": "Thiên nhiên & khu vườn"
+        "en": "Festivals & Fun",
+        "vi": "Lễ hội vui vẻ"
       }
     }
   ]
