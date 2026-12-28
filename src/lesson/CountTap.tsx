@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Apple, Balloon, Eye, Flower } from '../art/Shapes';
+import { Apple, Balloon, Eye, Flower, Shape } from '../art/Shapes';
 import type { CountObject, CountTapActivity } from '../content';
 import { numberWord, say, sfx, sleep, stopSpeech } from '../speech';
 import { useLesson, useReplay, useShake, useTries, type ActivityProps } from './kit';
@@ -15,6 +15,8 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
       return <Apple />;
     case 'flower':
       return <Flower color={FLOWER_COLORS[n % FLOWER_COLORS.length]} />;
+    case 'heart':
+      return <Shape shape="heart" color="#ff6f91" />;
     default:
       return <Balloon color={BALLOON_COLORS[n % BALLOON_COLORS.length]} />;
   }

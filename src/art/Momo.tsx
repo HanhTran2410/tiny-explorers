@@ -10,8 +10,9 @@ type PoseDef = {
   ctrlR?: Pt;
   lift?: number;
   tuck?: boolean;
-  eyes?: 'open' | 'closed';
-  mouth?: 'smile' | 'open' | 'wide';
+  eyes?: 'open' | 'closed' | 'sleepy';
+  mouth?: 'smile' | 'open' | 'wide' | 'frown' | 'yawn';
+  brows?: 'sad' | 'angry';
 };
 
 // Hand positions per pose (viewBox 200 x 270). Shoulders sit at (62,158) and (138,158).
@@ -29,6 +30,10 @@ const POSES: Record<Pose, PoseDef> = {
   smell: { left: [52, 206], right: [130, 150], ctrlR: [180, 200], eyes: 'closed', mouth: 'smile' },
   // an apple at the open mouth
   eat: { left: [52, 206], right: [128, 152], ctrlR: [180, 200], mouth: 'wide' },
+  // feelings
+  sad: { left: [60, 214], right: [140, 214], ctrlL: [50, 190], ctrlR: [150, 190], mouth: 'frown', brows: 'sad' },
+  angry: { left: [60, 196], right: [140, 196], ctrlL: [8, 168], ctrlR: [192, 168], mouth: 'frown', brows: 'angry' },
+  sleepy: { left: [52, 206], right: [148, 206], eyes: 'sleepy', mouth: 'yawn' },
 };
 
 const SHOULDER_L: Pt = [62, 158];
@@ -52,6 +57,9 @@ const C = {
   apple: '#e8564a',
   leaf: '#5cbf6e',
   petal: '#ff8fb8',
+  teardrop: '#6cb8f0',
+  angry: '#e8564a',
+  zzz: '#7a8fd6',
 };
 
 /** Arm from shoulder to hand: through the given elbow control, or with a slight outward bend. */
@@ -166,8 +174,23 @@ export function Momo({ pose = 'stand', highlight = null, onPartTap, className = 
           <ellipse cx="100" cy="126" rx="30" ry="20" fill={C.cream} />
           <path d="M76 108 q-6 16 4 28" stroke={C.tear} strokeWidth="6" fill="none" strokeLinecap="round" />
           <path d="M124 108 q6 16 -4 28" stroke={C.tear} strokeWidth="6" fill="none" strokeLinecap="round" />
-          <circle cx="66" cy="124" r="7" fill={C.blush} opacity="0.6" />
-          <circle cx="134" cy="124" r="7" fill={C.blush} opacity="0.6" />
+          <circle cx="66" cy="124" r={pose === 'angry' ? 10 : 7} fill={pose === 'angry' ? C.angry : C.blush} opacity="0.6" />
+          <circle cx="134" cy="124" r={pose === 'angry' ? 10 : 7} fill={pose === 'angry' ? C.angry : C.blush} opacity="0.6" />
+          {def.brows && (
+            <g stroke={C.eye} strokeWidth="4.5" strokeLinecap="round">
+              {def.brows === 'sad' ? (
+                <>
+                  <line x1="70" y1="88" x2="88" y2="78" />
+                  <line x1="112" y1="78" x2="130" y2="88" />
+                </>
+              ) : (
+                <>
+                  <line x1="70" y1="80" x2="90" y2="88" />
+                  <line x1="110" y1="88" x2="130" y2="80" />
+                </>
+              )}
+            </g>
+          )}
 
           <g {...part('eyes')}>
             <rect x="62" y="84" width="76" height="28" fill="transparent" />
@@ -175,6 +198,11 @@ export function Momo({ pose = 'stand', highlight = null, onPartTap, className = 
               <g stroke={C.eye} strokeWidth="4" fill="none" strokeLinecap="round">
                 <path d="M71 101 q9 -9 18 0" />
                 <path d="M111 101 q9 -9 18 0" />
+              </g>
+            ) : def.eyes === 'sleepy' ? (
+              <g stroke={C.eye} strokeWidth="4" fill="none" strokeLinecap="round">
+                <path d="M71 100 q9 7 18 0" />
+                <path d="M111 100 q9 7 18 0" />
               </g>
             ) : (
               <g className="blink">
@@ -194,6 +222,8 @@ export function Momo({ pose = 'stand', highlight = null, onPartTap, className = 
             {mouth === 'smile' && <path d="M91 128 q9 9 18 0" stroke={C.eye} strokeWidth="3" fill="none" strokeLinecap="round" />}
             {mouth === 'open' && <path d="M90 127 q10 14 20 0 z" fill={C.eye} />}
             {mouth === 'wide' && <ellipse cx="98" cy="134" rx="9" ry="8" fill={C.eye} />}
+            {mouth === 'frown' && <path d="M90 136 q10 -10 20 0" stroke={C.eye} strokeWidth="3.5" fill="none" strokeLinecap="round" />}
+            {mouth === 'yawn' && <ellipse cx="100" cy="134" rx="6" ry="8" fill={C.eye} />}
           </g>
 
           {/* props held in the right hand sit under the hand */}
@@ -260,6 +290,24 @@ export function Momo({ pose = 'stand', highlight = null, onPartTap, className = 
                 <rect x="185" y="4" width="3.5" height="26" rx="1.5" />
                 <path d="M188 4 q10 4 8 14 q-2 -6 -8 -6 z" />
               </g>
+            </g>
+          )}
+          {pose === 'sad' && (
+            <path className="tear-drop" d="M72 108 q-10 14 0 21 q10 -7 0 -21 z" fill={C.teardrop} />
+          )}
+          {pose === 'angry' && (
+            <g className="motion" stroke={C.angry} strokeWidth="4" strokeLinecap="round" fill="none">
+              <path d="M140 22 q8 2 8 10" />
+              <path d="M164 22 q-8 2 -8 10" />
+              <path d="M140 46 q8 -2 8 -10" />
+              <path d="M164 46 q-8 -2 -8 -10" />
+            </g>
+          )}
+          {pose === 'sleepy' && (
+            <g className="motion zzz" fill={C.zzz} fontWeight="900" fontFamily="system-ui, sans-serif">
+              <text x="142" y="58" fontSize="18">z</text>
+              <text x="156" y="44" fontSize="24">z</text>
+              <text x="172" y="28" fontSize="30">Z</text>
             </g>
           )}
           {pose === 'smell' && (

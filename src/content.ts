@@ -4,11 +4,11 @@ export type Lang = 'en' | 'vi';
 /** Everything spoken has an English text and, for the EN/VI switch, a Vietnamese one. */
 export type Say = { en: string; vi?: string };
 
-export type Pose = 'stand' | 'wave' | 'clap' | 'jump' | 'happy' | 'see' | 'hear' | 'smell' | 'eat';
+export type Pose = 'stand' | 'wave' | 'clap' | 'jump' | 'happy' | 'see' | 'hear' | 'smell' | 'eat' | 'sad' | 'angry' | 'sleepy';
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
 export type ShapeItem = { id: string; shape: ShapeKind; color: string };
-export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower';
+export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart';
 
 type Base = { id: string; skill: string };
 
