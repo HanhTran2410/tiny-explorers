@@ -1,4 +1,4 @@
-import type { AnimalPicId, BodyPart, FamilyMember, DoingPicId, FoodPicId, GardenPicId, GroupPicId, LikePicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
+import type { AnimalPicId, BodyPart, FamilyMember, DoingPicId, FoodPicId, GardenPicId, GroupPicId, LikePicId, SizePicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
 import { AnimalPic, GroupPic } from './Animals';
 import { RoomPic } from './Bedroom';
 import { DoingPic } from './Doing';
@@ -12,6 +12,7 @@ import { Momo } from './Momo';
 import { PartyPic } from './Party';
 import { PlayPic } from './Playground';
 import { SchoolPic } from './School';
+import { SizePic } from './Sizes';
 import { VehiclePic } from './Vehicles';
 import { WeatherPic } from './Weather';
 
@@ -34,6 +35,7 @@ const PARTY: readonly string[] = ['cake', 'gift', 'lantern', 'fireworks', 'party
 const HOME_PLACED: readonly string[] = ['ball-on-bed', 'ball-under-bed', 'teddy-on-table', 'teddy-under-table'];
 const LIKE = /^(pip-hi|(no)?like-(apple|banana|orange|watermelon|milk|carrot|broccoli|corn))$/;
 const DOING = /^(mom|dad|grandma|grandpa|baby)-(reading|cooking|singing|dancing|sleeping)$/;
+const SIZE = /^(pencil-[1-3]|tower-[1-5])$/;
 const GROUP = /^many-(dog|cat|duck|bird)-[1-5]$/;
 const ROOM = /^(bedroom|(teddy|ball|book|car)-(in|on|under)-(bed|table|chair|box|blanket))$/;
 
@@ -43,6 +45,7 @@ export function Picture({ pic, highlight = null, className = '' }: { pic: Pic; h
   if (FAMILY.includes(pic)) return <FamilyPerson who={pic as FamilyMember} className={className} />;
   if (POSES.includes(pic)) return <Momo pose={pic as Pose} highlight={highlight} className={className} />;
   if (DOING.test(pic)) return <DoingPic id={pic as DoingPicId} className={className} />;
+  if (SIZE.test(pic)) return <SizePic id={pic as SizePicId} className={className} />;
   if (GROUP.test(pic)) return <GroupPic id={pic as GroupPicId} className={className} />;
   if (LIKE.test(pic)) return <LikePic id={pic as LikePicId} className={className} />;
   if (!HOME_PLACED.includes(pic) && ROOM.test(pic)) return <RoomPic id={pic as RoomPicId} className={className} />;

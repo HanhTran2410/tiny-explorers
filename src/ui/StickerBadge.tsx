@@ -17,6 +17,7 @@ const STICKERS: Record<string, { pic: Pic; bg: string }> = {
   'jobs': { pic: 'firefighter', bg: '#fff1e8' },
   'party': { pic: 'gift', bg: '#fff4f8' },
   'teddy': { pic: 'teddy', bg: '#e8ecff' },
+  'long-short': { pic: 'pencil', bg: '#eef5ff' },
   'garden-grow': { pic: 'bloom', bg: '#e6f4dc' },
   'family-doing': { pic: 'dad-reading', bg: '#e8f1ff' },
   'pets': { pic: 'cat', bg: '#f3eefb' },

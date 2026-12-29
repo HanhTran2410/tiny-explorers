@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.29-6",
+  "contentVersion": "2026.12.29-7",
   "units": [
     {
       "id": "L1-body-u01",
@@ -209,6 +209,17 @@
       },
       "path": "content/L2/nature-garden/u01/unit.json",
       "sticker": "garden-grow"
+    },
+    {
+      "id": "L2-school-u01",
+      "level": 2,
+      "world": "at-school",
+      "title": {
+        "en": "Long and Short",
+        "vi": "Dài và ngắn"
+      },
+      "path": "content/L2/at-school/u01/unit.json",
+      "sticker": "long-short"
     }
   ],
   "comingSoon": []

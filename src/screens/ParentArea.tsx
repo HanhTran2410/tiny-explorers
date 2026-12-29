@@ -50,6 +50,8 @@ const SKILL_NAMES: Record<string, string> = {
   'grammar:he-she': 'He / She',
   'listening:what': 'Nghe hỏi – đáp What is this?',
   'math:sequence': 'Sắp xếp thứ tự trước – sau',
+  'vocab:size': 'Từ vựng long / short / tall',
+  'math:length': 'So sánh dài – ngắn, cao – thấp',
   'grammar:plural': 'Số nhiều (-s)',
   'math:fewer': 'So sánh ít hơn / nhiều hơn',
   speaking: 'Nói theo',

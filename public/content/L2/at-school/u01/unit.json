@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-school-u01",
+  "level": 2,
+  "world": "at-school",
+  "title": {
+    "en": "Long and Short",
+    "vi": "Dài và ngắn"
+  },
+  "patterns": [
+    "The {noun} is long / short.",
+    "The tower is tall.",
+    "short, longer, longest"
+  ],
+  "vocab": [
+    "long",
+    "short",
+    "tall",
+    "longer",
+    "taller",
+    "pencil",
+    "tower",
+    "block"
+  ],
+  "sticker": "long-short",
+  "outro": {
+    "en": "Short, longer, longest. Short, taller, tallest. Bye-bye!",
+    "vi": "Ngắn, dài hơn, dài nhất. Thấp, cao hơn, cao nhất. Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Let's look at my pencils!",
+            "vi": "Chào bạn! Tớ là Momo. Mình cùng xem bút chì của tớ nhé!"
+          }
+        },
+        {
+          "pose": "pencil-3",
+          "text": {
+            "en": "Is this pencil long? Yes! This pencil is long.",
+            "vi": "Cây bút chì này có dài không? Có! Cây bút chì này dài."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Is this pencil long?",
+                "vi": "Cây bút chì này có dài không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes! This pencil is long.",
+                "vi": "Có! Cây bút chì này dài."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "pencil-1",
+          "text": {
+            "en": "Is this pencil long? No. This pencil is short.",
+            "vi": "Cây bút chì này có dài không? Không. Cây bút chì này ngắn."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Is this pencil long?",
+                "vi": "Cây bút chì này có dài không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "No. This pencil is short.",
+                "vi": "Không. Cây bút chì này ngắn."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "tower-1",
+          "text": {
+            "en": "Now let's make a tower. One block.",
+            "vi": "Giờ mình xếp tháp nhé. Một khối."
+          }
+        },
+        {
+          "pose": "tower-3",
+          "text": {
+            "en": "Two, three blocks. It is taller!",
+            "vi": "Hai, ba khối. Tháp cao hơn rồi!"
+          }
+        },
+        {
+          "pose": "tower-5",
+          "text": {
+            "en": "Wow! Is it tall? Yes! Five blocks. The tower is tall!",
+            "vi": "Ồ! Tháp có cao không? Có! Năm khối. Tháp cao quá!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Wow! Is it tall?",
+                "vi": "Ồ! Tháp có cao không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes! Five blocks. The tower is tall!",
+                "vi": "Có! Năm khối. Tháp cao quá!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "Short and long. Short and tall. Hooray!",
+            "vi": "Ngắn và dài. Thấp và cao. Hoan hô!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "vocab:size",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "This pencil is long."
+          },
+          "options": [
+            "pencil-1",
+            "pencil-3"
+          ],
+          "answerId": "pencil-3"
+        },
+        {
+          "prompt": {
+            "en": "This pencil is short."
+          },
+          "options": [
+            "pencil-3",
+            "pencil-1"
+          ],
+          "answerId": "pencil-1"
+        },
+        {
+          "prompt": {
+            "en": "The tower is tall."
+          },
+          "options": [
+            "tower-5",
+            "tower-2"
+          ],
+          "answerId": "tower-5"
+        },
+        {
+          "prompt": {
+            "en": "The tower is short."
+          },
+          "options": [
+            "tower-4",
+            "tower-1"
+          ],
+          "answerId": "tower-1"
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "math:length",
+      "instruction": {
+        "en": "Short to long. Tap the pictures in order.",
+        "vi": "Từ ngắn đến dài. Bé chạm tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "short",
+              "pic": "pencil-1"
+            },
+            {
+              "id": "p1",
+              "text": "longer",
+              "pic": "pencil-2"
+            },
+            {
+              "id": "p2",
+              "text": "longest",
+              "pic": "pencil-3"
+            }
+          ],
+          "sentence": {
+            "en": "Short, longer, longest!",
+            "vi": "Ngắn, dài hơn, dài nhất!"
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "short",
+              "pic": "tower-1"
+            },
+            {
+              "id": "p1",
+              "text": "taller",
+              "pic": "tower-3"
+            },
+            {
+              "id": "p2",
+              "text": "tallest",
+              "pic": "tower-5"
+            }
+          ],
+          "sentence": {
+            "en": "Short, taller, tallest!",
+            "vi": "Thấp, cao hơn, cao nhất!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "The pencil"
+            },
+            {
+              "id": "w1",
+              "text": "is"
+            },
+            {
+              "id": "w2",
+              "text": "long."
+            }
+          ],
+          "sentence": {
+            "en": "The pencil is long.",
+            "vi": "Cây bút chì dài."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "The tower"
+            },
+            {
+              "id": "w1",
+              "text": "is"
+            },
+            {
+              "id": "w2",
+              "text": "tall."
+            }
+          ],
+          "sentence": {
+            "en": "The tower is tall.",
+            "vi": "Tháp cao."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "This pencil is long.",
+          "vi": "Cây bút chì này dài."
+        },
+        {
+          "en": "This pencil is short.",
+          "vi": "Cây bút chì này ngắn."
+        },
+        {
+          "en": "The tower is tall!",
+          "vi": "Tháp cao quá!"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "type": "listen_pick",
+      "skill": "math:length",
+      "instruction": {
+        "en": "Which one is longer? Listen and tap.",
+        "vi": "Cái nào dài hơn? Bé nghe rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "This pencil is longer."
+          },
+          "options": [
+            "pencil-2",
+            "pencil-1"
+          ],
+          "answerId": "pencil-2",
+          "conclusion": {
+            "en": "Yes! This pencil is longer.",
+            "vi": "Đúng rồi! Cây bút chì này dài hơn."
+          }
+        },
+        {
+          "prompt": {
+            "en": "This tower is taller."
+          },
+          "options": [
+            "tower-2",
+            "tower-4"
+          ],
+          "answerId": "tower-4",
+          "conclusion": {
+            "en": "Yes! Four blocks. This tower is taller.",
+            "vi": "Đúng rồi! Bốn khối. Tháp này cao hơn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many pencils? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy cây bút chì nào?"
+          },
+          "object": "pencil",
+          "count": 7,
+          "options": [
+            6,
+            7,
+            8
+          ],
+          "conclusion": {
+            "en": "Seven pencils!",
+            "vi": "Bảy cây bút chì!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many books? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quyển sách nào?"
+          },
+          "object": "book",
+          "count": 9,
+          "options": [
+            9,
+            8,
+            10
+          ],
+          "conclusion": {
+            "en": "Nine books! One, two, three, four, five, six, seven, eight, nine.",
+            "vi": "Chín quyển sách! Một, hai, ba, bốn, năm, sáu, bảy, tám, chín."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -50,12 +50,14 @@ export type AnimalPicId = 'dog' | 'cat' | 'cow' | 'duck' | 'fish' | 'bird';
 export type Doing = 'reading' | 'cooking' | 'singing' | 'dancing' | 'sleeping';
 /** Level 2 "-ing": "dad-reading" = Dad is reading. */
 export type DoingPicId = `${FamilyMember}-${Doing}`;
+/** Level 2 sizes: "pencil-1" short to "pencil-3" long; "tower-1" to "tower-5" blocks high. */
+export type SizePicId = `pencil-${1 | 2 | 3}` | `tower-${1 | 2 | 3 | 4 | 5}`;
 export type PetKind = 'dog' | 'cat' | 'duck' | 'bird';
 /** Level 2 plurals: "many-cat-2" = two cats (1 to 5 of one animal). */
 export type GroupPicId = `many-${PetKind}-${1 | 2 | 3 | 4 | 5}`;
 export type SchoolPicId = 'school' | 'bag' | 'book' | 'pencil' | 'crayons';
 export type WeatherPicId = 'sunny' | 'rainy' | 'snowy' | 'hat' | 'umbrella' | 'boots' | 'coat';
-export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId | DoingPicId;
+export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId | DoingPicId | SizePicId;
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
 export type ShapeItem = { id: string; shape: ShapeKind; color: string; size?: 'big' | 'small' };
