@@ -46,6 +46,8 @@ export type JobPicId = 'doctor' | 'firefighter' | 'chef' | 'farmer' | 'teacher';
 export type GardenPicId = 'tree' | 'flower' | 'leaf' | 'butterfly' | 'bee' | 'seed' | 'sprout' | 'bloom';
 export type PlayPicId = 'slide' | 'swing' | 'seesaw' | 'soccer' | 'kite';
 export type VehiclePicId = 'bus' | 'car' | 'bike' | 'train' | 'plane' | 'boat';
+/** Level 2 "by bus": Momo riding in a vehicle ("go-bus"), or Momo walking on the road ("go-walk"). */
+export type GoPicId = `go-${'bus' | 'car' | 'train' | 'boat' | 'walk'}`;
 export type AnimalPicId = 'dog' | 'cat' | 'cow' | 'duck' | 'fish' | 'bird';
 export type Doing = 'reading' | 'cooking' | 'singing' | 'dancing' | 'sleeping';
 /** Level 2 "-ing": "dad-reading" = Dad is reading. */
@@ -57,7 +59,7 @@ export type PetKind = 'dog' | 'cat' | 'duck' | 'bird';
 export type GroupPicId = `many-${PetKind}-${1 | 2 | 3 | 4 | 5}`;
 export type SchoolPicId = 'school' | 'bag' | 'book' | 'pencil' | 'crayons';
 export type WeatherPicId = 'sunny' | 'rainy' | 'snowy' | 'hat' | 'umbrella' | 'boots' | 'coat';
-export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId | DoingPicId | SizePicId;
+export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId | DoingPicId | SizePicId | GoPicId;
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
 export type ShapeItem = { id: string; shape: ShapeKind; color: string; size?: 'big' | 'small' };
@@ -136,7 +138,18 @@ export type SortActivity = Base & {
   conclusion: Say;
 };
 
+/**
+ * Level 2 puzzle: put the pieces of a picture back together (drag, or tap a piece then its place).
+ * pieces: 2 = left and right halves, 3 = three strips, 4 = four corners.
+ */
+export type PuzzleActivity = Base & {
+  type: 'puzzle';
+  instruction: Say;
+  items: { pic: Pic; pieces: 2 | 3 | 4; conclusion: Say }[];
+};
+
 export type Activity =
+  | PuzzleActivity
   | FindItActivity
   | SentenceBuildActivity
   | SortActivity

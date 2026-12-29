@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.29-7",
+  "contentVersion": "2026.12.29-8",
   "units": [
     {
       "id": "L1-body-u01",
@@ -220,6 +220,17 @@
       },
       "path": "content/L2/at-school/u01/unit.json",
       "sticker": "long-short"
+    },
+    {
+      "id": "L2-vehicles-u01",
+      "level": 2,
+      "world": "things-that-go",
+      "title": {
+        "en": "I Go by Bus",
+        "vi": "Tớ đi xe buýt"
+      },
+      "path": "content/L2/things-that-go/u01/unit.json",
+      "sticker": "go-by-bus"
     }
   ],
   "comingSoon": []

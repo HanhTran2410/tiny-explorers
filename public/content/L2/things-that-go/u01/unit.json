@@ -1,0 +1,499 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-vehicles-u01",
+  "level": 2,
+  "world": "things-that-go",
+  "title": {
+    "en": "I Go by Bus",
+    "vi": "Tớ đi xe buýt"
+  },
+  "patterns": [
+    "How do you go to {place}?",
+    "I go to {place} by {vehicle}.",
+    "I walk to {place}."
+  ],
+  "vocab": [
+    "by bus",
+    "by car",
+    "by train",
+    "by boat",
+    "walk",
+    "school",
+    "park",
+    "road",
+    "water",
+    "sky"
+  ],
+  "sticker": "go-by-bus",
+  "outro": {
+    "en": "By bus, by car, by train, by boat. Beep beep! Bye-bye!",
+    "vi": "Đi xe buýt, ô tô, tàu hỏa, thuyền. Bíp bíp! Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Let's go, go, go!",
+            "vi": "Chào bạn! Tớ là Momo. Mình cùng đi nào!"
+          }
+        },
+        {
+          "pose": "go-bus",
+          "text": {
+            "en": "How do you go to school, Momo? I go to school by bus.",
+            "vi": "Momo đi học bằng gì? Tớ đi học bằng xe buýt."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How do you go to school, Momo?",
+                "vi": "Momo đi học bằng gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I go to school by bus.",
+                "vi": "Tớ đi học bằng xe buýt."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "go-car",
+          "text": {
+            "en": "How do you go to the park? I go to the park by car.",
+            "vi": "Momo đi công viên bằng gì? Tớ đi công viên bằng ô tô."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How do you go to the park?",
+                "vi": "Momo đi công viên bằng gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I go to the park by car.",
+                "vi": "Tớ đi công viên bằng ô tô."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "go-train",
+          "text": {
+            "en": "How do you go to Grandma's house? I go to Grandma's house by train.",
+            "vi": "Momo đến nhà bà bằng gì? Tớ đến nhà bà bằng tàu hỏa."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How do you go to Grandma's house?",
+                "vi": "Momo đến nhà bà bằng gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I go to Grandma's house by train.",
+                "vi": "Tớ đến nhà bà bằng tàu hỏa."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "go-boat",
+          "text": {
+            "en": "How do you go to the island? I go to the island by boat.",
+            "vi": "Momo ra đảo bằng gì? Tớ ra đảo bằng thuyền."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How do you go to the island?",
+                "vi": "Momo ra đảo bằng gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I go to the island by boat.",
+                "vi": "Tớ ra đảo bằng thuyền."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "go-walk",
+          "text": {
+            "en": "How do you go to the shop? I walk to the shop. It is near!",
+            "vi": "Momo đi cửa hàng bằng gì? Tớ đi bộ đến cửa hàng. Gần lắm!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How do you go to the shop?",
+                "vi": "Momo đi cửa hàng bằng gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I walk to the shop. It is near!",
+                "vi": "Tớ đi bộ đến cửa hàng. Gần lắm!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "By bus, by car, by train, by boat. Beep beep! Hooray!",
+            "vi": "Xe buýt, ô tô, tàu hỏa, thuyền. Bíp bíp! Hoan hô!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:by",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "How do you go to school? I go to school by bus."
+          },
+          "options": [
+            "go-car",
+            "go-bus"
+          ],
+          "answerId": "go-bus",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How do you go to school?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I go to school by bus."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How do you go to Grandma's house? I go to Grandma's house by train."
+          },
+          "options": [
+            "go-train",
+            "go-boat"
+          ],
+          "answerId": "go-train",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How do you go to Grandma's house?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I go to Grandma's house by train."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How do you go to the island? I go to the island by boat."
+          },
+          "options": [
+            "go-boat",
+            "go-bus"
+          ],
+          "answerId": "go-boat",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How do you go to the island?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I go to the island by boat."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How do you go to the shop? I walk to the shop."
+          },
+          "options": [
+            "go-car",
+            "go-walk"
+          ],
+          "answerId": "go-walk",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How do you go to the shop?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I walk to the shop."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "puzzle",
+      "type": "puzzle",
+      "skill": "math:puzzle",
+      "instruction": {
+        "en": "Put the pieces together to make the picture.",
+        "vi": "Bé ghép các mảnh lại thành bức tranh nhé!"
+      },
+      "items": [
+        {
+          "pic": "go-bus",
+          "pieces": 2,
+          "conclusion": {
+            "en": "Beep beep! I go to school by bus.",
+            "vi": "Bíp bíp! Tớ đi học bằng xe buýt."
+          }
+        },
+        {
+          "pic": "go-car",
+          "pieces": 3,
+          "conclusion": {
+            "en": "Vroom! I go to the park by car.",
+            "vi": "Brừm! Tớ đi công viên bằng ô tô."
+          }
+        },
+        {
+          "pic": "go-train",
+          "pieces": 4,
+          "conclusion": {
+            "en": "Choo choo! I go to Grandma's house by train.",
+            "vi": "Xình xịch! Tớ đến nhà bà bằng tàu hỏa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I go"
+            },
+            {
+              "id": "w1",
+              "text": "to school"
+            },
+            {
+              "id": "w2",
+              "text": "by bus."
+            }
+          ],
+          "sentence": {
+            "en": "I go to school by bus.",
+            "vi": "Tớ đi học bằng xe buýt."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I go"
+            },
+            {
+              "id": "w1",
+              "text": "to the park"
+            },
+            {
+              "id": "w2",
+              "text": "by car."
+            }
+          ],
+          "sentence": {
+            "en": "I go to the park by car.",
+            "vi": "Tớ đi công viên bằng ô tô."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I go to school by bus.",
+          "vi": "Tớ đi học bằng xe buýt."
+        },
+        {
+          "en": "I go to Grandma's house by train.",
+          "vi": "Tớ đến nhà bà bằng tàu hỏa."
+        },
+        {
+          "en": "I walk to the shop.",
+          "vi": "Tớ đi bộ đến cửa hàng."
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "type": "listen_pick",
+      "skill": "vocab:where-go",
+      "instruction": {
+        "en": "Where does it go? Listen and tap.",
+        "vi": "Xe chạy ở đâu? Bé nghe rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Which one goes on the water?"
+          },
+          "options": [
+            "car",
+            "boat"
+          ],
+          "answerId": "boat",
+          "conclusion": {
+            "en": "The boat goes on the water.",
+            "vi": "Thuyền đi trên nước."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Which one goes in the sky?"
+          },
+          "options": [
+            "plane",
+            "bus"
+          ],
+          "answerId": "plane",
+          "conclusion": {
+            "en": "The plane goes in the sky.",
+            "vi": "Máy bay bay trên trời."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Which one goes on the tracks?"
+          },
+          "options": [
+            "bike",
+            "train"
+          ],
+          "answerId": "train",
+          "conclusion": {
+            "en": "The train goes on the tracks.",
+            "vi": "Tàu hỏa chạy trên đường ray."
+          }
+        }
+      ]
+    },
+    {
+      "id": "puzzle2",
+      "type": "puzzle",
+      "skill": "math:puzzle",
+      "instruction": {
+        "en": "One more puzzle! Put the pieces together.",
+        "vi": "Thêm một bức nữa! Bé ghép các mảnh lại nhé!"
+      },
+      "items": [
+        {
+          "pic": "go-boat",
+          "pieces": 4,
+          "conclusion": {
+            "en": "Splash! I go to the island by boat.",
+            "vi": "Ì oạp! Tớ ra đảo bằng thuyền."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many cars? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc ô tô nào?"
+          },
+          "object": "car",
+          "count": 8,
+          "options": [
+            7,
+            8,
+            9
+          ],
+          "conclusion": {
+            "en": "Eight cars!",
+            "vi": "Tám chiếc ô tô!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many bikes? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc xe đạp nào?"
+          },
+          "object": "bike",
+          "count": 6,
+          "options": [
+            6,
+            5,
+            7
+          ],
+          "conclusion": {
+            "en": "Six bikes! One, two, three, four, five, six.",
+            "vi": "Sáu chiếc xe đạp! Một, hai, ba, bốn, năm, sáu."
+          }
+        }
+      ]
+    }
+  ]
+}

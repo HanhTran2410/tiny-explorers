@@ -1,4 +1,6 @@
-import type { VehiclePicId } from '../content';
+import { useId } from 'react';
+import type { GoPicId, VehiclePicId } from '../content';
+import { Momo } from './Momo';
 
 // "Things That Go": simple side-view vehicles in the 200 x 270 box. Road, rails, sky or water say where each one goes.
 const INK = '#3a2418';
@@ -184,6 +186,113 @@ export function VehicleIcon({ kind }: { kind: 'car' | 'bike' }) {
   ) : (
     <svg viewBox="12 114 178 122" aria-label="bike">
       <BikeBody />
+    </svg>
+  );
+}
+
+/** Momo's head and shoulders, placed at (x, y) and s units wide, for looking out of a window. */
+function MomoHead({ x, y, s }: { x: number; y: number; s: number }) {
+  return (
+    <svg x={x} y={y} width={s} height={s} viewBox="36 44 128 128" overflow="hidden">
+      <Momo pose="stand" asGroup />
+    </svg>
+  );
+}
+
+/** Momo looking out of a window: the head is clipped to the window and the frame drawn again on top. */
+function InWindow({ id, win, head, frame }: { id: string; win: [number, number, number, number]; head: [number, number, number]; frame: string }) {
+  const [x, y, w, h] = win;
+  return (
+    <g>
+      <clipPath id={`win-${id}`}>
+        <rect x={x} y={y} width={w} height={h} rx="6" />
+      </clipPath>
+      <g clipPath={`url(#win-${id})`}>
+        <MomoHead x={head[0]} y={head[1]} s={head[2]} />
+      </g>
+      <rect x={x} y={y} width={w} height={h} rx="6" fill="none" stroke={frame} strokeWidth="3" />
+    </g>
+  );
+}
+
+/** Sky, sun, clouds and hills behind a vehicle, so every puzzle piece has something to see. */
+function Outdoors({ hills = '#a8dc8c' }: { hills?: string }) {
+  return (
+    <g>
+      <rect x="0" y="0" width="200" height="240" rx="24" fill="#e3f3ff" />
+      <circle cx="164" cy="42" r="20" fill="#f5c02e" />
+      <g fill="#fff">
+        <circle cx="40" cy="50" r="14" />
+        <circle cx="60" cy="42" r="19" />
+        <circle cx="80" cy="52" r="12" />
+        <rect x="40" y="50" width="40" height="14" />
+        <circle cx="118" cy="88" r="10" />
+        <circle cx="132" cy="82" r="14" />
+        <rect x="118" y="88" width="26" height="10" />
+      </g>
+      <ellipse cx="40" cy="236" rx="90" ry="48" fill={hills} />
+      <ellipse cx="170" cy="240" rx="80" ry="40" fill="#8fcd77" />
+    </g>
+  );
+}
+
+/** Level 2 "by bus": Momo in the bus, car, train or boat, or walking on the road. */
+export function GoPic({ id, className = '' }: { id: GoPicId; className?: string }) {
+  // The same picture is drawn several times at once (puzzle pieces), so clip ids must be unique.
+  const uid = useId().replace(/[^a-zA-Z0-9_-]/g, '');
+  const body = {
+    'go-bus': (
+      <>
+        <Outdoors />
+        <Bus />
+        <InWindow id={`${uid}bus`} win={[102, 134, 34, 38]} head={[96, 132, 46]} frame="#e0a91f" />
+      </>
+    ),
+    'go-car': (
+      <>
+        <Outdoors />
+        <Car />
+        <clipPath id={`win-${uid}car`}>
+          <path d="M108 144 L120 144 Q138 144 144 168 L108 168 Z" />
+        </clipPath>
+        <g clipPath={`url(#win-${uid}car)`}>
+          <MomoHead x={102} y={140} s={40} />
+        </g>
+      </>
+    ),
+    'go-train': (
+      <>
+        <Outdoors />
+        <Train />
+        <InWindow id={`${uid}train`} win={[124, 118, 48, 40]} head={[124, 114, 50]} frame="#4aa85b" />
+      </>
+    ),
+    'go-boat': (
+      <>
+        <Boat />
+        <clipPath id={`deck-${uid}`}>
+          <rect x="0" y="0" width="200" height="183" />
+        </clipPath>
+        <g clipPath={`url(#deck-${uid})`}>
+          <svg x="104" y="118" width="78" height="82" viewBox="20 44 160 170">
+            <Momo pose="wave" asGroup />
+          </svg>
+        </g>
+      </>
+    ),
+    'go-walk': (
+      <>
+        <Outdoors />
+        <Road />
+        <svg x="32" y="54" width="136" height="184" viewBox="0 0 200 270">
+          <Momo pose="wave" asGroup />
+        </svg>
+      </>
+    ),
+  }[id];
+  return (
+    <svg viewBox="0 0 200 270" className={`momo vehicle-pic go-pic ${id} ${className}`} role="img" aria-label={id}>
+      {body}
     </svg>
   );
 }
