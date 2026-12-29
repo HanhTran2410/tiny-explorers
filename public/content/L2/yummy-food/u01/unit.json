@@ -47,35 +47,115 @@
           "text": {
             "en": "Do you like apples, Momo? Yes, I do. I like apples.",
             "vi": "Momo có thích táo không? Có, tớ thích. Tớ thích táo."
-          }
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Do you like apples, Momo?",
+                "vi": "Momo có thích táo không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, I do. I like apples.",
+                "vi": "Có, tớ thích. Tớ thích táo."
+              }
+            }
+          ]
         },
         {
           "pose": "like-banana",
           "text": {
             "en": "Do you like bananas? Yes, I do. I like bananas.",
             "vi": "Momo có thích chuối không? Có, tớ thích. Tớ thích chuối."
-          }
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Do you like bananas?",
+                "vi": "Momo có thích chuối không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, I do. I like bananas.",
+                "vi": "Có, tớ thích. Tớ thích chuối."
+              }
+            }
+          ]
         },
         {
           "pose": "like-carrot",
           "text": {
             "en": "Do you like carrots? Yes, I do. Crunch, crunch!",
             "vi": "Momo có thích cà rốt không? Có, tớ thích. Giòn rụm!"
-          }
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Do you like carrots?",
+                "vi": "Momo có thích cà rốt không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, I do. Crunch, crunch!",
+                "vi": "Có, tớ thích. Giòn rụm!"
+              }
+            }
+          ]
         },
         {
           "pose": "nolike-broccoli",
           "text": {
             "en": "Do you like broccoli? No, I don't.",
             "vi": "Momo có thích súp lơ xanh không? Không, tớ không thích."
-          }
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Do you like broccoli?",
+                "vi": "Momo có thích súp lơ xanh không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "No, I don't.",
+                "vi": "Không, tớ không thích."
+              }
+            }
+          ]
         },
         {
           "pose": "eat",
           "text": {
             "en": "Try it, Momo! Yum, yum...",
             "vi": "Momo ăn thử đi! Ăn nào..."
-          }
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Try it, Momo!",
+                "vi": "Momo ăn thử đi!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yum, yum...",
+                "vi": "Ăn nào..."
+              }
+            }
+          ]
         },
         {
           "pose": "like-broccoli",
@@ -111,7 +191,21 @@
             "nolike-banana",
             "like-corn"
           ],
-          "answerId": "like-banana"
+          "answerId": "like-banana",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Do you like bananas?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, I do."
+              }
+            }
+          ]
         },
         {
           "prompt": {
@@ -122,29 +216,71 @@
             "like-apple",
             "nolike-broccoli"
           ],
-          "answerId": "nolike-broccoli"
+          "answerId": "nolike-broccoli",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Do you like broccoli?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "No, I don't."
+              }
+            }
+          ]
         },
         {
           "prompt": {
-            "en": "Yes, I do. I like carrots."
+            "en": "Do you like carrots? Yes, I do. I like carrots."
           },
           "options": [
             "nolike-carrot",
             "like-carrot",
             "like-orange"
           ],
-          "answerId": "like-carrot"
+          "answerId": "like-carrot",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Do you like carrots?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, I do. I like carrots."
+              }
+            }
+          ]
         },
         {
           "prompt": {
-            "en": "No, I don't like corn."
+            "en": "Do you like corn? No, I don't."
           },
           "options": [
             "like-corn",
             "nolike-corn",
             "nolike-apple"
           ],
-          "answerId": "nolike-corn"
+          "answerId": "nolike-corn",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Do you like corn?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "No, I don't."
+              }
+            }
+          ]
         }
       ]
     },

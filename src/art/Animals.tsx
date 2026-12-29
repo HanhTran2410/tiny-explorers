@@ -1,4 +1,5 @@
-import type { AnimalPicId } from '../content';
+import type { ReactElement } from 'react';
+import type { AnimalPicId, GroupPicId, PetKind } from '../content';
 
 // "Animals": friendly front-facing animals (side view for the duck, fish and bird), in the 200 x 270 box.
 const INK = '#3a2418';
@@ -159,6 +160,14 @@ function Bird() {
         <circle cx="82" cy="228" r="14" />
         <rect x="40" y="226" width="42" height="16" />
       </g>
+      <BirdBody />
+    </g>
+  );
+}
+
+function BirdBody() {
+  return (
+    <g>
       <path d="M58 150 L22 132 L30 160 Z" fill="#3a78c4" />
       <ellipse cx="96" cy="150" rx="44" ry="30" fill="#4f9be8" />
       <ellipse cx="100" cy="160" rx="26" ry="16" fill="#cfe4fb" />
@@ -167,6 +176,46 @@ function Bird() {
       <path d="M156 118 L180 126 L156 134 Z" fill="#f5c02e" />
       <Eye x={144} y={116} r={5} />
     </g>
+  );
+}
+
+// Each animal's own drawing and the box it fills, [x, y, width, height], so a group can size them alike.
+const PET: Record<PetKind, { body: () => ReactElement; box: [number, number, number, number] }> = {
+  dog: { body: Dog, box: [36, 76, 136, 190] },
+  cat: { body: Cat, box: [44, 56, 142, 210] },
+  duck: { body: DuckBody, box: [20, 108, 174, 152] },
+  bird: { body: BirdBody, box: [20, 58, 162, 124] },
+};
+const PET_BG: Record<PetKind, string> = { dog: '#eaf5df', cat: '#f3eefb', duck: '#dff1ff', bird: '#e6f3ff' };
+
+/** Level 2 plurals: 1 to 5 of one animal, in rows, all the same size. */
+export function GroupPic({ id, className = '' }: { id: GroupPicId; className?: string }) {
+  const [, kind, num] = id.split('-') as [string, PetKind, string];
+  const n = Number(num);
+  const { body: Body, box } = PET[kind];
+  const cols = n <= 2 ? n : n <= 4 ? 2 : 3;
+  const rows = Math.ceil(n / cols);
+  const [x0, y0, w0, h0] = [6, 20, 188, 240];
+  const cw = w0 / cols;
+  const ch = h0 / rows;
+  const k = Math.min((cw * 0.96) / box[2], (ch * 0.9) / box[3]);
+  const spots = Array.from({ length: n }, (_, i) => {
+    const row = Math.floor(i / cols);
+    const inRow = row === rows - 1 ? n - row * cols : cols;
+    const col = i - row * cols;
+    const cx = x0 + w0 / 2 + (col - (inRow - 1) / 2) * cw;
+    const cy = y0 + (row + 0.5) * ch;
+    return [cx, cy];
+  });
+  return (
+    <svg viewBox="0 0 200 270" className={`momo group-pic group-${kind} ${className}`} role="img" aria-label={id}>
+      <rect x="0" y="0" width="200" height="270" rx="24" fill={PET_BG[kind]} />
+      {spots.map(([cx, cy]) => (
+        <g key={`${cx}-${cy}`} transform={`translate(${cx - (box[0] + box[2] / 2) * k} ${cy - (box[1] + box[3] / 2) * k}) scale(${k})`}>
+          <Body />
+        </g>
+      ))}
+    </svg>
   );
 }
 
@@ -181,7 +230,15 @@ export function AnimalPic({ id, className = '' }: { id: AnimalPicId; className?:
 }
 
 /** For counting: one duck or one fish, cropped tight and without a background. */
-export function AnimalIcon({ kind }: { kind: 'duck' | 'fish' }) {
+export function AnimalIcon({ kind }: { kind: 'duck' | 'fish' | 'cat' | 'dog' | 'bird' }) {
+  if (kind === 'cat' || kind === 'dog' || kind === 'bird') {
+    const { body: Body, box } = PET[kind];
+    return (
+      <svg viewBox={box.join(' ')} aria-label={kind}>
+        <Body />
+      </svg>
+    );
+  }
   return kind === 'duck' ? (
     <svg viewBox="16 104 180 160" aria-label="duck">
       <DuckBody />

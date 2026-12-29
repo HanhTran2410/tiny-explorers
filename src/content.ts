@@ -47,19 +47,24 @@ export type GardenPicId = 'tree' | 'flower' | 'leaf' | 'butterfly' | 'bee' | 'se
 export type PlayPicId = 'slide' | 'swing' | 'seesaw' | 'soccer' | 'kite';
 export type VehiclePicId = 'bus' | 'car' | 'bike' | 'train' | 'plane' | 'boat';
 export type AnimalPicId = 'dog' | 'cat' | 'cow' | 'duck' | 'fish' | 'bird';
+export type PetKind = 'dog' | 'cat' | 'duck' | 'bird';
+/** Level 2 plurals: "many-cat-2" = two cats (1 to 5 of one animal). */
+export type GroupPicId = `many-${PetKind}-${1 | 2 | 3 | 4 | 5}`;
 export type SchoolPicId = 'school' | 'bag' | 'book' | 'pencil' | 'crayons';
 export type WeatherPicId = 'sunny' | 'rainy' | 'snowy' | 'hat' | 'umbrella' | 'boots' | 'coat';
-export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId;
+export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId;
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
 export type ShapeItem = { id: string; shape: ShapeKind; color: string; size?: 'big' | 'small' };
-export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy' | 'orange' | 'banana' | 'umbrella' | 'boot' | 'pencil' | 'book' | 'duck' | 'fish' | 'car' | 'bike' | 'kite' | 'soccer' | 'butterfly' | 'bee' | 'carrot' | 'helmet' | 'candle' | 'gift' | 'lantern' | 'toy';
+export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy' | 'orange' | 'banana' | 'umbrella' | 'boot' | 'pencil' | 'book' | 'duck' | 'fish' | 'cat' | 'dog' | 'bird' | 'car' | 'bike' | 'kite' | 'soccer' | 'butterfly' | 'bee' | 'carrot' | 'helmet' | 'candle' | 'gift' | 'lantern' | 'toy';
 
 type Base = { id: string; skill: string };
+export type DialogueLine = { who: 'momo' | 'pip'; text: Say };
 
 export type StoryActivity = Base & {
   type: 'story';
-  pages: { pose: Pic; highlight?: BodyPart; text: Say }[];
+  /** lines: a dialogue page (Pip asks, Momo answers), each line in its speaker's voice and bubble; text is then the whole exchange. */
+  pages: { pose: Pic; highlight?: BodyPart; text: Say; lines?: DialogueLine[] }[];
 };
 export type TapExploreActivity = Base & {
   type: 'tap_explore';
@@ -69,8 +74,11 @@ export type TapExploreActivity = Base & {
 export type ListenPickActivity = Base & {
   type: 'listen_pick';
   instruction: Say;
-  /** conclusion: what Momo says after the right answer (default: the prompt again). */
-  items: { prompt: Say; options: Pic[]; answerId: Pic; conclusion?: Say }[];
+  /**
+   * conclusion: what Momo says after the right answer (default: the prompt again).
+   * lines: the prompt as a dialogue (Pip asks, Momo answers), each line in its speaker's voice; prompt is then the whole exchange.
+   */
+  items: { prompt: Say; options: Pic[]; answerId: Pic; conclusion?: Say; lines?: DialogueLine[] }[];
 };
 export type SayItActivity = Base & {
   type: 'say_it';

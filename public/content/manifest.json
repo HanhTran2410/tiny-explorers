@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.29-2",
+  "contentVersion": "2026.12.29-4",
   "units": [
     {
       "id": "L1-body-u01",
@@ -176,6 +176,17 @@
       },
       "path": "content/L2/yummy-food/u01/unit.json",
       "sticker": "veggies"
+    },
+    {
+      "id": "L2-animals-u01",
+      "level": 2,
+      "world": "animals",
+      "title": {
+        "en": "I Have Two Cats",
+        "vi": "Tớ có hai con mèo"
+      },
+      "path": "content/L2/animals/u01/unit.json",
+      "sticker": "pets"
     }
   ],
   "comingSoon": []

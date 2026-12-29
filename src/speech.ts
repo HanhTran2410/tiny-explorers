@@ -1,4 +1,4 @@
-import type { Lang, Say } from './content';
+import type { DialogueLine, Lang, Say } from './content';
 
 /**
  * Speech for MVP 1 uses the voices built into iPadOS (Web Speech API).
@@ -7,12 +7,16 @@ import type { Lang, Say } from './content';
 
 /** learn: sentence to learn (EN, or EN -> VI -> EN in VI mode) · instruction: EN or VI · test/word: EN only */
 export type SayKind = 'learn' | 'instruction' | 'test' | 'word';
+/** Who speaks a line in a dialogue: Momo keeps the main voice; Pip gets another voice if the device has one, and a higher pitch. */
+export type Speaker = 'momo' | 'pip';
 
 const hasSpeech = typeof window !== 'undefined' && 'speechSynthesis' in window;
 const PREFERRED: Record<Lang, string[]> = {
   en: ['Samantha', 'Ava', 'Allison', 'Susan', 'Nicky', 'Karen'],
   vi: ['Linh'],
 };
+// Pip is a small bird: a higher voice so the child hears two different speakers.
+const PITCH: Record<Speaker, number> = { momo: 1, pip: 1.6 };
 const VI_RATE = 1;
 const PAUSE_BETWEEN_STEPS_MS = 150;
 const MS_PER_WORD = 420;
@@ -40,15 +44,18 @@ if (hasSpeech) {
 
 const norm = (l: string) => l.replace('_', '-').toLowerCase();
 
-export function pickVoice(lang: Lang): SpeechSynthesisVoice | null {
+export function pickVoice(lang: Lang, speaker: Speaker = 'momo'): SpeechSynthesisVoice | null {
   const exact = voices.filter((v) => norm(v.lang) === (lang === 'en' ? 'en-us' : 'vi-vn'));
   const pool = exact.length ? exact : voices.filter((v) => norm(v.lang).startsWith(lang));
-  return (
+  const main =
     pool.find((v) => PREFERRED[lang].some((p) => v.name.includes(p))) ??
     pool.find((v) => v.localService) ??
     pool[0] ??
-    null
-  );
+    null;
+  if (speaker === 'momo' || lang !== 'en') return main;
+  // Pip: another English voice when there is one (preferred names first), else the same voice at a higher pitch.
+  const others = pool.filter((v) => v !== main && v.localService);
+  return others.find((v) => PREFERRED.en.some((p) => v.name.includes(p))) ?? others[0] ?? main;
 }
 
 function canSpeak(lang: Lang) {
@@ -112,7 +119,7 @@ function wordStarts(text: string): number[] {
   return starts;
 }
 
-function speakOnce(text: string, lang: Lang, rate: number, myToken: number, onWord?: (i: number) => void) {
+function speakOnce(text: string, lang: Lang, rate: number, myToken: number, onWord?: (i: number) => void, speaker: Speaker = 'momo') {
   return new Promise<void>((resolve) => {
     if (!hasSpeech) {
       setTimeout(resolve, 600);
@@ -134,8 +141,11 @@ function speakOnce(text: string, lang: Lang, rate: number, myToken: number, onWo
     };
 
     const u = new SpeechSynthesisUtterance(text);
-    const voice = pickVoice(lang);
+    // Only the English line is acted; the Vietnamese help keeps the narrator voice.
+    const actor = lang === 'en' ? speaker : 'momo';
+    const voice = pickVoice(lang, actor);
     if (voice) u.voice = voice;
+    u.pitch = PITCH[actor];
     u.lang = lang === 'en' ? 'en-US' : 'vi-VN';
     u.rate = rate;
     u.onboundary = (e) => {
@@ -180,7 +190,7 @@ function plan(s: Say, kind: SayKind): Step[] {
 export async function say(
   s: Say,
   kind: SayKind = 'learn',
-  opts: { slow?: boolean; onWord?: (i: number) => void } = {},
+  opts: { slow?: boolean; onWord?: (i: number) => void; speaker?: Speaker } = {},
 ): Promise<boolean> {
   stopSpeech();
   const my = token;
@@ -188,12 +198,20 @@ export async function say(
   for (const step of plan(s, kind)) {
     if (my !== token) return false;
     const rate = (step.lang === 'en' ? enRate : VI_RATE) * (opts.slow ? 0.75 : 1);
-    await speakOnce(step.text, step.lang, rate, my, step.lang === 'en' ? opts.onWord : undefined);
+    await speakOnce(step.text, step.lang, rate, my, step.lang === 'en' ? opts.onWord : undefined, opts.speaker);
     if (my !== token) return false;
     opts.onWord?.(-1);
     await sleep(PAUSE_BETWEEN_STEPS_MS);
   }
   return my === token;
+}
+
+/** Speaks a short dialogue, each line in its speaker's voice. Resolves false when something interrupted it. */
+export async function sayLines(lines: DialogueLine[], kind: SayKind = 'learn', opts: { slow?: boolean } = {}): Promise<boolean> {
+  for (const l of lines) {
+    if (!(await say(l.text, kind, { ...opts, speaker: l.who }))) return false;
+  }
+  return true;
 }
 
 const NUMBERS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];

@@ -56,6 +56,9 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
       return <SchoolIcon kind={kind} />;
     case 'duck':
     case 'fish':
+    case 'cat':
+    case 'dog':
+    case 'bird':
       return <AnimalIcon kind={kind} />;
     case 'car':
     case 'bike':

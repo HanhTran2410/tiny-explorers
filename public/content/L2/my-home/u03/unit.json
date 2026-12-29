@@ -62,28 +62,92 @@
           "text": {
             "en": "Is Teddy on the bed? No. The ball is on the bed.",
             "vi": "Teddy có ở trên giường không? Không. Quả bóng ở trên giường."
-          }
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Is Teddy on the bed?",
+                "vi": "Teddy có ở trên giường không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "No. The ball is on the bed.",
+                "vi": "Không. Quả bóng ở trên giường."
+              }
+            }
+          ]
         },
         {
           "pose": "book-under-table",
           "text": {
             "en": "Is Teddy under the table? No. The book is under the table.",
             "vi": "Teddy có ở dưới bàn không? Không. Quyển sách ở dưới bàn."
-          }
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Is Teddy under the table?",
+                "vi": "Teddy có ở dưới bàn không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "No. The book is under the table.",
+                "vi": "Không. Quyển sách ở dưới bàn."
+              }
+            }
+          ]
         },
         {
           "pose": "car-in-box",
           "text": {
             "en": "Is Teddy in the box? No. The car is in the box.",
             "vi": "Teddy có ở trong hộp không? Không. Chiếc xe ở trong hộp."
-          }
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Is Teddy in the box?",
+                "vi": "Teddy có ở trong hộp không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "No. The car is in the box.",
+                "vi": "Không. Chiếc xe ở trong hộp."
+              }
+            }
+          ]
         },
         {
           "pose": "teddy-under-blanket",
           "text": {
-            "en": "Look! Teddy is under the blanket!",
-            "vi": "Nhìn kìa! Teddy ở dưới cái chăn!"
-          }
+            "en": "Where is Teddy? Look! Teddy is under the blanket!",
+            "vi": "Teddy đâu rồi? Nhìn kìa! Teddy ở dưới cái chăn!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where is Teddy?",
+                "vi": "Teddy đâu rồi?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Look! Teddy is under the blanket!",
+                "vi": "Nhìn kìa! Teddy ở dưới cái chăn!"
+              }
+            }
+          ]
         },
         {
           "pose": "teddy-in-bed",
@@ -157,47 +221,103 @@
       "items": [
         {
           "prompt": {
-            "en": "The book is under the chair."
+            "en": "Where is the book? The book is under the chair."
           },
           "options": [
             "book-under-chair",
             "book-on-chair",
             "book-in-box"
           ],
-          "answerId": "book-under-chair"
+          "answerId": "book-under-chair",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where is the book?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The book is under the chair."
+              }
+            }
+          ]
         },
         {
           "prompt": {
-            "en": "The ball is in the box."
+            "en": "Where is the ball? The ball is in the box."
           },
           "options": [
             "ball-on-chair",
             "ball-in-box",
             "ball-under-chair"
           ],
-          "answerId": "ball-in-box"
+          "answerId": "ball-in-box",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where is the ball?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The ball is in the box."
+              }
+            }
+          ]
         },
         {
           "prompt": {
-            "en": "Teddy is on the chair."
+            "en": "Where is Teddy? Teddy is on the chair."
           },
           "options": [
             "teddy-in-box",
             "teddy-under-blanket",
             "teddy-on-chair"
           ],
-          "answerId": "teddy-on-chair"
+          "answerId": "teddy-on-chair",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where is Teddy?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Teddy is on the chair."
+              }
+            }
+          ]
         },
         {
           "prompt": {
-            "en": "The car is under the table."
+            "en": "Where is the car? The car is under the table."
           },
           "options": [
             "car-on-table",
             "car-under-table",
             "car-in-box"
           ],
-          "answerId": "car-under-table"
+          "answerId": "car-under-table",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where is the car?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The car is under the table."
+              }
+            }
+          ]
         }
       ]
     },

@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Picture } from '../art/Picture';
 import { shuffle, type ListenPickActivity } from '../content';
-import { say, sfx, sleep, stopSpeech } from '../speech';
+import { say, sayLines, sfx, sleep, stopSpeech } from '../speech';
 import { useLesson, useReplay, useShake, useTries, type ActivityProps } from './kit';
 
 export function ListenPick({ act, onDone }: ActivityProps<ListenPickActivity>) {
@@ -19,7 +19,8 @@ export function ListenPick({ act, onDone }: ActivityProps<ListenPickActivity>) {
     async (slow = false, withInstruction = false) => {
       if (withInstruction && !(await say(act.instruction, 'instruction', { slow }))) return;
       // The test sentence stays English in both modes: this checks listening.
-      await say(item.prompt, 'test', { slow });
+      if (item.lines) await sayLines(item.lines, 'test', { slow });
+      else await say(item.prompt, 'test', { slow });
     },
     [act, item],
   );
@@ -37,7 +38,8 @@ export function ListenPick({ act, onDone }: ActivityProps<ListenPickActivity>) {
     setSolved(true);
     sfx('right');
     log(act, index, { tries: tries.triesRef.current + 1, hint: tries.hint, demo });
-    await say(item.conclusion ?? item.prompt, 'learn');
+    if (!item.conclusion && item.lines) await sayLines(item.lines, 'learn');
+    else await say(item.conclusion ?? item.prompt, 'learn');
     await sleep(300);
     if (index + 1 >= act.items.length) {
       onDone();

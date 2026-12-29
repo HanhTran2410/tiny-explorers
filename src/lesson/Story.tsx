@@ -1,25 +1,61 @@
 import { useCallback, useEffect, useState } from 'react';
+import { PipShape } from '../art/Bedroom';
+import { Momo } from '../art/Momo';
 import { Picture } from '../art/Picture';
-import type { StoryActivity } from '../content';
+import type { DialogueLine, StoryActivity } from '../content';
 import { say, sfx, stopSpeech } from '../speech';
 import { useReplay, type ActivityProps } from './kit';
+
+/** A small round face that says who is talking. */
+function Face({ who }: { who: DialogueLine['who'] }) {
+  return (
+    <svg viewBox={who === 'pip' ? '-4 20 128 96' : '36 44 128 128'} className={`face face-${who}`} aria-label={who === 'pip' ? 'Pip' : 'Momo'}>
+      {who === 'pip' ? <PipShape /> : <Momo pose="stand" asGroup />}
+    </svg>
+  );
+}
+
+function Words({ text, word }: { text: string; word: number }) {
+  return (
+    <>
+      {text.split(/\s+/).map((w, i) => (
+        <span key={i} className={i === word ? 'w on' : 'w'}>
+          {w}
+        </span>
+      ))}
+    </>
+  );
+}
 
 export function Story({ act, onDone }: ActivityProps<StoryActivity>) {
   const [page, setPage] = useState(0);
   const [word, setWord] = useState(-1);
+  const [line, setLine] = useState(-1);
   const [heard, setHeard] = useState(false);
   const p = act.pages[page];
 
   const play = useCallback(
     async (slow = false) => {
-      const ok = await say(p.text, 'learn', { slow, onWord: setWord });
-      if (ok) setHeard(true);
+      if (!p.lines) {
+        const ok = await say(p.text, 'learn', { slow, onWord: setWord });
+        if (ok) setHeard(true);
+        return;
+      }
+      // A dialogue: each line in its speaker's voice, one after the other; a page turn or a replay stops it.
+      for (let i = 0; i < p.lines.length; i++) {
+        setLine(i);
+        const l = p.lines[i];
+        if (!(await say(l.text, 'learn', { slow, onWord: setWord, speaker: l.who }))) return;
+      }
+      setLine(-1);
+      setHeard(true);
     },
     [p],
   );
 
   useEffect(() => {
     setHeard(false);
+    setLine(-1);
     void play();
     return () => stopSpeech();
   }, [play]);
@@ -34,17 +70,27 @@ export function Story({ act, onDone }: ActivityProps<StoryActivity>) {
   };
 
   return (
-    <div className="story">
+    <div className={`story${p.lines ? ' dialogue' : ''}`}>
       <div className="story-stage" onPointerDown={() => void play()}>
         <Picture pic={p.pose} highlight={p.highlight ?? null} className="momo-xl" />
+        {p.lines && (
+          <div className="talk" aria-live="polite">
+            {p.lines.map((l, i) => (
+              <div key={i} className={`say-line say-${l.who}${i === line ? ' speaking' : ''}`}>
+                <Face who={l.who} />
+                <div className="say-bubble">
+                  <Words text={l.text.en} word={i === line ? word : -1} />
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
       </div>
-      <div className="story-text" aria-live="polite">
-        {p.text.en.split(/\s+/).map((w, i) => (
-          <span key={i} className={i === word ? 'w on' : 'w'}>
-            {w}
-          </span>
-        ))}
-      </div>
+      {!p.lines && (
+        <div className="story-text" aria-live="polite">
+          <Words text={p.text.en} word={word} />
+        </div>
+      )}
       <button className="nav prev" disabled={page === 0} onClick={() => go(-1)} aria-label="Previous page">
         ◀
       </button>
