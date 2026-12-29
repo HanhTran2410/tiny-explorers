@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.29-5",
+  "contentVersion": "2026.12.29-6",
   "units": [
     {
       "id": "L1-body-u01",
@@ -198,6 +198,17 @@
       },
       "path": "content/L2/my-family/u01/unit.json",
       "sticker": "family-doing"
+    },
+    {
+      "id": "L2-garden-u01",
+      "level": 2,
+      "world": "nature-garden",
+      "title": {
+        "en": "Grow, Little Seed",
+        "vi": "Lớn lên nào, hạt nhỏ"
+      },
+      "path": "content/L2/nature-garden/u01/unit.json",
+      "sticker": "garden-grow"
     }
   ],
   "comingSoon": []

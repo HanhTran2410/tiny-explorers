@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { Picture } from '../art/Picture';
 import { ThingIcon } from '../art/ThingIcon';
 import { shuffle, type SentenceBuildActivity, type WordCard } from '../content';
 import { say, sfx, sleep, stopSpeech } from '../speech';
@@ -7,6 +8,7 @@ import { useLesson, useReplay, useShake, useTries, type ActivityProps } from './
 /**
  * Sentence build: tap the word cards in order; each right card flies into the sentence strip
  * and is read aloud. A wrong card shakes and stays. The whole sentence is read at the end.
+ * Cards can be pictures instead (put them in order: first, then, now).
  * Tap only, no drag: the spec asks every drag game to also work by tapping, and here tapping is the whole game.
  */
 export function SentenceBuild({ act, onDone }: ActivityProps<SentenceBuildActivity>) {
@@ -36,6 +38,8 @@ export function SentenceBuild({ act, onDone }: ActivityProps<SentenceBuildActivi
   useReplay((slow) => void ask(slow));
 
   const next = item.cards[placed.length];
+  // Picture cards: the same game puts pictures in order (first, then, now).
+  const pictures = item.cards.some((c) => c.pic);
 
   const finishItem = async (demo: boolean) => {
     busy.current = true;
@@ -86,7 +90,7 @@ export function SentenceBuild({ act, onDone }: ActivityProps<SentenceBuildActivi
   };
 
   return (
-    <div className="build">
+    <div className={`build${pictures ? ' order' : ''}`}>
       <div className="strip">
         {item.cards.map((c, k) => {
           const p = placed[k];
@@ -121,8 +125,8 @@ export function SentenceBuild({ act, onDone }: ActivityProps<SentenceBuildActivi
 function CardFace({ card }: { card: WordCard }) {
   return (
     <>
-      {card.icon && <ThingIcon kind={card.icon} />}
-      <span>{card.text}</span>
+      {card.pic ? <Picture pic={card.pic} /> : card.icon && <ThingIcon kind={card.icon} />}
+      {!card.pic && <span>{card.text}</span>}
     </>
   );
 }

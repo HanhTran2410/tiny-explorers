@@ -117,7 +117,8 @@ export type FindItActivity = Base & {
 /** A word card: the words, and a small picture for nouns. */
 /** A small picture on a word card, a thing to sort, or a sort group: a toy, furniture, a food, or a fruit bowl / vegetable basket. */
 export type ThingIconKind = RoomThing | RoomFurniture | 'shelf' | FoodKind | 'bowl' | 'basket';
-export type WordCard = { id: string; text: string; icon?: ThingIconKind };
+/** pic: a picture card, for putting pictures in order (seed, sprout, flower); its text is read when it is placed. */
+export type WordCard = { id: string; text: string; icon?: ThingIconKind; pic?: Pic };
 /** Level 2: tap (or drag) the cards in order to build the sentence. Cards are listed in the right order. */
 export type SentenceBuildActivity = Base & {
   type: 'sentence_build';

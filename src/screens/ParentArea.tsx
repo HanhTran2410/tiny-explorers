@@ -48,6 +48,8 @@ const SKILL_NAMES: Record<string, string> = {
   'listening:like': 'Nghe hỏi – đáp thích / không thích',
   'listening:doing': 'Nghe hiểu ai đang làm gì (-ing)',
   'grammar:he-she': 'He / She',
+  'listening:what': 'Nghe hỏi – đáp What is this?',
+  'math:sequence': 'Sắp xếp thứ tự trước – sau',
   'grammar:plural': 'Số nhiều (-s)',
   'math:fewer': 'So sánh ít hơn / nhiều hơn',
   speaking: 'Nói theo',
