@@ -978,3 +978,229 @@ button {
     animation-iteration-count: 1 !important;
   }
 }
+
+/* ---------- Level 2 ---------- */
+
+/* level signs on the home trail */
+.home .level-sign {
+  flex-shrink: 0;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 17vmin;
+  min-height: 17vmin;
+  border-radius: 50%;
+  background: #fff8ec;
+  border: 4px dashed #f3c79d;
+  text-align: center;
+  padding: 1vmin;
+}
+.level-sign .level-icon {
+  font-size: 5vmin;
+}
+.level-sign .label {
+  font-size: 2.2vmin;
+  font-weight: 800;
+  color: var(--ink-soft);
+}
+.level-sign small {
+  font-size: 1.9vmin;
+  color: var(--ink-soft);
+}
+
+/* find it: Pip asks, the child taps in the big room */
+.find {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2vh;
+}
+.find-ask {
+  display: flex;
+  align-items: center;
+  gap: 2vw;
+}
+.find-ask .pip {
+  width: 11vmin;
+  height: auto;
+  animation: bob 2s ease-in-out infinite;
+}
+.find-ask .bubble {
+  background: var(--card);
+  border-radius: 24px;
+  padding: 1.6vmin 3vmin;
+  font-size: 3.4vmin;
+  font-weight: 800;
+  box-shadow: 0 6px 0 #f0cfae;
+}
+.find .bedroom {
+  width: min(92vw, 1100px);
+  height: auto;
+  max-height: 64vh;
+}
+.find .hit {
+  transition: transform 0.2s;
+}
+.find .hit.found {
+  animation: pop 0.5s ease;
+}
+.find.hint-ball [data-target='ball'],
+.find.hint-book [data-target='book'],
+.find.hint-car [data-target='car'],
+.find.hint-teddy [data-target='teddy'] {
+  animation: hint-glow 1s ease-in-out infinite;
+}
+.find.shaking-ball [data-target='ball'],
+.find.shaking-book [data-target='book'],
+.find.shaking-car [data-target='car'],
+.find.shaking-teddy [data-target='teddy'] {
+  animation: shake 0.45s ease;
+}
+@keyframes hint-glow {
+  0%, 100% { filter: drop-shadow(0 0 0 rgba(255, 204, 51, 0)); }
+  50% { filter: drop-shadow(0 0 12px rgba(255, 196, 0, 1)); }
+}
+
+/* sentence build: word cards into the strip */
+.build {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.build .strip {
+  display: flex;
+  gap: 1.5vw;
+  padding: 2vmin;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.45);
+}
+.word {
+  min-width: 15vmin;
+  height: 19vmin;
+  border-radius: 24px;
+  background: var(--card);
+  box-shadow: 0 8px 0 #f0cfae, 0 12px 24px rgba(74, 38, 24, 0.12);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6vmin;
+  padding: 1.2vmin 2vmin;
+  font-size: 3.6vmin;
+  font-weight: 800;
+  color: var(--ink);
+  transition: transform 0.15s;
+}
+.word .room-icon {
+  height: 9vmin;
+  width: auto;
+}
+.word.slot {
+  background: rgba(255, 255, 255, 0.5);
+  border: 5px dashed #f0b98a;
+  box-shadow: none;
+}
+.word.slot.filled {
+  border-style: solid;
+  border-color: var(--good);
+  background: var(--card);
+  animation: pop 0.4s ease;
+}
+.word.ghost {
+  opacity: 0.25;
+  box-shadow: none;
+}
+.word.hint {
+  animation: hint-pulse 1s ease-in-out infinite;
+}
+.tray.words {
+  gap: 2.5vw;
+}
+
+/* sort: things into groups */
+.sort {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.sort-tray {
+  gap: 2vw;
+}
+.sort-thing {
+  width: 13vmin;
+  height: 13vmin;
+  padding: 1.6vmin;
+  border-radius: 24px;
+}
+.sort-thing .room-icon {
+  width: 100%;
+  height: 100%;
+}
+.sort-thing.hint {
+  animation: hint-pulse 1s ease-in-out infinite;
+}
+.bins {
+  display: flex;
+  gap: 8vw;
+}
+.bin {
+  position: relative;
+  width: 32vmin;
+  height: 30vmin;
+  border-radius: 32px;
+  background: rgba(255, 255, 255, 0.55);
+  border: 6px dashed #f0b98a;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 1.5vmin;
+}
+.bin > .room-icon {
+  height: 82%;
+  width: auto;
+  opacity: 0.9;
+}
+.bin.ready {
+  border-color: var(--accent);
+}
+.bin.hint {
+  animation: hint-pulse 1s ease-in-out infinite;
+}
+.bin-items {
+  position: absolute;
+  inset: 1vmin 1vmin auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6vmin;
+}
+.bin-items .room-icon {
+  height: 7vmin;
+  width: auto;
+  animation: pop 0.4s ease;
+}
+
+/* Level 2 counts up to 10: smaller things in rows of 5, like a ten-frame */
+.things.many {
+  display: grid;
+  grid-template-columns: repeat(5, 13vmin);
+  justify-content: center;
+  gap: 3vh 3vw;
+}
+.things.many .thing {
+  width: 13vmin;
+  height: 13vmin;
+}
+.things.many .badge {
+  width: 5.5vmin;
+  height: 5.5vmin;
+  font-size: 3vmin;
+}

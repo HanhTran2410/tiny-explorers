@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { Fragment, useEffect, useRef } from 'react';
 import { Momo } from '../art/Momo';
 import type { Manifest, UnitEntry } from '../content';
 import { say, sfx, stopSpeech } from '../speech';
@@ -13,10 +13,18 @@ type Props = { manifest: Manifest; onOpenUnit: (u: UnitEntry) => void; onParent:
 const HELLO_DONE_MS = 4500;
 const PICK = { en: "Let's play! Tap the star.", vi: 'Mình cùng chơi nhé! Bé chạm vào ngôi sao nào.' };
 const LOCKED = { en: 'Play this one first!', vi: 'Bé chơi bài này trước nhé!' };
+// Level names from the spec. Each level is a starting point: its first lesson is always open,
+// so a 4–5-year-old can start at Level 2 without playing all of Level 1 first.
+const LEVEL_NAMES: Record<number, { en: string; vi: string; icon: string }> = {
+  1: { en: 'Level 1 · Seed', vi: 'Hạt mầm', icon: '🌰' },
+  2: { en: 'Level 2 · Sprout', vi: 'Cây non', icon: '🌱' },
+  3: { en: 'Level 3 · Bloom', vi: 'Nở hoa', icon: '🌸' },
+};
 
 export function Home({ manifest, onOpenUnit, onParent }: Props) {
   const { progress, lang, settings } = useApp();
   const trackRef = useRef<HTMLDivElement>(null);
+  const hasLevels = new Set(manifest.units.map((u) => u.level)).size > 1;
 
   // Bring the lesson to play next (or, when all are done, the last one finished) into view on the scrolling trail.
   useEffect(() => {
@@ -44,27 +52,38 @@ export function Home({ manifest, onOpenUnit, onParent }: Props) {
         <div className="track" ref={trackRef}>
           {manifest.units.map((u, i) => {
             const p = progress.units[u.id];
-            // Units open one after another: the next one unlocks when the one before it is finished.
-            const open = settings.unlockAll || i === 0 || !!progress.units[manifest.units[i - 1].id]?.completed;
+            const prev = manifest.units[i - 1];
+            const firstOfLevel = !prev || prev.level !== u.level;
+            // Within a level, lessons open one after another: the next one unlocks when the one before it is finished.
+            const open = settings.unlockAll || firstOfLevel || !!progress.units[prev.id]?.completed;
             const current = open && !p?.completed;
+            const level = LEVEL_NAMES[u.level];
             return (
-              <button
-                key={u.id}
-                className={`node${current ? ' current' : ''}${p?.completed ? ' done' : ''}${open ? '' : ' locked'}`}
-                onClick={() => {
-                  if (!open) {
-                    sfx('wrong');
-                    void say(LOCKED, 'instruction');
-                    return;
-                  }
-                  sfx('tap');
-                  onOpenUnit(u);
-                }}
-              >
-                <span className="star">{!open ? '🔒' : p?.completed ? '★' : '☆'}</span>
-                <span className="label">{u.title.en}</span>
-                {lang === 'vi' && u.title.vi && <small>{u.title.vi}</small>}
-              </button>
+              <Fragment key={u.id}>
+                {firstOfLevel && hasLevels && level && (
+                  <div className="level-sign" data-level={u.level}>
+                    <span className="level-icon">{level.icon}</span>
+                    <span className="label">{level.en}</span>
+                    {lang === 'vi' && <small>{level.vi}</small>}
+                  </div>
+                )}
+                <button
+                  className={`node${current ? ' current' : ''}${p?.completed ? ' done' : ''}${open ? '' : ' locked'}`}
+                  onClick={() => {
+                    if (!open) {
+                      sfx('wrong');
+                      void say(LOCKED, 'instruction');
+                      return;
+                    }
+                    sfx('tap');
+                    onOpenUnit(u);
+                  }}
+                >
+                  <span className="star">{!open ? '🔒' : p?.completed ? '★' : '☆'}</span>
+                  <span className="label">{u.title.en}</span>
+                  {lang === 'vi' && u.title.vi && <small>{u.title.vi}</small>}
+                </button>
+              </Fragment>
             );
           })}
           {(manifest.comingSoon ?? []).map((c, i) => (

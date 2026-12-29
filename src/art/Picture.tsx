@@ -1,5 +1,6 @@
-import type { AnimalPicId, BodyPart, FamilyMember, FoodPicId, GardenPicId, HomePicId, JobPicId, PartyPicId, Pic, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
+import type { AnimalPicId, BodyPart, FamilyMember, FoodPicId, GardenPicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
 import { AnimalPic } from './Animals';
+import { RoomPic } from './Bedroom';
 import { FamilyPerson, FamilyScene } from './Family';
 import { FoodPic } from './Food';
 import { GardenPic } from './Garden';
@@ -27,12 +28,16 @@ const PLAY: readonly string[] = ['slide', 'swing', 'seesaw', 'soccer', 'kite'] s
 const GARDEN: readonly string[] = ['tree', 'flower', 'leaf', 'butterfly', 'bee', 'seed', 'sprout', 'bloom'] satisfies GardenPicId[];
 const JOBS: readonly string[] = ['doctor', 'firefighter', 'chef', 'farmer', 'teacher'] satisfies JobPicId[];
 const PARTY: readonly string[] = ['cake', 'gift', 'lantern', 'fireworks', 'party'] satisfies PartyPicId[];
+// My Home (Level 1) already draws these four; every other "thing-place-furniture" id is a Level 2 bedroom picture.
+const HOME_PLACED: readonly string[] = ['ball-on-bed', 'ball-under-bed', 'teddy-on-table', 'teddy-under-table'];
+const ROOM = /^(bedroom|(teddy|ball|book|car)-(in|on|under)-(bed|table|chair|box|blanket))$/;
 
 /** Draws any lesson picture: Momo in a pose, the family scene, one family member, a thing at home, or food. */
 export function Picture({ pic, highlight = null, className = '' }: { pic: Pic; highlight?: BodyPart | null; className?: string }) {
   if (pic === 'family') return <FamilyScene className={className} />;
   if (FAMILY.includes(pic)) return <FamilyPerson who={pic as FamilyMember} className={className} />;
   if (POSES.includes(pic)) return <Momo pose={pic as Pose} highlight={highlight} className={className} />;
+  if (!HOME_PLACED.includes(pic) && ROOM.test(pic)) return <RoomPic id={pic as RoomPicId} className={className} />;
   if (PARTY.includes(pic)) return <PartyPic id={pic as PartyPicId} className={className} />;
   if (JOBS.includes(pic)) return <JobPic id={pic as JobPicId} className={className} />;
   if (GARDEN.includes(pic)) return <GardenPic id={pic as GardenPicId} className={className} />;

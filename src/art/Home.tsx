@@ -48,7 +48,7 @@ export function Teddy({ x, y, s }: { x: number; y: number; s: number }) {
   );
 }
 
-function Bed() {
+export function Bed() {
   return (
     <g>
       <rect x="22" y="140" width="16" height="118" rx="6" fill={WOOD} />
@@ -62,7 +62,7 @@ function Bed() {
   );
 }
 
-function Table() {
+export function Table() {
   return (
     <g>
       <rect x="22" y="150" width="156" height="14" rx="5" fill={WOOD} />

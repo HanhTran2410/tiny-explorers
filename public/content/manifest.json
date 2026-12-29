@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.28-16",
+  "contentVersion": "2026.12.29-1",
   "units": [
     {
       "id": "L1-body-u01",
@@ -154,6 +154,17 @@
       },
       "path": "content/L1/festivals-fun/u01/unit.json",
       "sticker": "party"
+    },
+    {
+      "id": "L2-home-u03",
+      "level": 2,
+      "world": "my-home",
+      "title": {
+        "en": "Where Is Teddy?",
+        "vi": "Teddy đâu rồi?"
+      },
+      "path": "content/L2/my-home/u03/unit.json",
+      "sticker": "teddy"
     }
   ],
   "comingSoon": []

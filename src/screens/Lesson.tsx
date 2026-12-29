@@ -1,11 +1,14 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { Activity, Unit } from '../content';
 import { CountTap } from '../lesson/CountTap';
+import { FindIt } from '../lesson/FindIt';
 import { LessonKit } from '../lesson/kit';
 import { ListenPick } from '../lesson/ListenPick';
 import { MatchShape } from '../lesson/MatchShape';
 import { OddOneOut } from '../lesson/OddOneOut';
 import { SayIt } from '../lesson/SayIt';
+import { SentenceBuild } from '../lesson/SentenceBuild';
+import { Sort } from '../lesson/Sort';
 import { Story } from '../lesson/Story';
 import { TapExplore } from '../lesson/TapExplore';
 import { stopSpeech, sfx } from '../speech';
@@ -30,6 +33,12 @@ function ActivityView({ act, onDone }: { act: Activity; onDone: () => void }) {
       return <MatchShape act={act} onDone={onDone} />;
     case 'odd_one_out':
       return <OddOneOut act={act} onDone={onDone} />;
+    case 'find_it':
+      return <FindIt act={act} onDone={onDone} />;
+    case 'sentence_build':
+      return <SentenceBuild act={act} onDone={onDone} />;
+    case 'sort':
+      return <Sort act={act} onDone={onDone} />;
   }
 }
 

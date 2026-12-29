@@ -16,6 +16,7 @@ const STICKERS: Record<string, { pic: Pic; bg: string }> = {
   'garden': { pic: 'flower', bg: '#e6f4dc' },
   'jobs': { pic: 'firefighter', bg: '#fff1e8' },
   'party': { pic: 'gift', bg: '#fff4f8' },
+  'teddy': { pic: 'teddy', bg: '#e8ecff' },
 };
 
 export function StickerBadge({ id, className = '' }: { id: string; className?: string }) {

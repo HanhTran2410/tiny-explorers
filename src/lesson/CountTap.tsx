@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { AnimalIcon } from '../art/Animals';
+import { RoomIcon } from '../art/Bedroom';
 import { FamilyPerson } from '../art/Family';
 import { FoodIcon } from '../art/Food';
 import { GardenIcon } from '../art/Garden';
@@ -17,6 +18,7 @@ import { useLesson, useReplay, useShake, useTries, type ActivityProps } from './
 
 const BALLOON_COLORS = ['#ef6b5b', '#4f9be8', '#f5c02e', '#5cbf6e', '#b07ce8'];
 const FAMILY_COUNT = ['dad', 'mom', 'baby', 'grandma'] as const;
+const TOYS = ['teddy', 'ball', 'car'] as const;
 const FLOWER_COLORS = ['#ff8fb8', '#b07ce8', '#4f9be8', '#ef6b5b'];
 
 function Thing({ kind, n }: { kind: CountObject; n: number }) {
@@ -71,6 +73,8 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
     case 'gift':
     case 'lantern':
       return <PartyIcon kind={kind} n={n} />;
+    case 'toy':
+      return <RoomIcon kind={TOYS[n % TOYS.length]} />;
     case 'family':
       return <FamilyPerson who={FAMILY_COUNT[n % FAMILY_COUNT.length]} />;
     default:
@@ -164,7 +168,7 @@ export function CountTap({ act, onDone }: ActivityProps<CountTapActivity>) {
 
   return (
     <div className="count">
-      <div className={`things things-${item.object}`}>
+      <div className={`things things-${item.object}${item.count > 5 ? ' many' : ''}`}>
         {counted.map((c, k) => (
           <button key={`${index}-${k}`} className={`thing${c ? ' counted' : ''}${tries.hint && !c ? ' hint' : ''}`} onClick={() => tapThing(k)}>
             <Thing kind={item.object} n={k} />

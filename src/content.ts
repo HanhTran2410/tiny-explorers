@@ -29,6 +29,11 @@ export type FoodPicId =
   | 'plate-apple-3'
   | 'plate-banana-1'
   | 'plate-banana-3';
+export type RoomThing = 'teddy' | 'ball' | 'book' | 'car';
+export type RoomPrep = 'in' | 'on' | 'under';
+export type RoomFurniture = 'bed' | 'table' | 'chair' | 'box' | 'blanket';
+/** Level 2 bedroom pictures: "book-under-chair" = the book under the chair; "bedroom" = the whole room. */
+export type RoomPicId = 'bedroom' | `${RoomThing}-${RoomPrep}-${RoomFurniture}`;
 export type PartyPicId = 'cake' | 'gift' | 'lantern' | 'fireworks' | 'party';
 export type JobPicId = 'doctor' | 'firefighter' | 'chef' | 'farmer' | 'teacher';
 export type GardenPicId = 'tree' | 'flower' | 'leaf' | 'butterfly' | 'bee' | 'seed' | 'sprout' | 'bloom';
@@ -37,11 +42,11 @@ export type VehiclePicId = 'bus' | 'car' | 'bike' | 'train' | 'plane' | 'boat';
 export type AnimalPicId = 'dog' | 'cat' | 'cow' | 'duck' | 'fish' | 'bird';
 export type SchoolPicId = 'school' | 'bag' | 'book' | 'pencil' | 'crayons';
 export type WeatherPicId = 'sunny' | 'rainy' | 'snowy' | 'hat' | 'umbrella' | 'boots' | 'coat';
-export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId;
+export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId;
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
 export type ShapeItem = { id: string; shape: ShapeKind; color: string; size?: 'big' | 'small' };
-export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy' | 'orange' | 'banana' | 'umbrella' | 'boot' | 'pencil' | 'book' | 'duck' | 'fish' | 'car' | 'bike' | 'kite' | 'soccer' | 'butterfly' | 'bee' | 'carrot' | 'helmet' | 'candle' | 'gift' | 'lantern';
+export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy' | 'orange' | 'banana' | 'umbrella' | 'boot' | 'pencil' | 'book' | 'duck' | 'fish' | 'car' | 'bike' | 'kite' | 'soccer' | 'butterfly' | 'bee' | 'carrot' | 'helmet' | 'candle' | 'gift' | 'lantern' | 'toy';
 
 type Base = { id: string; skill: string };
 
@@ -84,7 +89,34 @@ export type OddOneOutActivity = Base & {
   items: { options: ShapeItem[]; answerId: string; conclusion: Say }[];
 };
 
+/** Level 2: Pip asks where a toy is; the child taps it in the big room scene. */
+export type FindItActivity = Base & {
+  type: 'find_it';
+  instruction: Say;
+  scene: 'bedroom';
+  items: { prompt: Say; target: RoomThing; conclusion: Say }[];
+};
+/** A word card: the words, and a small picture for nouns. */
+export type WordCard = { id: string; text: string; icon?: RoomThing | RoomFurniture | 'shelf' };
+/** Level 2: tap (or drag) the cards in order to build the sentence. Cards are listed in the right order. */
+export type SentenceBuildActivity = Base & {
+  type: 'sentence_build';
+  instruction: Say;
+  items: { cards: WordCard[]; sentence: Say }[];
+};
+/** Level 2: put each thing in its group (drag, or tap the thing then the group). */
+export type SortActivity = Base & {
+  type: 'sort';
+  instruction: Say;
+  groups: { id: string; icon: RoomThing | RoomFurniture | 'shelf'; label: Say }[];
+  items: { id: string; icon: RoomThing; color?: string; group: string }[];
+  conclusion: Say;
+};
+
 export type Activity =
+  | FindItActivity
+  | SentenceBuildActivity
+  | SortActivity
   | StoryActivity
   | TapExploreActivity
   | ListenPickActivity

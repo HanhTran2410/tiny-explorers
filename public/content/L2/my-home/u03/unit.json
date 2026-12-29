@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-home-u03",
+  "level": 2,
+  "world": "my-home",
+  "title": {
+    "en": "Where Is Teddy?",
+    "vi": "Teddy đâu rồi?"
+  },
+  "patterns": [
+    "Where is the {noun}?",
+    "It is {in/on/under} the {noun}.",
+    "It is a {noun}."
+  ],
+  "vocab": [
+    "bed",
+    "box",
+    "chair",
+    "table",
+    "blanket",
+    "teddy",
+    "ball",
+    "book",
+    "in",
+    "on",
+    "under"
+  ],
+  "sticker": "teddy",
+  "outro": {
+    "en": "Where is Teddy? Teddy is in my bed. Good night!",
+    "vi": "Teddy đâu rồi? Teddy ở trên giường của tớ. Chúc ngủ ngon!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! Today we look for Teddy. Let's go!",
+            "vi": "Chào bạn! Hôm nay mình đi tìm Teddy nhé. Đi thôi!"
+          }
+        },
+        {
+          "pose": "bedroom",
+          "text": {
+            "en": "This is my bedroom.",
+            "vi": "Đây là phòng ngủ của tớ."
+          }
+        },
+        {
+          "pose": "see",
+          "text": {
+            "en": "Oh no! Where is Teddy?",
+            "vi": "Ôi không! Teddy đâu rồi?"
+          }
+        },
+        {
+          "pose": "ball-on-bed",
+          "text": {
+            "en": "Is Teddy on the bed? No. The ball is on the bed.",
+            "vi": "Teddy có ở trên giường không? Không. Quả bóng ở trên giường."
+          }
+        },
+        {
+          "pose": "book-under-table",
+          "text": {
+            "en": "Is Teddy under the table? No. The book is under the table.",
+            "vi": "Teddy có ở dưới bàn không? Không. Quyển sách ở dưới bàn."
+          }
+        },
+        {
+          "pose": "car-in-box",
+          "text": {
+            "en": "Is Teddy in the box? No. The car is in the box.",
+            "vi": "Teddy có ở trong hộp không? Không. Chiếc xe ở trong hộp."
+          }
+        },
+        {
+          "pose": "teddy-under-blanket",
+          "text": {
+            "en": "Look! Teddy is under the blanket!",
+            "vi": "Nhìn kìa! Teddy ở dưới cái chăn!"
+          }
+        },
+        {
+          "pose": "teddy-in-bed",
+          "text": {
+            "en": "Good night, Teddy.",
+            "vi": "Chúc Teddy ngủ ngon."
+          }
+        }
+      ]
+    },
+    {
+      "id": "find",
+      "type": "find_it",
+      "skill": "listening:where",
+      "instruction": {
+        "en": "Pip asks. Find it and tap!",
+        "vi": "Bạn Pip hỏi đấy. Bé tìm rồi chạm vào nhé!"
+      },
+      "scene": "bedroom",
+      "items": [
+        {
+          "prompt": {
+            "en": "Where is the ball?"
+          },
+          "target": "ball",
+          "conclusion": {
+            "en": "It is on the bed.",
+            "vi": "Nó ở trên giường."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Where is the book?"
+          },
+          "target": "book",
+          "conclusion": {
+            "en": "It is under the table.",
+            "vi": "Nó ở dưới bàn."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Where is the car?"
+          },
+          "target": "car",
+          "conclusion": {
+            "en": "It is in the box.",
+            "vi": "Nó ở trong hộp."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Where is Teddy?"
+          },
+          "target": "teddy",
+          "conclusion": {
+            "en": "It is under the blanket.",
+            "vi": "Nó ở dưới cái chăn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:where",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "The book is under the chair."
+          },
+          "options": [
+            "book-under-chair",
+            "book-on-chair",
+            "book-in-box"
+          ],
+          "answerId": "book-under-chair"
+        },
+        {
+          "prompt": {
+            "en": "The ball is in the box."
+          },
+          "options": [
+            "ball-on-chair",
+            "ball-in-box",
+            "ball-under-chair"
+          ],
+          "answerId": "ball-in-box"
+        },
+        {
+          "prompt": {
+            "en": "Teddy is on the chair."
+          },
+          "options": [
+            "teddy-in-box",
+            "teddy-under-blanket",
+            "teddy-on-chair"
+          ],
+          "answerId": "teddy-on-chair"
+        },
+        {
+          "prompt": {
+            "en": "The car is under the table."
+          },
+          "options": [
+            "car-on-table",
+            "car-under-table",
+            "car-in-box"
+          ],
+          "answerId": "car-under-table"
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "Teddy",
+              "icon": "teddy"
+            },
+            {
+              "id": "w1",
+              "text": "is"
+            },
+            {
+              "id": "w2",
+              "text": "in"
+            },
+            {
+              "id": "w3",
+              "text": "the box",
+              "icon": "box"
+            }
+          ],
+          "sentence": {
+            "en": "Teddy is in the box.",
+            "vi": "Teddy ở trong hộp."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "The ball",
+              "icon": "ball"
+            },
+            {
+              "id": "w1",
+              "text": "is"
+            },
+            {
+              "id": "w2",
+              "text": "on"
+            },
+            {
+              "id": "w3",
+              "text": "the bed",
+              "icon": "bed"
+            }
+          ],
+          "sentence": {
+            "en": "The ball is on the bed.",
+            "vi": "Quả bóng ở trên giường."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "Where is Teddy?",
+          "vi": "Teddy đâu rồi?"
+        },
+        {
+          "en": "It is under the blanket.",
+          "vi": "Nó ở dưới cái chăn."
+        },
+        {
+          "en": "Where is Teddy? It is under the blanket.",
+          "vi": "Teddy đâu rồi? Nó ở dưới cái chăn."
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "skill": "math:sort",
+      "instruction": {
+        "en": "Put the toys in the box and the books on the shelf.",
+        "vi": "Bé cất đồ chơi vào hộp, còn sách thì để lên kệ nhé!"
+      },
+      "groups": [
+        {
+          "id": "box",
+          "icon": "box",
+          "label": {
+            "en": "the box",
+            "vi": "cái hộp"
+          }
+        },
+        {
+          "id": "shelf",
+          "icon": "shelf",
+          "label": {
+            "en": "the shelf",
+            "vi": "cái kệ"
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "t1",
+          "icon": "teddy",
+          "group": "box"
+        },
+        {
+          "id": "t2",
+          "icon": "ball",
+          "group": "box"
+        },
+        {
+          "id": "t3",
+          "icon": "car",
+          "group": "box"
+        },
+        {
+          "id": "b1",
+          "icon": "book",
+          "group": "shelf",
+          "color": "#4f9be8"
+        },
+        {
+          "id": "b2",
+          "icon": "book",
+          "group": "shelf",
+          "color": "#e8564a"
+        },
+        {
+          "id": "b3",
+          "icon": "book",
+          "group": "shelf",
+          "color": "#5cbf6e"
+        }
+      ],
+      "conclusion": {
+        "en": "The toys are in the box. The books are on the shelf.",
+        "vi": "Đồ chơi ở trong hộp. Sách ở trên kệ."
+      }
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many toys are in the box? Tap and count.",
+            "vi": "Bé chạm và đếm xem trong hộp có mấy đồ chơi nào?"
+          },
+          "object": "toy",
+          "count": 3,
+          "options": [
+            2,
+            3,
+            4
+          ],
+          "conclusion": {
+            "en": "Three toys are in the box.",
+            "vi": "Trong hộp có ba đồ chơi."
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many balls? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả bóng nào?"
+          },
+          "object": "ball",
+          "count": 7,
+          "options": [
+            6,
+            8,
+            7
+          ],
+          "conclusion": {
+            "en": "Seven balls! One, two, three, four, five, six, seven.",
+            "vi": "Bảy quả bóng! Một, hai, ba, bốn, năm, sáu, bảy."
+          }
+        }
+      ]
+    }
+  ]
+}
