@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type PointerEvent } from 'react';
-import { RoomIcon } from '../art/Bedroom';
+import { ThingIcon } from '../art/ThingIcon';
 import { shuffle, type SortActivity } from '../content';
 import { say, sfx, sleep, stopSpeech } from '../speech';
 import { useLesson, useReplay, useShake, useTries, type ActivityProps } from './kit';
@@ -123,7 +123,7 @@ export function Sort({ act, onDone }: ActivityProps<SortActivity>) {
               data-id={t.id}
               aria-label={t.icon}
             >
-              <RoomIcon kind={t.icon} color={t.color} />
+              <ThingIcon kind={t.icon} color={t.color} />
             </button>
           ),
         )}
@@ -139,12 +139,12 @@ export function Sort({ act, onDone }: ActivityProps<SortActivity>) {
             data-group={g.id}
             onClick={() => selected && drop(selected, g.id)}
           >
-            <RoomIcon kind={g.icon} />
+            <ThingIcon kind={g.icon} />
             <div className="bin-items">
               {act.items
                 .filter((t) => t.group === g.id && done.includes(t.id))
                 .map((t) => (
-                  <RoomIcon key={t.id} kind={t.icon} color={t.color} />
+                  <ThingIcon key={t.id} kind={t.icon} color={t.color} />
                 ))}
             </div>
           </div>

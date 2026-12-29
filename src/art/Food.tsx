@@ -1,9 +1,9 @@
-import type { FoodPicId } from '../content';
+import type { FoodKind, FoodPicId } from '../content';
 
 // Food for the "Yummy Food" world. Each food is drawn in a 100 x 100 box, then placed in the 200 x 270 picture box.
-export type Fruit = 'apple' | 'banana' | 'orange' | 'watermelon' | 'milk';
+export type Fruit = FoodKind;
 
-function FoodShape({ kind }: { kind: Fruit }) {
+export function FoodShape({ kind }: { kind: Fruit }) {
   switch (kind) {
     case 'apple':
       return (
@@ -68,13 +68,101 @@ function FoodShape({ kind }: { kind: Fruit }) {
           </text>
         </g>
       );
+    case 'carrot':
+      return (
+        <g transform="rotate(-28 50 50)">
+          <path d="M44 22 Q30 6 36 0 M50 22 Q50 2 56 -2 M56 22 Q68 8 66 2" stroke="#5cbf6e" strokeWidth="6" fill="none" strokeLinecap="round" />
+          <path d="M34 20 L66 20 Q64 64 50 100 Q36 64 34 20 Z" fill="#f59a2e" />
+          <path d="M40 38 L50 38 M46 56 L56 56 M46 74 L52 74" stroke="#d97b1c" strokeWidth="3" strokeLinecap="round" />
+        </g>
+      );
+    case 'broccoli':
+      return (
+        <g>
+          <path d="M40 58 L60 58 L57 96 Q50 99 43 96 Z" fill="#9ccf6e" />
+          <path d="M50 64 L50 90" stroke="#7fb453" strokeWidth="3" strokeLinecap="round" />
+          {[
+            [28, 46, 18],
+            [72, 46, 18],
+            [50, 30, 22],
+            [38, 58, 15],
+            [62, 58, 15],
+          ].map(([x, y, r]) => (
+            <circle key={`${x}-${y}`} cx={x} cy={y} r={r} fill="#3f9a4d" />
+          ))}
+          {[
+            [24, 40],
+            [44, 22],
+            [58, 30],
+            [74, 40],
+            [36, 54],
+            [64, 52],
+            [50, 44],
+          ].map(([x, y]) => (
+            <circle key={`${x}-${y}`} cx={x} cy={y} r="4" fill="#5cbf6e" />
+          ))}
+        </g>
+      );
+    case 'corn':
+      return (
+        <g>
+          <ellipse cx="50" cy="44" rx="20" ry="38" fill="#f7d23e" />
+          {[22, 34, 46, 58, 70].map((y) => (
+            <path key={y} d={`M33 ${y} Q50 ${y + 4} 67 ${y}`} stroke="#e0b12a" strokeWidth="2.5" fill="none" />
+          ))}
+          <path d="M44 10 L44 78 M56 10 L56 78" stroke="#e0b12a" strokeWidth="2.5" />
+          <path d="M50 98 Q22 86 26 40 Q36 70 50 78 Z" fill="#5cbf6e" />
+          <path d="M50 98 Q78 86 74 40 Q64 70 50 78 Z" fill="#4caf5e" />
+        </g>
+      );
   }
 }
 
-/** A food in its own little SVG, for counting. */
-export function FoodIcon({ kind }: { kind: Fruit }) {
+/** A fruit bowl or a vegetable basket: the two groups when sorting food. */
+export function BinShape({ kind }: { kind: 'bowl' | 'basket' }) {
+  const peek: [FoodKind, number, number, number][] =
+    kind === 'bowl'
+      ? [
+          ['banana', 4, 6, 0.55],
+          ['apple', 24, 10, 0.5],
+          ['orange', 44, 8, 0.5],
+        ]
+      : [
+          ['carrot', 6, 4, 0.55],
+          ['broccoli', 26, 6, 0.52],
+          ['corn', 46, 2, 0.5],
+        ];
   return (
-    <svg viewBox="0 0 100 100" aria-label={kind}>
+    <g>
+      {peek.map(([f, x, y, k]) => (
+        <g key={f} transform={`translate(${x} ${y}) scale(${k})`}>
+          <FoodShape kind={f} />
+        </g>
+      ))}
+      {kind === 'bowl' ? (
+        <path d="M4 40 L96 40 Q92 90 50 92 Q8 90 4 40 Z" fill="#7fc4e8" stroke="#4f9be8" strokeWidth="3" />
+      ) : (
+        <g>
+          <path d="M6 40 L94 40 L84 92 L16 92 Z" fill="#c9965b" stroke="#8a5a34" strokeWidth="3" strokeLinejoin="round" />
+          <path d="M10 58 L90 58 M13 75 L87 75 M30 40 L34 92 M50 40 L50 92 M70 40 L66 92" stroke="#8a5a34" strokeWidth="2.5" />
+        </g>
+      )}
+    </g>
+  );
+}
+
+export function BinIcon({ kind, className }: { kind: 'bowl' | 'basket'; className?: string }) {
+  return (
+    <svg viewBox="0 0 100 96" className={className} aria-label={kind}>
+      <BinShape kind={kind} />
+    </svg>
+  );
+}
+
+/** A food in its own little SVG, for counting. */
+export function FoodIcon({ kind, className }: { kind: Fruit; className?: string }) {
+  return (
+    <svg viewBox="0 0 100 100" className={className} aria-label={kind}>
       <FoodShape kind={kind} />
     </svg>
   );

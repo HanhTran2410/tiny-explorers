@@ -269,9 +269,10 @@ export function BedroomScene({
 }
 
 /** Pip, the little bird who asks the questions, facing right, about 100 wide. */
-export function Pip({ className = '' }: { className?: string }) {
+/** Pip's body in its own 120 x 110 box, to place inside a bigger picture. */
+export function PipShape() {
   return (
-    <svg viewBox="0 0 120 110" className={`pip ${className}`} role="img" aria-label="Pip">
+    <g>
       <path d="M22 66 L2 54 L8 80 Z" fill="#3a78c4" />
       <ellipse cx="56" cy="66" rx="40" ry="34" fill="#4f9be8" />
       <ellipse cx="60" cy="76" rx="24" ry="18" fill="#cfe4fb" />
@@ -280,6 +281,14 @@ export function Pip({ className = '' }: { className?: string }) {
       <circle cx="80" cy="54" r="6" fill={INK} />
       <circle cx="82" cy="52" r="2" fill="#fff" />
       <path d="M48 98 L46 108 M64 98 L66 108" stroke="#f59a2e" strokeWidth="4" strokeLinecap="round" />
+    </g>
+  );
+}
+
+export function Pip({ className = '' }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 120 110" className={`pip ${className}`} role="img" aria-label="Pip">
+      <PipShape />
     </svg>
   );
 }
@@ -338,7 +347,7 @@ export function RoomIcon({ kind, color }: { kind: RoomThing | RoomFurniture | 's
       break;
   }
   return (
-    <svg viewBox={box} className={`room-icon room-icon-${kind}`} role="img" aria-label={kind}>
+    <svg viewBox={box} className={`thing-icon room-icon-${kind}`} role="img" aria-label={kind}>
       {body}
     </svg>
   );

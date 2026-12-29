@@ -1,4 +1,4 @@
-import type { AnimalPicId, BodyPart, FamilyMember, FoodPicId, GardenPicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
+import type { AnimalPicId, BodyPart, FamilyMember, FoodPicId, GardenPicId, LikePicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
 import { AnimalPic } from './Animals';
 import { RoomPic } from './Bedroom';
 import { FamilyPerson, FamilyScene } from './Family';
@@ -6,6 +6,7 @@ import { FoodPic } from './Food';
 import { GardenPic } from './Garden';
 import { HomePic } from './Home';
 import { JobPic } from './Jobs';
+import { LikePic } from './Likes';
 import { Momo } from './Momo';
 import { PartyPic } from './Party';
 import { PlayPic } from './Playground';
@@ -18,7 +19,7 @@ const POSES: readonly string[] = [
   'stand', 'wave', 'clap', 'jump', 'happy', 'see', 'hear', 'smell', 'eat', 'sad', 'angry', 'sleepy', 'hold',
 ] satisfies Pose[];
 const FOOD: readonly string[] = [
-  'apple', 'banana', 'orange', 'watermelon', 'milk', 'plate-apple-1', 'plate-apple-3', 'plate-banana-1', 'plate-banana-3',
+  'apple', 'banana', 'orange', 'watermelon', 'milk', 'carrot', 'broccoli', 'corn', 'plate-apple-1', 'plate-apple-3', 'plate-banana-1', 'plate-banana-3',
 ] satisfies FoodPicId[];
 const WEATHER: readonly string[] = ['sunny', 'rainy', 'snowy', 'hat', 'umbrella', 'boots', 'coat'] satisfies WeatherPicId[];
 const SCHOOL: readonly string[] = ['school', 'bag', 'book', 'pencil', 'crayons'] satisfies SchoolPicId[];
@@ -30,6 +31,7 @@ const JOBS: readonly string[] = ['doctor', 'firefighter', 'chef', 'farmer', 'tea
 const PARTY: readonly string[] = ['cake', 'gift', 'lantern', 'fireworks', 'party'] satisfies PartyPicId[];
 // My Home (Level 1) already draws these four; every other "thing-place-furniture" id is a Level 2 bedroom picture.
 const HOME_PLACED: readonly string[] = ['ball-on-bed', 'ball-under-bed', 'teddy-on-table', 'teddy-under-table'];
+const LIKE = /^(pip-hi|(no)?like-(apple|banana|orange|watermelon|milk|carrot|broccoli|corn))$/;
 const ROOM = /^(bedroom|(teddy|ball|book|car)-(in|on|under)-(bed|table|chair|box|blanket))$/;
 
 /** Draws any lesson picture: Momo in a pose, the family scene, one family member, a thing at home, or food. */
@@ -37,6 +39,7 @@ export function Picture({ pic, highlight = null, className = '' }: { pic: Pic; h
   if (pic === 'family') return <FamilyScene className={className} />;
   if (FAMILY.includes(pic)) return <FamilyPerson who={pic as FamilyMember} className={className} />;
   if (POSES.includes(pic)) return <Momo pose={pic as Pose} highlight={highlight} className={className} />;
+  if (LIKE.test(pic)) return <LikePic id={pic as LikePicId} className={className} />;
   if (!HOME_PLACED.includes(pic) && ROOM.test(pic)) return <RoomPic id={pic as RoomPicId} className={className} />;
   if (PARTY.includes(pic)) return <PartyPic id={pic as PartyPicId} className={className} />;
   if (JOBS.includes(pic)) return <JobPic id={pic as JobPicId} className={className} />;

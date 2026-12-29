@@ -45,6 +45,8 @@ const SKILL_NAMES: Record<string, string> = {
   'grammar:sentence': 'Xếp thẻ thành câu',
   'math:sort': 'Phân loại vào nhóm',
   'math:count-10': 'Đếm đến 10',
+  'listening:like': 'Nghe hỏi – đáp thích / không thích',
+  'math:fewer': 'So sánh ít hơn / nhiều hơn',
   speaking: 'Nói theo',
   'math:count-3': 'Đếm đến 3',
   'math:match-shape': 'Ghép hình giống nhau',

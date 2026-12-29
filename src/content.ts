@@ -25,10 +25,17 @@ export type FoodPicId =
   | 'orange'
   | 'watermelon'
   | 'milk'
+  | 'carrot'
+  | 'broccoli'
+  | 'corn'
   | 'plate-apple-1'
   | 'plate-apple-3'
   | 'plate-banana-1'
   | 'plate-banana-3';
+/** A food on its own, drawn by FoodIcon. */
+export type FoodKind = 'apple' | 'banana' | 'orange' | 'watermelon' | 'milk' | 'carrot' | 'broccoli' | 'corn';
+/** Level 2 likes: "like-apple" = Momo happy with an apple and a tick, "nolike-broccoli" = Momo unhappy with a cross; "pip-hi" = Momo and Pip. */
+export type LikePicId = 'pip-hi' | `like-${FoodKind}` | `nolike-${FoodKind}`;
 export type RoomThing = 'teddy' | 'ball' | 'book' | 'car';
 export type RoomPrep = 'in' | 'on' | 'under';
 export type RoomFurniture = 'bed' | 'table' | 'chair' | 'box' | 'blanket';
@@ -42,7 +49,7 @@ export type VehiclePicId = 'bus' | 'car' | 'bike' | 'train' | 'plane' | 'boat';
 export type AnimalPicId = 'dog' | 'cat' | 'cow' | 'duck' | 'fish' | 'bird';
 export type SchoolPicId = 'school' | 'bag' | 'book' | 'pencil' | 'crayons';
 export type WeatherPicId = 'sunny' | 'rainy' | 'snowy' | 'hat' | 'umbrella' | 'boots' | 'coat';
-export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId;
+export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId;
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
 export type ShapeItem = { id: string; shape: ShapeKind; color: string; size?: 'big' | 'small' };
@@ -97,7 +104,9 @@ export type FindItActivity = Base & {
   items: { prompt: Say; target: RoomThing; conclusion: Say }[];
 };
 /** A word card: the words, and a small picture for nouns. */
-export type WordCard = { id: string; text: string; icon?: RoomThing | RoomFurniture | 'shelf' };
+/** A small picture on a word card, a thing to sort, or a sort group: a toy, furniture, a food, or a fruit bowl / vegetable basket. */
+export type ThingIconKind = RoomThing | RoomFurniture | 'shelf' | FoodKind | 'bowl' | 'basket';
+export type WordCard = { id: string; text: string; icon?: ThingIconKind };
 /** Level 2: tap (or drag) the cards in order to build the sentence. Cards are listed in the right order. */
 export type SentenceBuildActivity = Base & {
   type: 'sentence_build';
@@ -108,8 +117,8 @@ export type SentenceBuildActivity = Base & {
 export type SortActivity = Base & {
   type: 'sort';
   instruction: Say;
-  groups: { id: string; icon: RoomThing | RoomFurniture | 'shelf'; label: Say }[];
-  items: { id: string; icon: RoomThing; color?: string; group: string }[];
+  groups: { id: string; icon: ThingIconKind; label: Say }[];
+  items: { id: string; icon: ThingIconKind; color?: string; group: string }[];
   conclusion: Say;
 };
 

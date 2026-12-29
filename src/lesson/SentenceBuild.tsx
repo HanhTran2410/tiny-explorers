@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { RoomIcon } from '../art/Bedroom';
+import { ThingIcon } from '../art/ThingIcon';
 import { shuffle, type SentenceBuildActivity, type WordCard } from '../content';
 import { say, sfx, sleep, stopSpeech } from '../speech';
 import { useLesson, useReplay, useShake, useTries, type ActivityProps } from './kit';
@@ -121,7 +121,7 @@ export function SentenceBuild({ act, onDone }: ActivityProps<SentenceBuildActivi
 function CardFace({ card }: { card: WordCard }) {
   return (
     <>
-      {card.icon && <RoomIcon kind={card.icon} />}
+      {card.icon && <ThingIcon kind={card.icon} />}
       <span>{card.text}</span>
     </>
   );

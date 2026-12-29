@@ -6,6 +6,7 @@ import { useApp } from '../state';
 import { LangToggle } from '../ui/LangToggle';
 import { ParentGate } from '../ui/ParentGate';
 import { StickerBadge } from '../ui/StickerBadge';
+import { useDragScroll } from '../ui/useDragScroll';
 
 type Props = { manifest: Manifest; onOpenUnit: (u: UnitEntry) => void; onParent: () => void };
 
@@ -24,6 +25,10 @@ const LEVEL_NAMES: Record<number, { en: string; vi: string; icon: string }> = {
 export function Home({ manifest, onOpenUnit, onParent }: Props) {
   const { progress, lang, settings } = useApp();
   const trackRef = useRef<HTMLDivElement>(null);
+  const mapRef = useRef<HTMLDivElement>(null);
+  const albumRef = useRef<HTMLElement>(null);
+  useDragScroll(mapRef);
+  useDragScroll(albumRef);
   const hasLevels = new Set(manifest.units.map((u) => u.level)).size > 1;
 
   // Bring the lesson to play next (or, when all are done, the last one finished) into view on the scrolling trail.
@@ -48,7 +53,7 @@ export function Home({ manifest, onOpenUnit, onParent }: Props) {
         <div className="grow" />
         <LangToggle onChange={() => void say(PICK, 'instruction')} />
       </header>
-      <div className="map">
+      <div className="map" ref={mapRef}>
         <div className="track" ref={trackRef}>
           {manifest.units.map((u, i) => {
             const p = progress.units[u.id];
@@ -95,7 +100,7 @@ export function Home({ manifest, onOpenUnit, onParent }: Props) {
         </div>
       </div>
       <Momo pose="happy" className="home-momo" />
-      <footer className="album">
+      <footer className="album" ref={albumRef}>
         {progress.stickers.length === 0 ? (
           <div className="album-empty">⭐</div>
         ) : (
