@@ -17,7 +17,10 @@ const LOOKS: Record<FamilyMember, Look> = {
 };
 
 /** One family member drawn in a 200 x 270 box, standing on y = 262 and scaled around the feet. */
-function Member({ who }: { who: FamilyMember }) {
+export const memberScale = (who: FamilyMember) => LOOKS[who].scale;
+
+/** face: closed eyes for sleeping, an open mouth for singing. */
+export function Member({ who, face }: { who: FamilyMember; face?: 'sleep' | 'sing' }) {
   const { fur, body, scale } = LOOKS[who];
   const old = who === 'grandma' || who === 'grandpa';
   return (
@@ -62,10 +65,16 @@ function Member({ who }: { who: FamilyMember }) {
       <ellipse cx="100" cy="126" rx="30" ry="20" fill={CREAM} />
       <circle cx="66" cy="124" r="7" fill="#ff9f8c" opacity="0.6" />
       <circle cx="134" cy="124" r="7" fill="#ff9f8c" opacity="0.6" />
-      <circle cx="80" cy="100" r="9" fill={INK} />
-      <circle cx="83" cy="97" r="3" fill="#fff" />
-      <circle cx="120" cy="100" r="9" fill={INK} />
-      <circle cx="123" cy="97" r="3" fill="#fff" />
+      {face === 'sleep' ? (
+        <path d="M71 100 q9 8 18 0 M111 100 q9 8 18 0" stroke={INK} strokeWidth="4" fill="none" strokeLinecap="round" />
+      ) : (
+        <g>
+          <circle cx="80" cy="100" r="9" fill={INK} />
+          <circle cx="83" cy="97" r="3" fill="#fff" />
+          <circle cx="120" cy="100" r="9" fill={INK} />
+          <circle cx="123" cy="97" r="3" fill="#fff" />
+        </g>
+      )}
       {old && (
         <g fill="none" stroke="#5a4a8a" strokeWidth="4">
           <circle cx="80" cy="100" r="15" />
@@ -74,7 +83,8 @@ function Member({ who }: { who: FamilyMember }) {
         </g>
       )}
       <ellipse cx="100" cy="118" rx="8" ry="6" fill={INK} />
-      {who === 'grandpa' ? (
+      {face === 'sing' && <ellipse cx="100" cy={who === 'grandpa' ? 142 : 134} rx="9" ry="11" fill={INK} />}
+      {face === 'sing' && who !== 'grandpa' ? null : who === 'grandpa' ? (
         <path d="M80 130 q10 -10 20 -4 q10 -6 20 4 q-10 4 -20 0 q-10 4 -20 0 z" fill="#f4f1ee" stroke="#b8aca2" strokeWidth="2.5" />
       ) : who === 'baby' ? (
         <g>

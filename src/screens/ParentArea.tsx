@@ -46,6 +46,8 @@ const SKILL_NAMES: Record<string, string> = {
   'math:sort': 'Phân loại vào nhóm',
   'math:count-10': 'Đếm đến 10',
   'listening:like': 'Nghe hỏi – đáp thích / không thích',
+  'listening:doing': 'Nghe hiểu ai đang làm gì (-ing)',
+  'grammar:he-she': 'He / She',
   'grammar:plural': 'Số nhiều (-s)',
   'math:fewer': 'So sánh ít hơn / nhiều hơn',
   speaking: 'Nói theo',

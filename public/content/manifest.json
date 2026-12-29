@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.29-4",
+  "contentVersion": "2026.12.29-5",
   "units": [
     {
       "id": "L1-body-u01",
@@ -187,6 +187,17 @@
       },
       "path": "content/L2/animals/u01/unit.json",
       "sticker": "pets"
+    },
+    {
+      "id": "L2-family-u01",
+      "level": 2,
+      "world": "my-family",
+      "title": {
+        "en": "What Is Dad Doing?",
+        "vi": "Bố đang làm gì?"
+      },
+      "path": "content/L2/my-family/u01/unit.json",
+      "sticker": "family-doing"
     }
   ],
   "comingSoon": []
