@@ -5,6 +5,7 @@ import { FindIt } from '../lesson/FindIt';
 import { LessonKit } from '../lesson/kit';
 import { ListenPick } from '../lesson/ListenPick';
 import { MatchShape } from '../lesson/MatchShape';
+import { Maze } from '../lesson/Maze';
 import { OddOneOut } from '../lesson/OddOneOut';
 import { Puzzle } from '../lesson/Puzzle';
 import { SayIt } from '../lesson/SayIt';
@@ -40,6 +41,8 @@ function ActivityView({ act, onDone }: { act: Activity; onDone: () => void }) {
       return <SentenceBuild act={act} onDone={onDone} />;
     case 'sort':
       return <Sort act={act} onDone={onDone} />;
+    case 'maze':
+      return <Maze act={act} onDone={onDone} />;
     case 'puzzle':
       return <Puzzle act={act} onDone={onDone} />;
   }

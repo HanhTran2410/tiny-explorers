@@ -1393,3 +1393,73 @@ button {
   box-shadow: none;
   outline: 3px dashed #f0d4b8;
 }
+
+/* maze: walk Momo along the path to the goal */
+.maze {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.maze-board {
+  position: relative;
+  display: grid;
+  touch-action: none;
+  user-select: none;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #8fcd77;
+  box-shadow: 0 0 0 1.6vmin #8fcd77, 0 10px 0 1.6vmin #74b45d, 0 14px 30px 1.6vmin rgba(74, 38, 24, 0.15);
+}
+.maze-cell {
+  position: relative;
+}
+.maze-cell.bush {
+  background: radial-gradient(circle at 30% 35%, #a9dd8f 0 18%, transparent 19%),
+    radial-gradient(circle at 70% 65%, #a9dd8f 0 14%, transparent 15%), #6fbf5a;
+  border-radius: 30%;
+  transform: scale(0.94);
+}
+.maze-cell.path {
+  background: #f6e3c2;
+}
+.maze-cell.trail::after,
+.maze-cell.way::after {
+  content: '';
+  position: absolute;
+  inset: 36%;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.75;
+}
+.maze-cell.way::after {
+  background: none;
+  border: 0.8vmin dashed var(--accent);
+  inset: 30%;
+  animation: hint-pulse 1s ease-in-out infinite;
+}
+.maze-cell.goal {
+  background: #fff7e8;
+}
+.maze-cell.goal svg {
+  position: absolute;
+  inset: 4%;
+  width: 92%;
+  height: 92%;
+}
+.maze-momo {
+  position: absolute;
+  pointer-events: none;
+  transition: left 0.14s ease-out, top 0.14s ease-out;
+  display: grid;
+  place-items: center;
+}
+.maze-momo-face {
+  width: 88%;
+  height: 88%;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 0.6vmin var(--accent), 0 6px 10px rgba(74, 38, 24, 0.25);
+}
+.maze-board.won .maze-momo {
+  animation: pop 0.6s ease 2;
+}

@@ -55,6 +55,8 @@ const SKILL_NAMES: Record<string, string> = {
   'listening:by': 'Nghe câu I go to … by …',
   'vocab:where-go': 'Xe nào đi đường bộ, đường ray, trên nước, trên trời',
   'math:puzzle': 'Ghép hình 2–4 mảnh',
+  'listening:want': 'Nghe câu I want to …',
+  'math:maze': 'Tìm đường trong mê cung',
   'grammar:plural': 'Số nhiều (-s)',
   'math:fewer': 'So sánh ít hơn / nhiều hơn',
   speaking: 'Nói theo',

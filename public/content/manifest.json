@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.29-8",
+  "contentVersion": "2026.12.30-1",
   "units": [
     {
       "id": "L1-body-u01",
@@ -231,6 +231,17 @@
       },
       "path": "content/L2/things-that-go/u01/unit.json",
       "sticker": "go-by-bus"
+    },
+    {
+      "id": "L2-play-u01",
+      "level": 2,
+      "world": "playground",
+      "title": {
+        "en": "I Want to Play",
+        "vi": "Tớ muốn chơi"
+      },
+      "path": "content/L2/playground/u01/unit.json",
+      "sticker": "want-play"
     }
   ],
   "comingSoon": []

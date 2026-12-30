@@ -1,5 +1,6 @@
 import type { ReactElement } from 'react';
-import type { PlayPicId } from '../content';
+import type { PlayPicId, PlayWithPicId } from '../content';
+import { PipShape } from './Bedroom';
 import { Momo } from './Momo';
 
 // "Playground & Sports": things in the park on grass, in the 200 x 270 box. The kite scene has Momo holding the string.
@@ -163,6 +164,80 @@ export function PlayIcon({ kind }: { kind: 'kite' | 'soccer' }) {
   ) : (
     <svg viewBox="0 0 100 100" aria-label="ball">
       <SoccerBall cx={50} cy={50} r={44} />
+    </svg>
+  );
+}
+
+function Sky() {
+  return (
+    <g>
+      <rect x="0" y="0" width="200" height="270" rx="24" fill="#e3f3ff" />
+      <circle cx="168" cy="36" r="16" fill={YELLOW} />
+    </g>
+  );
+}
+
+/** Momo (scale k, top-left at x, y) inside a playground picture. */
+function MomoAt({ x, y, k, pose = 'happy' }: { x: number; y: number; k: number; pose?: 'happy' | 'wave' | 'jump' | 'clap' }) {
+  return (
+    <g transform={`translate(${x} ${y}) scale(${k})`}>
+      <Momo pose={pose} asGroup />
+    </g>
+  );
+}
+
+const WITH: Record<PlayWithPicId, () => ReactElement> = {
+  'on-slide': () => (
+    <g>
+      <Sky />
+      <Slide />
+      <MomoAt x={84} y={86} k={0.42} pose="clap" />
+    </g>
+  ),
+  'on-swing': () => (
+    <g>
+      <Sky />
+      <Grass />
+      <g stroke={RED} strokeWidth="9" strokeLinecap="round">
+        <line x1="30" y1="252" x2="56" y2="50" />
+        <line x1="170" y1="252" x2="144" y2="50" />
+        <line x1="44" y1="50" x2="156" y2="50" />
+      </g>
+      <MomoAt x={50} y={66} k={0.5} />
+      {/* the ropes in front of Momo, so Momo holds on */}
+      <g stroke="#8a5a34" strokeWidth="4">
+        <line x1="78" y1="52" x2="78" y2="190" />
+        <line x1="122" y1="52" x2="122" y2="190" />
+      </g>
+      <rect x="68" y="186" width="64" height="12" rx="5" fill={YELLOW} stroke="#d9a82a" strokeWidth="2" />
+    </g>
+  ),
+  'on-seesaw': () => (
+    <g>
+      <Sky />
+      <Seesaw />
+      <MomoAt x={-6} y={96} k={0.42} />
+      <g transform="translate(212 100) scale(-0.6 0.6)">
+        <PipShape />
+      </g>
+    </g>
+  ),
+  'kick-ball': () => (
+    <g>
+      <Sky />
+      <Grass />
+      <MomoAt x={-4} y={66} k={0.7} pose="jump" />
+      <SoccerBall cx={160} cy={222} r={28} />
+    </g>
+  ),
+};
+
+/** Level 2 "I want to …": Momo on the slide, the swing, the seesaw (with Pip), or kicking a ball. */
+export function PlayWithPic({ id, className = '' }: { id: PlayWithPicId; className?: string }) {
+  const Body = WITH[id];
+  return (
+    <svg viewBox="0 0 200 270" className={`momo play-pic ${id} ${className}`} role="img" aria-label={id}>
+      <Body />
     </svg>
   );
 }

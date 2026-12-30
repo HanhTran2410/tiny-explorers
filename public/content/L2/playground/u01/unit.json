@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-play-u01",
+  "level": 2,
+  "world": "playground",
+  "title": {
+    "en": "I Want to Play",
+    "vi": "Tớ muốn chơi"
+  },
+  "patterns": [
+    "What do you want to play?",
+    "I want to go on the {thing}.",
+    "I want to {verb} a {thing}."
+  ],
+  "vocab": [
+    "want",
+    "slide",
+    "swing",
+    "seesaw",
+    "soccer",
+    "kite",
+    "go down",
+    "go on",
+    "fly",
+    "play",
+    "path",
+    "maze"
+  ],
+  "sticker": "want-play",
+  "outro": {
+    "en": "I want to play again tomorrow. Bye-bye!",
+    "vi": "Ngày mai tớ lại muốn chơi nữa. Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. It is a sunny day. Let's go to the park!",
+            "vi": "Chào bạn! Tớ là Momo. Trời nắng đẹp. Mình đi công viên nào!"
+          }
+        },
+        {
+          "pose": "on-slide",
+          "text": {
+            "en": "What do you want to play, Momo? I want to go down the slide!",
+            "vi": "Momo muốn chơi gì? Tớ muốn chơi cầu trượt!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you want to play, Momo?",
+                "vi": "Momo muốn chơi gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I want to go down the slide!",
+                "vi": "Tớ muốn chơi cầu trượt!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "on-swing",
+          "text": {
+            "en": "What do you want to play now? I want to go on the swing. Up, up, up!",
+            "vi": "Giờ Momo muốn chơi gì? Tớ muốn chơi xích đu. Lên, lên, lên!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you want to play now?",
+                "vi": "Giờ Momo muốn chơi gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I want to go on the swing. Up, up, up!",
+                "vi": "Tớ muốn chơi xích đu. Lên, lên, lên!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "on-seesaw",
+          "text": {
+            "en": "Can I play too? Yes! Let's play on the seesaw together.",
+            "vi": "Tớ chơi cùng được không? Được chứ! Mình cùng chơi bập bênh nhé."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Can I play too?",
+                "vi": "Tớ chơi cùng được không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes! Let's play on the seesaw together.",
+                "vi": "Được chứ! Mình cùng chơi bập bênh nhé."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "kick-ball",
+          "text": {
+            "en": "What do you want to play next? I want to play soccer. Kick!",
+            "vi": "Tiếp theo Momo muốn chơi gì? Tớ muốn đá bóng. Sút nào!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you want to play next?",
+                "vi": "Tiếp theo Momo muốn chơi gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I want to play soccer. Kick!",
+                "vi": "Tớ muốn đá bóng. Sút nào!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "kite",
+          "text": {
+            "en": "I want to fly a kite. Look, it is so high!",
+            "vi": "Tớ muốn thả diều. Nhìn kìa, diều bay cao quá!"
+          }
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "The park is so much fun. Hooray!",
+            "vi": "Công viên vui quá. Hoan hô!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:want",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What do you want to play? I want to go down the slide."
+          },
+          "options": [
+            "on-swing",
+            "on-slide"
+          ],
+          "answerId": "on-slide",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you want to play?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I want to go down the slide."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you want to play? I want to fly a kite."
+          },
+          "options": [
+            "kite",
+            "kick-ball"
+          ],
+          "answerId": "kite",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you want to play?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I want to fly a kite."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you want to play? I want to play on the seesaw."
+          },
+          "options": [
+            "on-seesaw",
+            "on-slide"
+          ],
+          "answerId": "on-seesaw",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you want to play?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I want to play on the seesaw."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you want to play? I want to go on the swing."
+          },
+          "options": [
+            "kick-ball",
+            "on-swing"
+          ],
+          "answerId": "on-swing",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you want to play?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I want to go on the swing."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maze",
+      "type": "maze",
+      "skill": "math:maze",
+      "instruction": {
+        "en": "Help Momo find the way. Move Momo along the path.",
+        "vi": "Bé giúp Momo tìm đường nhé. Bé di Momo theo con đường!"
+      },
+      "items": [
+        {
+          "grid": [
+            "S..##",
+            "##.##",
+            "#...G",
+            "#.###"
+          ],
+          "goal": "slide",
+          "conclusion": {
+            "en": "We are here! I want to go down the slide!",
+            "vi": "Đến nơi rồi! Tớ muốn chơi cầu trượt!"
+          }
+        },
+        {
+          "grid": [
+            "S...#.",
+            "###.#.",
+            ".#..#.",
+            ".#.##.",
+            "...G.."
+          ],
+          "goal": "swing",
+          "conclusion": {
+            "en": "We are here! I want to go on the swing!",
+            "vi": "Đến nơi rồi! Tớ muốn chơi xích đu!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I want"
+            },
+            {
+              "id": "w1",
+              "text": "to go"
+            },
+            {
+              "id": "w2",
+              "text": "on the swing."
+            }
+          ],
+          "sentence": {
+            "en": "I want to go on the swing.",
+            "vi": "Tớ muốn chơi xích đu."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I want"
+            },
+            {
+              "id": "w1",
+              "text": "to fly"
+            },
+            {
+              "id": "w2",
+              "text": "a kite."
+            }
+          ],
+          "sentence": {
+            "en": "I want to fly a kite.",
+            "vi": "Tớ muốn thả diều."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I want to go down the slide.",
+          "vi": "Tớ muốn chơi cầu trượt."
+        },
+        {
+          "en": "I want to go on the swing.",
+          "vi": "Tớ muốn chơi xích đu."
+        },
+        {
+          "en": "I want to fly a kite.",
+          "vi": "Tớ muốn thả diều."
+        }
+      ]
+    },
+    {
+      "id": "maze2",
+      "type": "maze",
+      "skill": "math:maze",
+      "instruction": {
+        "en": "A bigger maze! Help Momo find the way to the kite.",
+        "vi": "Mê cung to hơn nè! Bé giúp Momo tìm đường đến chỗ con diều nhé!"
+      },
+      "items": [
+        {
+          "grid": [
+            "S..#...",
+            ".#.#.#.",
+            ".#...#.",
+            ".####..",
+            "...#.#G"
+          ],
+          "goal": "kite",
+          "conclusion": {
+            "en": "We are here! I want to fly a kite. Look, it is so high!",
+            "vi": "Đến nơi rồi! Tớ muốn thả diều. Nhìn kìa, diều bay cao quá!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many balls? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả bóng nào?"
+          },
+          "object": "soccer",
+          "count": 8,
+          "options": [
+            8,
+            7,
+            9
+          ],
+          "conclusion": {
+            "en": "Eight balls!",
+            "vi": "Tám quả bóng!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many kites? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con diều nào?"
+          },
+          "object": "kite",
+          "count": 10,
+          "options": [
+            9,
+            10,
+            8
+          ],
+          "conclusion": {
+            "en": "Ten kites! One, two, three, four, five, six, seven, eight, nine, ten.",
+            "vi": "Mười con diều! Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "tiny-explorers-uitest",
+  "private": true,
+  "type": "module",
+  "description": "Walks lessons in headless Chrome at iPad size and screenshots each step: node run.mjs <url> <unit.json...>",
+  "dependencies": { "puppeteer-core": "^24.0.0" }
+}

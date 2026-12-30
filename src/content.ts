@@ -45,6 +45,8 @@ export type PartyPicId = 'cake' | 'gift' | 'lantern' | 'fireworks' | 'party';
 export type JobPicId = 'doctor' | 'firefighter' | 'chef' | 'farmer' | 'teacher';
 export type GardenPicId = 'tree' | 'flower' | 'leaf' | 'butterfly' | 'bee' | 'seed' | 'sprout' | 'bloom';
 export type PlayPicId = 'slide' | 'swing' | 'seesaw' | 'soccer' | 'kite';
+/** Level 2 "I want to …": Momo playing. */
+export type PlayWithPicId = 'on-slide' | 'on-swing' | 'on-seesaw' | 'kick-ball';
 export type VehiclePicId = 'bus' | 'car' | 'bike' | 'train' | 'plane' | 'boat';
 /** Level 2 "by bus": Momo riding in a vehicle ("go-bus"), or Momo walking on the road ("go-walk"). */
 export type GoPicId = `go-${'bus' | 'car' | 'train' | 'boat' | 'walk'}`;
@@ -59,7 +61,7 @@ export type PetKind = 'dog' | 'cat' | 'duck' | 'bird';
 export type GroupPicId = `many-${PetKind}-${1 | 2 | 3 | 4 | 5}`;
 export type SchoolPicId = 'school' | 'bag' | 'book' | 'pencil' | 'crayons';
 export type WeatherPicId = 'sunny' | 'rainy' | 'snowy' | 'hat' | 'umbrella' | 'boots' | 'coat';
-export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId | DoingPicId | SizePicId | GoPicId;
+export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId | DoingPicId | SizePicId | GoPicId | PlayWithPicId;
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
 export type ShapeItem = { id: string; shape: ShapeKind; color: string; size?: 'big' | 'small' };
@@ -148,7 +150,18 @@ export type PuzzleActivity = Base & {
   items: { pic: Pic; pieces: 2 | 3 | 4; conclusion: Say }[];
 };
 
+/**
+ * Level 2 maze: walk Momo to the goal (drag a finger along the path, or tap the next square).
+ * grid rows: '#' a bush, '.' the path, 'S' where Momo starts, 'G' the goal.
+ */
+export type MazeActivity = Base & {
+  type: 'maze';
+  instruction: Say;
+  items: { grid: string[]; goal: Pic; conclusion: Say }[];
+};
+
 export type Activity =
+  | MazeActivity
   | PuzzleActivity
   | FindItActivity
   | SentenceBuildActivity
