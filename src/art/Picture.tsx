@@ -23,7 +23,7 @@ const POSES: readonly string[] = [
 const FOOD: readonly string[] = [
   'apple', 'banana', 'orange', 'watermelon', 'milk', 'carrot', 'broccoli', 'corn', 'plate-apple-1', 'plate-apple-3', 'plate-banana-1', 'plate-banana-3',
 ] satisfies FoodPicId[];
-const WEATHER: readonly string[] = ['sunny', 'rainy', 'snowy', 'hat', 'umbrella', 'boots', 'coat'] satisfies WeatherPicId[];
+const WEATHER: readonly string[] = ['sunny', 'rainy', 'snowy', 'windy', 'hat', 'umbrella', 'boots', 'coat', 'scarf', 'sunglasses'] satisfies WeatherPicId[];
 const SCHOOL: readonly string[] = ['school', 'bag', 'book', 'pencil', 'crayons'] satisfies SchoolPicId[];
 const ANIMALS: readonly string[] = ['dog', 'cat', 'cow', 'duck', 'fish', 'bird'] satisfies AnimalPicId[];
 const VEHICLES: readonly string[] = ['bus', 'car', 'bike', 'train', 'plane', 'boat'] satisfies VehiclePicId[];

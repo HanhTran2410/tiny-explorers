@@ -1,11 +1,11 @@
-import { Fragment, useEffect, useRef } from 'react';
+import { Fragment, useEffect, useRef, useState } from 'react';
 import { Momo } from '../art/Momo';
 import type { Manifest, UnitEntry } from '../content';
 import { say, sfx, stopSpeech } from '../speech';
 import { useApp } from '../state';
 import { LangToggle } from '../ui/LangToggle';
 import { ParentGate } from '../ui/ParentGate';
-import { StickerBadge } from '../ui/StickerBadge';
+import { StickerBadge, stickerName } from '../ui/StickerBadge';
 import { useDragScroll } from '../ui/useDragScroll';
 
 type Props = { manifest: Manifest; onOpenUnit: (u: UnitEntry) => void; onParent: () => void };
@@ -29,6 +29,13 @@ export function Home({ manifest, onOpenUnit, onParent }: Props) {
   const albumRef = useRef<HTMLElement>(null);
   useDragScroll(mapRef);
   useDragScroll(albumRef);
+  // The sticker just tapped; n changes on every tap so its bounce starts again.
+  const [tapped, setTapped] = useState<{ id: string; n: number } | null>(null);
+  const tapSticker = (id: string) => {
+    sfx('tap');
+    setTapped((t) => ({ id, n: (t?.n ?? 0) + 1 }));
+    void say(stickerName(id), 'learn');
+  };
   const hasLevels = new Set(manifest.units.map((u) => u.level)).size > 1;
 
   // Bring the lesson to play next (or, when all are done, the last one finished) into view on the scrolling trail.
@@ -104,7 +111,14 @@ export function Home({ manifest, onOpenUnit, onParent }: Props) {
         {progress.stickers.length === 0 ? (
           <div className="album-empty">⭐</div>
         ) : (
-          progress.stickers.map((s) => <StickerBadge key={s} id={s} className="small" />)
+          progress.stickers.map((s) => (
+            <StickerBadge
+              key={tapped?.id === s ? `${s}-${tapped.n}` : s}
+              id={s}
+              className={`small${tapped?.id === s ? ' tapped' : ''}`}
+              onTap={() => tapSticker(s)}
+            />
+          ))
         )}
       </footer>
       <div className="version-faint">v{__APP_VERSION__}</div>

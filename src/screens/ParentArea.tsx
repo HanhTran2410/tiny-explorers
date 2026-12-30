@@ -57,6 +57,7 @@ const SKILL_NAMES: Record<string, string> = {
   'math:puzzle': 'Ghép hình 2–4 mảnh',
   'listening:want': 'Nghe câu I want to …',
   'math:maze': 'Tìm đường trong mê cung',
+  'listening:so': 'Nghe câu It is …, so I wear …',
   'grammar:plural': 'Số nhiều (-s)',
   'math:fewer': 'So sánh ít hơn / nhiều hơn',
   speaking: 'Nói theo',

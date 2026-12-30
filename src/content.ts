@@ -60,7 +60,9 @@ export type PetKind = 'dog' | 'cat' | 'duck' | 'bird';
 /** Level 2 plurals: "many-cat-2" = two cats (1 to 5 of one animal). */
 export type GroupPicId = `many-${PetKind}-${1 | 2 | 3 | 4 | 5}`;
 export type SchoolPicId = 'school' | 'bag' | 'book' | 'pencil' | 'crayons';
-export type WeatherPicId = 'sunny' | 'rainy' | 'snowy' | 'hat' | 'umbrella' | 'boots' | 'coat';
+export type WeatherPicId = 'sunny' | 'rainy' | 'snowy' | 'windy' | 'hat' | 'umbrella' | 'boots' | 'coat' | 'scarf' | 'sunglasses';
+/** Level 2 sort: clothes, and the sun / rain / snow signs on the groups. */
+export type WeatherThing = 'hat' | 'umbrella' | 'boots' | 'coat' | 'scarf' | 'sunglasses' | 'sun' | 'rain' | 'snow';
 export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId | DoingPicId | SizePicId | GoPicId | PlayWithPicId;
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
@@ -122,7 +124,7 @@ export type FindItActivity = Base & {
 };
 /** A word card: the words, and a small picture for nouns. */
 /** A small picture on a word card, a thing to sort, or a sort group: a toy, furniture, a food, or a fruit bowl / vegetable basket. */
-export type ThingIconKind = RoomThing | RoomFurniture | 'shelf' | FoodKind | 'bowl' | 'basket';
+export type ThingIconKind = RoomThing | RoomFurniture | 'shelf' | FoodKind | 'bowl' | 'basket' | WeatherThing;
 /** pic: a picture card, for putting pictures in order (seed, sprout, flower); its text is read when it is placed. */
 export type WordCard = { id: string; text: string; icon?: ThingIconKind; pic?: Pic };
 /** Level 2: tap (or drag) the cards in order to build the sentence. Cards are listed in the right order. */

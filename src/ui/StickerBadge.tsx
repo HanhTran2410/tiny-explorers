@@ -1,35 +1,47 @@
 import { Picture } from '../art/Picture';
-import type { Pic } from '../content';
+import type { Pic, Say } from '../content';
 
-const STICKERS: Record<string, { pic: Pic; bg: string }> = {
-  'momo-jump': { pic: 'jump', bg: '#ffe28a' },
-  'momo-smell': { pic: 'smell', bg: '#d6f0d0' },
-  'momo-happy': { pic: 'clap', bg: '#ffd6e4' },
-  'my-family': { pic: 'family', bg: '#d8ecff' },
-  'my-home': { pic: 'house', bg: '#fff0c2' },
-  'yummy-food': { pic: 'eat', bg: '#ffe0e0' },
-  'weather': { pic: 'rainy', bg: '#d3dde8' },
-  'school': { pic: 'school', bg: '#dff1ff' },
-  'animals': { pic: 'dog', bg: '#e6f4dc' },
-  'vehicles': { pic: 'bus', bg: '#fff3d6' },
-  'playground': { pic: 'kite', bg: '#dff1ff' },
-  'garden': { pic: 'flower', bg: '#e6f4dc' },
-  'jobs': { pic: 'firefighter', bg: '#fff1e8' },
-  'party': { pic: 'gift', bg: '#fff4f8' },
-  'teddy': { pic: 'teddy', bg: '#e8ecff' },
-  'long-short': { pic: 'pencil', bg: '#eef5ff' },
-  'go-by-bus': { pic: 'go-bus', bg: '#fff4d6' },
-  'want-play': { pic: 'on-swing', bg: '#e3f3ff' },
-  'garden-grow': { pic: 'bloom', bg: '#e6f4dc' },
-  'family-doing': { pic: 'dad-reading', bg: '#e8f1ff' },
-  'pets': { pic: 'cat', bg: '#f3eefb' },
-  'veggies': { pic: 'carrot', bg: '#eaf7e4' },
+// Each sticker says one sentence from its lesson when the child taps it on the shelf.
+const STICKERS: Record<string, { pic: Pic; bg: string; name: Say }> = {
+  'momo-jump': { pic: 'jump', bg: '#ffe28a', name: { en: 'I can jump!', vi: 'Tớ biết nhảy!' } },
+  'momo-smell': { pic: 'smell', bg: '#d6f0d0', name: { en: 'I can smell with my nose.', vi: 'Tớ ngửi bằng mũi.' } },
+  'momo-happy': { pic: 'clap', bg: '#ffd6e4', name: { en: 'I am happy. Clap, clap!', vi: 'Tớ vui lắm. Vỗ tay nào!' } },
+  'my-family': { pic: 'family', bg: '#d8ecff', name: { en: 'This is my family.', vi: 'Đây là gia đình tớ.' } },
+  'my-home': { pic: 'house', bg: '#fff0c2', name: { en: 'This is my home.', vi: 'Đây là nhà của tớ.' } },
+  'yummy-food': { pic: 'eat', bg: '#ffe0e0', name: { en: 'Yummy! I like to eat.', vi: 'Ngon quá! Tớ thích ăn.' } },
+  'weather': { pic: 'rainy', bg: '#d3dde8', name: { en: 'It is raining.', vi: 'Trời đang mưa.' } },
+  'school': { pic: 'school', bg: '#dff1ff', name: { en: 'This is my school.', vi: 'Đây là trường của tớ.' } },
+  'animals': { pic: 'dog', bg: '#e6f4dc', name: { en: 'The dog says woof.', vi: 'Con chó kêu gâu gâu.' } },
+  'vehicles': { pic: 'bus', bg: '#fff3d6', name: { en: 'The bus is big.', vi: 'Xe buýt to quá.' } },
+  'playground': { pic: 'kite', bg: '#dff1ff', name: { en: 'I can fly a kite.', vi: 'Tớ biết thả diều.' } },
+  'garden': { pic: 'flower', bg: '#e6f4dc', name: { en: 'It is a pretty flower.', vi: 'Đây là bông hoa đẹp.' } },
+  'jobs': { pic: 'firefighter', bg: '#fff1e8', name: { en: 'The firefighter helps people.', vi: 'Lính cứu hoả giúp mọi người.' } },
+  'party': { pic: 'gift', bg: '#fff4f8', name: { en: 'It is a gift for you!', vi: 'Đây là quà tặng bạn!' } },
+  'teddy': { pic: 'teddy', bg: '#e8ecff', name: { en: 'Where is Teddy? Teddy is here!', vi: 'Teddy đâu rồi? Teddy ở đây!' } },
+  'long-short': { pic: 'pencil', bg: '#eef5ff', name: { en: 'The pencil is long.', vi: 'Cây bút chì dài.' } },
+  'go-by-bus': { pic: 'go-bus', bg: '#fff4d6', name: { en: 'I go to school by bus.', vi: 'Tớ đi học bằng xe buýt.' } },
+  'want-play': { pic: 'on-swing', bg: '#e3f3ff', name: { en: 'I want to go on the swing.', vi: 'Tớ muốn chơi xích đu.' } },
+  'windy-kite': { pic: 'windy', bg: '#e6f2fb', name: { en: 'It is windy, so I fly my kite.', vi: 'Trời có gió, nên tớ thả diều.' } },
+  'garden-grow': { pic: 'bloom', bg: '#e6f4dc', name: { en: 'The little seed grows into a flower.', vi: 'Hạt nhỏ lớn lên thành bông hoa.' } },
+  'family-doing': { pic: 'dad-reading', bg: '#e8f1ff', name: { en: 'Dad is reading a book.', vi: 'Bố đang đọc sách.' } },
+  'pets': { pic: 'cat', bg: '#f3eefb', name: { en: 'I have a cat.', vi: 'Tớ có một con mèo.' } },
+  'veggies': { pic: 'carrot', bg: '#eaf7e4', name: { en: 'I like carrots.', vi: 'Tớ thích cà rốt.' } },
 };
 
-export function StickerBadge({ id, className = '' }: { id: string; className?: string }) {
-  const s = STICKERS[id] ?? { pic: 'happy' as Pic, bg: '#d8ecff' };
+const FALLBACK = { pic: 'happy' as Pic, bg: '#d8ecff', name: { en: 'Well done!', vi: 'Giỏi lắm!' } };
+
+/** The sentence a sticker says when tapped. */
+export const stickerName = (id: string): Say => (STICKERS[id] ?? FALLBACK).name;
+
+export function StickerBadge({ id, className = '', onTap }: { id: string; className?: string; onTap?: () => void }) {
+  const s = STICKERS[id] ?? FALLBACK;
   return (
-    <div className={`sticker ${className}`} style={{ background: s.bg }}>
+    <div
+      className={`sticker ${className}`}
+      style={{ background: s.bg }}
+      data-sticker={id}
+      {...(onTap ? { role: 'button', 'aria-label': s.name.en, onClick: onTap } : {})}
+    >
       <Picture pic={s.pic} />
     </div>
   );

@@ -367,6 +367,16 @@ await step('reward + sticker', async () => {
   await shot('home-with-sticker');
 });
 
+await step('tap the new sticker on the shelf', async () => {
+  const sel = `.home .album .sticker[data-sticker="${unit.sticker}"]`;
+  await page.$eval(sel, (el) => el.scrollIntoView({ inline: 'center' }));
+  await sleep(300);
+  await click(sel);
+  await page.waitForSelector(`${sel}.tapped`, { timeout: 2000 });
+  await sleep(250);
+  await shot('sticker-tap');
+});
+
 }
 for (const [i, u] of units.entries()) await playUnit(u, i);
 await step('parent area after 3 s hold', async () => {

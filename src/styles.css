@@ -347,7 +347,7 @@ button {
   /* many stickers: the shelf scrolls sideways instead of overflowing */
   overflow-x: auto;
   scrollbar-width: none;
-  padding: 6px 4vw;
+  padding: 14px 4vw;
   margin-left: 18vw;
   margin-right: 8vw;
 }
@@ -392,6 +392,19 @@ button {
 .sticker.big {
   width: 34vmin;
   height: 34vmin;
+}
+.sticker[role='button'] {
+  cursor: pointer;
+}
+/* tapped on the shelf: a happy bounce while Momo says the sticker's sentence */
+.sticker.tapped {
+  animation: sticker-tap 0.8s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+@keyframes sticker-tap {
+  0% { transform: scale(1) rotate(0); }
+  30% { transform: scale(1.25) rotate(-10deg); }
+  55% { transform: scale(1.12) rotate(8deg); }
+  100% { transform: scale(1) rotate(0); }
 }
 .sticker.pop {
   animation: sticker-in 0.9s cubic-bezier(0.2, 1.6, 0.4, 1) both;

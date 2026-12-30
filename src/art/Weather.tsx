@@ -1,5 +1,6 @@
-import type { WeatherPicId } from '../content';
+import type { WeatherPicId, WeatherThing } from '../content';
 import { Momo } from './Momo';
+import { KiteShape } from './Playground';
 
 // "Clothes & Weather": Momo in sunny, rainy and snowy scenes, and the clothes on their own.
 // Scenes are 200 x 270 like every picture; Momo is drawn at 0.8 so there is sky above.
@@ -10,7 +11,8 @@ const YELLOW = '#f5c02e';
 const RED = '#e8564a';
 const BLUE = '#4f9be8';
 
-type Item = 'hat' | 'umbrella' | 'boot' | 'boots' | 'coat';
+type Item = 'hat' | 'umbrella' | 'boot' | 'boots' | 'coat' | 'scarf' | 'sunglasses' | 'sun' | 'rain' | 'snow';
+const INK = '#3a2418';
 
 function Boot({ x }: { x: number }) {
   return (
@@ -51,6 +53,67 @@ function ItemShape({ kind }: { kind: Item }) {
           <Boot x={56} />
         </g>
       );
+    case 'scarf':
+      return (
+        <g>
+          <path d="M14 26 Q50 42 86 26 L86 46 Q50 62 14 46 Z" fill={RED} stroke="#c43f34" strokeWidth="2.5" strokeLinejoin="round" />
+          <path d="M58 46 L80 44 L78 88 L58 88 Z" fill={RED} stroke="#c43f34" strokeWidth="2.5" strokeLinejoin="round" />
+          <g stroke="#fff" strokeWidth="4">
+            <path d="M30 32 Q30 42 30 52 M70 32 Q70 42 70 52" />
+            <path d="M59 62 L79 61 M59 74 L78 74" />
+          </g>
+          <path d="M61 88 v8 M66 88 v8 M71 88 v8 M76 88 v8" stroke="#c43f34" strokeWidth="2.5" strokeLinecap="round" />
+        </g>
+      );
+    case 'sunglasses':
+      return (
+        <g>
+          <path d="M14 44 L4 34 M86 44 L96 34" stroke={INK} strokeWidth="4" strokeLinecap="round" />
+          <path d="M42 48 Q50 40 58 48" stroke={INK} strokeWidth="4" fill="none" />
+          <rect x="10" y="40" width="34" height="28" rx="11" fill="#2f3b52" stroke={INK} strokeWidth="3" />
+          <rect x="56" y="40" width="34" height="28" rx="11" fill="#2f3b52" stroke={INK} strokeWidth="3" />
+          <path d="M17 50 L25 45 M63 50 L71 45" stroke="#9fb8e0" strokeWidth="3.5" strokeLinecap="round" />
+        </g>
+      );
+    case 'sun':
+      return (
+        <g>
+          <g stroke="#f7b32b" strokeWidth="6" strokeLinecap="round">
+            {Array.from({ length: 8 }, (_, i) => {
+              const a = (i * Math.PI) / 4;
+              return <line key={i} x1={50 + 32 * Math.cos(a)} y1={50 + 32 * Math.sin(a)} x2={50 + 44 * Math.cos(a)} y2={50 + 44 * Math.sin(a)} />;
+            })}
+          </g>
+          <circle cx="50" cy="50" r="25" fill="#f7c63b" />
+        </g>
+      );
+    case 'rain':
+      return (
+        <g>
+          <g fill="#9fb0c2">
+            <circle cx="30" cy="42" r="16" />
+            <circle cx="52" cy="32" r="21" />
+            <circle cx="74" cy="44" r="15" />
+            <rect x="30" y="40" width="44" height="19" />
+          </g>
+          <g stroke={BLUE} strokeWidth="5" strokeLinecap="round">
+            <line x1="32" y1="68" x2="28" y2="82" />
+            <line x1="52" y1="70" x2="48" y2="86" />
+            <line x1="72" y1="68" x2="68" y2="82" />
+          </g>
+        </g>
+      );
+    case 'snow':
+      return (
+        <g stroke="#6f9bd0" strokeWidth="6" strokeLinecap="round">
+          {[0, 60, 120].map((deg) => (
+            <g key={deg} transform={`rotate(${deg} 50 50)`}>
+              <line x1="50" y1="10" x2="50" y2="90" />
+              <path d="M40 18 L50 28 L60 18 M40 82 L50 72 L60 82" fill="none" strokeWidth="4.5" />
+            </g>
+          ))}
+        </g>
+      );
     case 'coat':
       return (
         <g>
@@ -63,6 +126,15 @@ function ItemShape({ kind }: { kind: Item }) {
         </g>
       );
   }
+}
+
+/** Level 2 sort: one piece of clothing, or the sun / rain / snow sign of a group. */
+export function WeatherThingIcon({ kind }: { kind: WeatherThing }) {
+  return (
+    <svg viewBox="0 0 100 100" className="thing-icon" aria-label={kind}>
+      <ItemShape kind={kind} />
+    </svg>
+  );
 }
 
 /** For counting: one umbrella or one boot in its own SVG. */
@@ -181,12 +253,56 @@ function Snowy() {
   );
 }
 
+
+function Windy() {
+  const leaves = [
+    [30, 100, -30],
+    [178, 150, 40],
+    [64, 40, 20],
+    [186, 222, -20],
+    [20, 190, 60],
+  ];
+  return (
+    <>
+      <Sky color="#e6f2fb" />
+      <ellipse cx="100" cy="262" rx="96" ry="14" fill="#bfe3a5" />
+      <g fill="#fff">
+        <circle cx="38" cy="30" r="14" />
+        <circle cx="58" cy="24" r="17" />
+        <circle cx="76" cy="32" r="12" />
+        <rect x="38" y="30" width="38" height="14" />
+      </g>
+      {/* gusts of wind */}
+      <g stroke="#8fb9e3" strokeWidth="4" strokeLinecap="round" fill="none">
+        <path d="M8 70 Q50 60 86 72 Q104 78 98 90 Q90 98 82 90" />
+        <path d="M110 120 Q150 110 190 118" />
+        <path d="M4 136 Q30 128 56 136" />
+      </g>
+      {leaves.map(([x, y, r]) => (
+        <g key={`${x}-${y}`} transform={`translate(${x} ${y}) rotate(${r})`}>
+          <path d="M-10 0 Q0 -8 10 0 Q0 8 -10 0 Z" fill="#7cc36a" />
+          <path d="M-9 0 L9 0" stroke="#4f9a44" strokeWidth="1.5" />
+        </g>
+      ))}
+      <g transform="translate(0 90) scale(0.66)">
+        <Momo pose="wave" asGroup />
+      </g>
+      {/* the kite pulls hard to the right in the wind */}
+      <path d="M112 158 Q140 120 156 90" stroke={INK} strokeWidth="2" fill="none" />
+      <g transform="rotate(24 156 60)">
+        <KiteShape x={156} y={-2} s={0.9} />
+      </g>
+    </>
+  );
+}
+
 /** One "It Is Sunny" picture: a weather scene with Momo, or one piece of clothing. */
 export function WeatherPic({ id, className = '' }: { id: WeatherPicId; className?: string }) {
   let body;
   if (id === 'sunny') body = <Sunny />;
   else if (id === 'rainy') body = <Rainy />;
   else if (id === 'snowy') body = <Snowy />;
+  else if (id === 'windy') body = <Windy />;
   else
     body = (
       <g transform="translate(28 63) scale(1.44)">
