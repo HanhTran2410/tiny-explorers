@@ -1,4 +1,4 @@
-import type { PlayWithPicId, GoPicId, AnimalPicId, BodyPart, FamilyMember, DoingPicId, FoodPicId, GardenPicId, GroupPicId, LikePicId, SizePicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
+import type { MoonPicId, PlayWithPicId, GoPicId, AnimalPicId, BodyPart, FamilyMember, DoingPicId, FoodPicId, GardenPicId, GroupPicId, LikePicId, SizePicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
 import { AnimalPic, GroupPic } from './Animals';
 import { RoomPic } from './Bedroom';
 import { DoingPic } from './Doing';
@@ -9,6 +9,7 @@ import { HomePic } from './Home';
 import { JobPic } from './Jobs';
 import { LikePic } from './Likes';
 import { Momo } from './Momo';
+import { MoonPic } from './Moon';
 import { PartyPic } from './Party';
 import { PlayPic, PlayWithPic } from './Playground';
 import { SchoolPic } from './School';
@@ -36,6 +37,7 @@ const HOME_PLACED: readonly string[] = ['ball-on-bed', 'ball-under-bed', 'teddy-
 const LIKE = /^(pip-hi|(no)?like-(apple|banana|orange|watermelon|milk|carrot|broccoli|corn))$/;
 const DOING = /^(mom|dad|grandma|grandpa|baby)-(reading|cooking|singing|dancing|sleeping)$/;
 const PLAY_WITH: readonly string[] = ['on-slide', 'on-swing', 'on-seesaw', 'kick-ball'] satisfies PlayWithPicId[];
+const MOON: readonly string[] = ['full-moon', 'carry-lantern', 'eat-mooncake', 'play-drum', 'mooncake'] satisfies MoonPicId[];
 const GO = /^go-(bus|car|train|boat|walk)$/;
 const SIZE = /^(pencil-[1-3]|tower-[1-5])$/;
 const GROUP = /^many-(dog|cat|duck|bird)-[1-5]$/;
@@ -48,6 +50,7 @@ export function Picture({ pic, highlight = null, className = '' }: { pic: Pic; h
   if (POSES.includes(pic)) return <Momo pose={pic as Pose} highlight={highlight} className={className} />;
   if (DOING.test(pic)) return <DoingPic id={pic as DoingPicId} className={className} />;
   if (PLAY_WITH.includes(pic)) return <PlayWithPic id={pic as PlayWithPicId} className={className} />;
+  if (MOON.includes(pic)) return <MoonPic id={pic as MoonPicId} className={className} />;
   if (GO.test(pic)) return <GoPic id={pic as GoPicId} className={className} />;
   if (SIZE.test(pic)) return <SizePic id={pic as SizePicId} className={className} />;
   if (GROUP.test(pic)) return <GroupPic id={pic as GroupPicId} className={className} />;

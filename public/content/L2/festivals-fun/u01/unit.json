@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-party-u01",
+  "level": 2,
+  "world": "festivals-fun",
+  "title": {
+    "en": "Mid-Autumn Festival",
+    "vi": "Tết Trung thu"
+  },
+  "patterns": [
+    "At Mid-Autumn Festival, we {verb} {things}.",
+    "I see a big, round moon."
+  ],
+  "vocab": [
+    "Mid-Autumn Festival",
+    "moon",
+    "round",
+    "bright",
+    "lantern",
+    "carry",
+    "mooncake",
+    "drum",
+    "boom"
+  ],
+  "sticker": "mid-autumn",
+  "outro": {
+    "en": "Happy Mid-Autumn Festival! Bye-bye!",
+    "vi": "Trung thu vui vẻ! Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Today is Mid-Autumn Festival!",
+            "vi": "Chào bạn! Tớ là Momo. Hôm nay là Tết Trung thu!"
+          }
+        },
+        {
+          "pose": "full-moon",
+          "text": {
+            "en": "What do you see in the sky, Momo? I see a big, round moon. It is so bright!",
+            "vi": "Momo thấy gì trên trời thế? Tớ thấy ông trăng to và tròn. Sáng quá!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you see in the sky, Momo?",
+                "vi": "Momo thấy gì trên trời thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I see a big, round moon. It is so bright!",
+                "vi": "Tớ thấy ông trăng to và tròn. Sáng quá!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "carry-lantern",
+          "text": {
+            "en": "What do we do at Mid-Autumn Festival? At Mid-Autumn Festival, we carry lanterns.",
+            "vi": "Tết Trung thu mình làm gì nhỉ? Tết Trung thu, chúng mình rước đèn."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do we do at Mid-Autumn Festival?",
+                "vi": "Tết Trung thu mình làm gì nhỉ?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "At Mid-Autumn Festival, we carry lanterns.",
+                "vi": "Tết Trung thu, chúng mình rước đèn."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "eat-mooncake",
+          "text": {
+            "en": "What are you eating, Momo? I am eating a mooncake. We eat mooncakes at Mid-Autumn Festival.",
+            "vi": "Momo đang ăn gì thế? Tớ đang ăn bánh trung thu. Tết Trung thu chúng mình ăn bánh trung thu."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What are you eating, Momo?",
+                "vi": "Momo đang ăn gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am eating a mooncake. We eat mooncakes at Mid-Autumn Festival.",
+                "vi": "Tớ đang ăn bánh trung thu. Tết Trung thu chúng mình ăn bánh trung thu."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "play-drum",
+          "text": {
+            "en": "Listen! What is that sound? We play the drum. Boom, boom, boom!",
+            "vi": "Nghe kìa! Tiếng gì thế? Chúng mình đánh trống. Tùng, tùng, tùng!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Listen! What is that sound?",
+                "vi": "Nghe kìa! Tiếng gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "We play the drum. Boom, boom, boom!",
+                "vi": "Chúng mình đánh trống. Tùng, tùng, tùng!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "lantern",
+          "text": {
+            "en": "My star lantern glows in the night.",
+            "vi": "Đèn ông sao của tớ sáng lung linh trong đêm."
+          }
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "Happy Mid-Autumn Festival!",
+            "vi": "Trung thu vui vẻ!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:festival",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What do we do at Mid-Autumn Festival? We carry lanterns."
+          },
+          "options": [
+            "eat-mooncake",
+            "carry-lantern"
+          ],
+          "answerId": "carry-lantern",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do we do at Mid-Autumn Festival?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "We carry lanterns."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do we do at Mid-Autumn Festival? We eat mooncakes."
+          },
+          "options": [
+            "eat-mooncake",
+            "play-drum"
+          ],
+          "answerId": "eat-mooncake",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do we do at Mid-Autumn Festival?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "We eat mooncakes."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do we do at Mid-Autumn Festival? We look at the big, round moon."
+          },
+          "options": [
+            "full-moon",
+            "carry-lantern"
+          ],
+          "answerId": "full-moon",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do we do at Mid-Autumn Festival?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "We look at the big, round moon."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do we do at Mid-Autumn Festival? We play the drum. Boom, boom!"
+          },
+          "options": [
+            "full-moon",
+            "play-drum"
+          ],
+          "answerId": "play-drum",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do we do at Mid-Autumn Festival?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "We play the drum. Boom, boom!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "At Mid-Autumn Festival,"
+            },
+            {
+              "id": "w1",
+              "text": "we carry"
+            },
+            {
+              "id": "w2",
+              "text": "lanterns."
+            }
+          ],
+          "sentence": {
+            "en": "At Mid-Autumn Festival, we carry lanterns.",
+            "vi": "Tết Trung thu, chúng mình rước đèn."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "At Mid-Autumn Festival,"
+            },
+            {
+              "id": "w1",
+              "text": "we eat"
+            },
+            {
+              "id": "w2",
+              "text": "mooncakes."
+            }
+          ],
+          "sentence": {
+            "en": "At Mid-Autumn Festival, we eat mooncakes.",
+            "vi": "Tết Trung thu, chúng mình ăn bánh trung thu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "At Mid-Autumn Festival, we carry lanterns.",
+          "vi": "Tết Trung thu, chúng mình rước đèn."
+        },
+        {
+          "en": "We eat mooncakes and look at the big, round moon.",
+          "vi": "Chúng mình ăn bánh trung thu và ngắm ông trăng to tròn."
+        },
+        {
+          "en": "We play the drum. Boom, boom!",
+          "vi": "Chúng mình đánh trống. Tùng, tùng!"
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "type": "pattern",
+      "skill": "math:pattern-abb",
+      "instruction": {
+        "en": "What comes next? Find it and put it in the box.",
+        "vi": "Tiếp theo là hình gì? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "star",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r2",
+              "shape": "circle",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r3",
+              "shape": "circle",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r4",
+              "shape": "star",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r5",
+              "shape": "circle",
+              "color": "#f5c02e"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "star",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "heart",
+              "color": "#ff6f91"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Lantern, moon, moon, lantern, moon, moon!",
+            "vi": "Đèn, trăng, trăng, đèn, trăng, trăng!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "star",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r2",
+              "shape": "star",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r3",
+              "shape": "circle",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r4",
+              "shape": "circle",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r5",
+              "shape": "star",
+              "color": "#e8564a"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "b",
+              "shape": "heart",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "c",
+              "shape": "star",
+              "color": "#e8564a"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "Star, star, circle, circle, star, star!",
+            "vi": "Sao, sao, tròn, tròn, sao, sao!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "puzzle",
+      "type": "puzzle",
+      "skill": "math:puzzle",
+      "instruction": {
+        "en": "Put the picture back together.",
+        "vi": "Bé ghép lại bức tranh nhé!"
+      },
+      "items": [
+        {
+          "pic": "full-moon",
+          "pieces": 3,
+          "conclusion": {
+            "en": "I see a big, round moon.",
+            "vi": "Tớ thấy ông trăng to và tròn."
+          }
+        },
+        {
+          "pic": "carry-lantern",
+          "pieces": 4,
+          "conclusion": {
+            "en": "At Mid-Autumn Festival, we carry lanterns.",
+            "vi": "Tết Trung thu, chúng mình rước đèn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many mooncakes? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy cái bánh trung thu nào?"
+          },
+          "object": "mooncake",
+          "count": 7,
+          "options": [
+            7,
+            8,
+            6
+          ],
+          "conclusion": {
+            "en": "Seven mooncakes! Yummy!",
+            "vi": "Bảy cái bánh trung thu! Ngon quá!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many lanterns? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc đèn ông sao nào?"
+          },
+          "object": "lantern",
+          "count": 10,
+          "options": [
+            10,
+            8,
+            9
+          ],
+          "conclusion": {
+            "en": "Ten lanterns! One, two, three, four, five, six, seven, eight, nine, ten.",
+            "vi": "Mười chiếc đèn ông sao! Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười."
+          }
+        }
+      ]
+    }
+  ]
+}

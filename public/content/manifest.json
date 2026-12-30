@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.30-3",
+  "contentVersion": "2026.12.30-4",
   "units": [
     {
       "id": "L1-body-u01",
@@ -264,6 +264,17 @@
       },
       "path": "content/L2/jobs-helpers/u01/unit.json",
       "sticker": "who-helps"
+    },
+    {
+      "id": "L2-party-u01",
+      "level": 2,
+      "world": "festivals-fun",
+      "title": {
+        "en": "Mid-Autumn Festival",
+        "vi": "Tết Trung thu"
+      },
+      "path": "content/L2/festivals-fun/u01/unit.json",
+      "sticker": "mid-autumn"
     }
   ],
   "comingSoon": []
