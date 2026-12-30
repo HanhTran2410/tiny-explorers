@@ -24,6 +24,7 @@ const STICKERS: Record<string, { pic: Pic; bg: string; name: Say }> = {
   'windy-kite': { pic: 'windy', bg: '#e6f2fb', name: { en: 'It is windy, so I fly my kite.', vi: 'Trời có gió, nên tớ thả diều.' } },
   'who-helps': { pic: 'doctor', bg: '#e8f6f3', name: { en: 'Who can help? The doctor can help.', vi: 'Ai giúp được nhỉ? Bác sĩ giúp được.' } },
   'mid-autumn': { pic: 'carry-lantern', bg: '#e6e9f8', name: { en: 'At Mid-Autumn Festival, we carry lanterns.', vi: 'Tết Trung thu, chúng mình rước đèn.' } },
+  'clean-hands': { pic: 'wash-hands', bg: '#e3f1fb', name: { en: 'I wash my hands before I eat.', vi: 'Tớ rửa tay trước khi ăn.' } },
   'garden-grow': { pic: 'bloom', bg: '#e6f4dc', name: { en: 'The little seed grows into a flower.', vi: 'Hạt nhỏ lớn lên thành bông hoa.' } },
   'family-doing': { pic: 'dad-reading', bg: '#e8f1ff', name: { en: 'Dad is reading a book.', vi: 'Bố đang đọc sách.' } },
   'pets': { pic: 'cat', bg: '#f3eefb', name: { en: 'I have a cat.', vi: 'Tớ có một con mèo.' } },

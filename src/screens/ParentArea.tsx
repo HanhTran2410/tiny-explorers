@@ -60,6 +60,7 @@ const SKILL_NAMES: Record<string, string> = {
   'listening:who-help': 'Nghe câu Who can help? The … can help.',
   'listening:festival': 'Nghe câu At Mid-Autumn Festival, we …',
   'math:pattern-abb': 'Quy luật ABB, AABB',
+  'listening:before': 'Nghe câu before / after (trước / sau khi)',
   'listening:so': 'Nghe câu It is …, so I wear …',
   'grammar:plural': 'Số nhiều (-s)',
   'math:fewer': 'So sánh ít hơn / nhiều hơn',

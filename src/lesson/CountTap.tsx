@@ -1,3 +1,4 @@
+import { CareIcon } from '../art/Care';
 import { MooncakeIcon } from '../art/Moon';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { AnimalIcon } from '../art/Animals';
@@ -79,6 +80,9 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
       return <PartyIcon kind={kind} n={n} />;
     case 'mooncake':
       return <MooncakeIcon />;
+    case 'toothbrush':
+    case 'rubber-duck':
+      return <CareIcon kind={kind} />;
     case 'toy':
       return <RoomIcon kind={TOYS[n % TOYS.length]} />;
     case 'family':

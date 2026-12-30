@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.30-4",
+  "contentVersion": "2026.12.30-5",
   "units": [
     {
       "id": "L1-body-u01",
@@ -275,6 +275,17 @@
       },
       "path": "content/L2/festivals-fun/u01/unit.json",
       "sticker": "mid-autumn"
+    },
+    {
+      "id": "L2-body-u01",
+      "level": 2,
+      "world": "me-and-my-body",
+      "title": {
+        "en": "I Wash My Hands",
+        "vi": "Tớ rửa tay"
+      },
+      "path": "content/L2/me-and-my-body/u01/unit.json",
+      "sticker": "clean-hands"
     }
   ],
   "comingSoon": []
