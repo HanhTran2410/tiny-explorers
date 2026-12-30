@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.30-2",
+  "contentVersion": "2026.12.30-3",
   "units": [
     {
       "id": "L1-body-u01",
@@ -253,6 +253,17 @@
       },
       "path": "content/L2/clothes-weather/u01/unit.json",
       "sticker": "windy-kite"
+    },
+    {
+      "id": "L2-jobs-u01",
+      "level": 2,
+      "world": "jobs-helpers",
+      "title": {
+        "en": "Who Can Help?",
+        "vi": "Ai giúp được nhỉ?"
+      },
+      "path": "content/L2/jobs-helpers/u01/unit.json",
+      "sticker": "who-helps"
     }
   ],
   "comingSoon": []

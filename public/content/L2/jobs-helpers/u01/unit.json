@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-jobs-u01",
+  "level": 2,
+  "world": "jobs-helpers",
+  "title": {
+    "en": "Who Can Help?",
+    "vi": "Ai giúp được nhỉ?"
+  },
+  "patterns": [
+    "Who can help? The {job} can help.",
+    "I am a {job}. I help people when {when}."
+  ],
+  "vocab": [
+    "help",
+    "sick",
+    "fire",
+    "hungry",
+    "learn",
+    "doctor",
+    "firefighter",
+    "cook",
+    "teacher",
+    "farmer",
+    "when"
+  ],
+  "sticker": "who-helps",
+  "outro": {
+    "en": "Thank you, helpers! You help us every day. Bye-bye!",
+    "vi": "Cảm ơn các cô chú! Ngày nào các cô chú cũng giúp chúng mình. Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "sad",
+          "text": {
+            "en": "Oh no, Momo! What is wrong? I am sick. Who can help me?",
+            "vi": "Ôi, Momo! Bạn sao thế? Tớ bị ốm. Ai giúp được tớ nhỉ?"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Oh no, Momo! What is wrong?",
+                "vi": "Ôi, Momo! Bạn sao thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am sick. Who can help me?",
+                "vi": "Tớ bị ốm. Ai giúp được tớ nhỉ?"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "doctor",
+          "text": {
+            "en": "Look! Who is this? I am a doctor. I help people when they are sick.",
+            "vi": "Nhìn kìa! Ai đây? Tớ là bác sĩ. Tớ giúp mọi người khi họ bị ốm."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Look! Who is this?",
+                "vi": "Nhìn kìa! Ai đây?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am a doctor. I help people when they are sick.",
+                "vi": "Tớ là bác sĩ. Tớ giúp mọi người khi họ bị ốm."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "firefighter",
+          "text": {
+            "en": "Who can help when there is a fire? I am a firefighter. I help people when there is a fire.",
+            "vi": "Khi có cháy thì ai giúp được nhỉ? Tớ là lính cứu hoả. Tớ giúp mọi người khi có cháy."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who can help when there is a fire?",
+                "vi": "Khi có cháy thì ai giúp được nhỉ?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am a firefighter. I help people when there is a fire.",
+                "vi": "Tớ là lính cứu hoả. Tớ giúp mọi người khi có cháy."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "chef",
+          "text": {
+            "en": "I am hungry. Who can help? I am a cook. I cook food when people are hungry.",
+            "vi": "Tớ đói rồi. Ai giúp được nhỉ? Tớ là đầu bếp. Tớ nấu ăn khi mọi người đói."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "I am hungry. Who can help?",
+                "vi": "Tớ đói rồi. Ai giúp được nhỉ?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am a cook. I cook food when people are hungry.",
+                "vi": "Tớ là đầu bếp. Tớ nấu ăn khi mọi người đói."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "teacher",
+          "text": {
+            "en": "I want to learn. Who can help? I am a teacher. I help children when they learn.",
+            "vi": "Tớ muốn học. Ai giúp được nhỉ? Tớ là cô giáo. Tớ giúp các bạn nhỏ khi các bạn học."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "I want to learn. Who can help?",
+                "vi": "Tớ muốn học. Ai giúp được nhỉ?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am a teacher. I help children when they learn.",
+                "vi": "Tớ là cô giáo. Tớ giúp các bạn nhỏ khi các bạn học."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "farmer",
+          "text": {
+            "en": "I am a farmer. I grow food for everyone.",
+            "vi": "Tớ là bác nông dân. Tớ trồng thức ăn cho mọi người."
+          }
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "Thank you, helpers! Now I am well again.",
+            "vi": "Cảm ơn các cô chú! Giờ tớ khoẻ lại rồi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:who-help",
+      "instruction": {
+        "en": "Listen and tap who can help.",
+        "vi": "Bé nghe rồi chạm vào người giúp được nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "I am sick. Who can help me? The doctor can help you."
+          },
+          "options": [
+            "chef",
+            "doctor"
+          ],
+          "answerId": "doctor",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "I am sick. Who can help me?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The doctor can help you."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "There is a fire! Who can help? The firefighter can help."
+          },
+          "options": [
+            "firefighter",
+            "teacher"
+          ],
+          "answerId": "firefighter",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "There is a fire! Who can help?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The firefighter can help."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I am hungry. Who can help? The cook can help."
+          },
+          "options": [
+            "farmer",
+            "chef"
+          ],
+          "answerId": "chef",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "I am hungry. Who can help?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The cook can help."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I want to learn. Who can help? The teacher can help."
+          },
+          "options": [
+            "teacher",
+            "doctor"
+          ],
+          "answerId": "teacher",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "I want to learn. Who can help?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The teacher can help."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "The doctor"
+            },
+            {
+              "id": "w1",
+              "text": "helps people"
+            },
+            {
+              "id": "w2",
+              "text": "when they are sick."
+            }
+          ],
+          "sentence": {
+            "en": "The doctor helps people when they are sick.",
+            "vi": "Bác sĩ giúp mọi người khi họ bị ốm."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "The firefighter"
+            },
+            {
+              "id": "w1",
+              "text": "helps people"
+            },
+            {
+              "id": "w2",
+              "text": "when there is a fire."
+            }
+          ],
+          "sentence": {
+            "en": "The firefighter helps people when there is a fire.",
+            "vi": "Lính cứu hoả giúp mọi người khi có cháy."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "Who can help? The doctor can help.",
+          "vi": "Ai giúp được nhỉ? Bác sĩ giúp được."
+        },
+        {
+          "en": "The firefighter helps people when there is a fire.",
+          "vi": "Lính cứu hoả giúp mọi người khi có cháy."
+        },
+        {
+          "en": "The cook cooks food when people are hungry.",
+          "vi": "Đầu bếp nấu ăn khi mọi người đói."
+        }
+      ]
+    },
+    {
+      "id": "maze",
+      "type": "maze",
+      "skill": "math:maze",
+      "instruction": {
+        "en": "Momo is sick. Help Momo find the way to the doctor.",
+        "vi": "Momo bị ốm. Bé giúp Momo tìm đường đến bác sĩ nhé!"
+      },
+      "items": [
+        {
+          "grid": [
+            "S.#..",
+            "#.#.#",
+            "#...G",
+            "#.###"
+          ],
+          "goal": "doctor",
+          "conclusion": {
+            "en": "Here is the doctor. The doctor can help me!",
+            "vi": "Bác sĩ đây rồi. Bác sĩ giúp được tớ!"
+          }
+        },
+        {
+          "grid": [
+            "S..#...",
+            "#.##.#.",
+            "#....#.",
+            "#.##...",
+            "#..#.#G"
+          ],
+          "goal": "chef",
+          "conclusion": {
+            "en": "Here is the cook. Yummy! The cook can help when I am hungry.",
+            "vi": "Đầu bếp đây rồi. Ngon quá! Đầu bếp giúp tớ khi tớ đói."
+          }
+        }
+      ]
+    },
+    {
+      "id": "puzzle",
+      "type": "puzzle",
+      "skill": "math:puzzle",
+      "instruction": {
+        "en": "Put the picture back together.",
+        "vi": "Bé ghép lại bức tranh nhé!"
+      },
+      "items": [
+        {
+          "pic": "firefighter",
+          "pieces": 3,
+          "conclusion": {
+            "en": "I am a firefighter. I help people when there is a fire.",
+            "vi": "Tớ là lính cứu hoả. Tớ giúp mọi người khi có cháy."
+          }
+        },
+        {
+          "pic": "doctor",
+          "pieces": 4,
+          "conclusion": {
+            "en": "I am a doctor. I help people when they are sick.",
+            "vi": "Tớ là bác sĩ. Tớ giúp mọi người khi họ bị ốm."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many helmets? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc mũ cứu hoả nào?"
+          },
+          "object": "helmet",
+          "count": 8,
+          "options": [
+            8,
+            6,
+            7
+          ],
+          "conclusion": {
+            "en": "Eight helmets for the firefighters!",
+            "vi": "Tám chiếc mũ cho các chú lính cứu hoả!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many carrots? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy củ cà rốt nào?"
+          },
+          "object": "carrot",
+          "count": 10,
+          "options": [
+            9,
+            10,
+            8
+          ],
+          "conclusion": {
+            "en": "Ten carrots from the farmer! One, two, three, four, five, six, seven, eight, nine, ten.",
+            "vi": "Mười củ cà rốt của bác nông dân! Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười."
+          }
+        }
+      ]
+    }
+  ]
+}
