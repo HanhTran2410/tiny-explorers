@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2027.01.01-2",
+  "contentVersion": "2027.01.01-3",
   "units": [
     {
       "id": "L1-body-u01",
@@ -561,6 +561,17 @@
       },
       "path": "content/L2/my-home/u02/unit.json",
       "sticker": "there-are"
+    },
+    {
+      "id": "L2-weather-u03",
+      "level": 2,
+      "world": "clothes-weather",
+      "title": {
+        "en": "After the Rain",
+        "vi": "Sau cơn mưa"
+      },
+      "path": "content/L2/clothes-weather/u03/unit.json",
+      "sticker": "rainbow"
     }
   ],
   "comingSoon": []

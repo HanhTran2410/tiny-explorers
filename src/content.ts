@@ -67,6 +67,7 @@ export type TransportThing = 'sailboat' | 'canoe' | 'plane-mini' | 'air-balloon'
 export type WhosePicId = `whose-${FamilyMember}`;
 export type OwnThing = 'handbag' | 'dad-hat' | 'glasses' | 'cane' | 'baby-bottle';
 export type TablePicId = `table-${'cup' | 'plate' | 'apple'}-${1 | 2 | 3 | 4 | 5}`;
+export type RainbowPicId = 'puddle-jump' | 'see-rainbow' | 'snail-leaf';
 export type ShareThing = 'crayon-red' | 'crayon-yellow' | 'crayon-blue';
 export type ChorePicId = 'help-dishes' | 'help-plants' | 'toys-away' | 'set-table';
 export type TetPicId = 'tet-greet' | 'get-envelope' | 'peach-blossom' | 'rice-cake' | 'red-envelope';
@@ -98,13 +99,13 @@ export type SchoolPicId = 'school' | 'bag' | 'book' | 'pencil' | 'crayons';
 export type WeatherPicId = 'sunny' | 'rainy' | 'snowy' | 'windy' | 'hat' | 'umbrella' | 'boots' | 'coat' | 'scarf' | 'sunglasses';
 /** Level 2 sort: clothes, and the sun / rain / snow signs on the groups. */
 export type WeatherThing = 'hat' | 'umbrella' | 'boots' | 'coat' | 'scarf' | 'sunglasses' | 'sun' | 'rain' | 'snow';
-export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId | DoingPicId | SizePicId | GoPicId | PlayWithPicId | MoonPicId | CarePicId | HabitatPicId | MealPicId | TrafficPicId | ColorPicId | ShapePicId | FeedPicId | ToyPicId | SeePicId | TetPicId | ChorePicId | HousePicId | ClothesPicId | SharePicId | HidePicId | DayPicId | XmasPicId | HealthPicId | SaladPicId | WhosePicId | TablePicId;
+export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId | DoingPicId | SizePicId | GoPicId | PlayWithPicId | MoonPicId | CarePicId | HabitatPicId | MealPicId | TrafficPicId | ColorPicId | ShapePicId | FeedPicId | ToyPicId | SeePicId | TetPicId | ChorePicId | HousePicId | ClothesPicId | SharePicId | HidePicId | DayPicId | XmasPicId | HealthPicId | SaladPicId | WhosePicId | TablePicId | RainbowPicId;
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
 export type ShapeItem = { id: string; shape: ShapeKind; color: string; size?: 'big' | 'small' };
 export type IconItem = { id: string; icon: ThingIconKind };
 export type PatternThing = ShapeItem | IconItem;
-export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy' | 'orange' | 'banana' | 'umbrella' | 'boot' | 'pencil' | 'book' | 'duck' | 'fish' | 'cat' | 'dog' | 'bird' | 'car' | 'bike' | 'kite' | 'soccer' | 'butterfly' | 'bee' | 'carrot' | 'helmet' | 'candle' | 'gift' | 'lantern' | 'mooncake' | 'toothbrush' | 'rubber-duck' | 'crab' | 'rice' | 'juice' | 'bone' | 'envelope' | 'cup' | 'toy' | 'sock' | 'shoe' | 'crayon' | 'star' | 'bandage' | 'pan' | 'bauble' | 'candy' | 'sailboat' | 'baby-bottle';
+export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy' | 'orange' | 'banana' | 'umbrella' | 'boot' | 'pencil' | 'book' | 'duck' | 'fish' | 'cat' | 'dog' | 'bird' | 'car' | 'bike' | 'kite' | 'soccer' | 'butterfly' | 'bee' | 'carrot' | 'helmet' | 'candle' | 'gift' | 'lantern' | 'mooncake' | 'toothbrush' | 'rubber-duck' | 'crab' | 'rice' | 'juice' | 'bone' | 'envelope' | 'cup' | 'toy' | 'sock' | 'shoe' | 'crayon' | 'star' | 'bandage' | 'pan' | 'bauble' | 'candy' | 'sailboat' | 'baby-bottle' | 'snail';
 
 type Base = { id: string; skill: string };
 export type DialogueLine = { who: 'momo' | 'pip'; text: Say };

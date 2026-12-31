@@ -1,4 +1,4 @@
-import type { TablePicId, WhosePicId, SaladPicId, HealthPicId, XmasPicId, DayPicId, HidePicId, SharePicId, ClothesPicId, HousePicId, ChorePicId, TetPicId, SeePicId, ToyPicId, FeedPicId, ShapePicId, ColorPicId, TrafficPicId, MealPicId, HabitatPicId, CarePicId, MoonPicId, PlayWithPicId, GoPicId, AnimalPicId, BodyPart, FamilyMember, DoingPicId, FoodPicId, GardenPicId, GroupPicId, LikePicId, SizePicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
+import type { RainbowPicId, TablePicId, WhosePicId, SaladPicId, HealthPicId, XmasPicId, DayPicId, HidePicId, SharePicId, ClothesPicId, HousePicId, ChorePicId, TetPicId, SeePicId, ToyPicId, FeedPicId, ShapePicId, ColorPicId, TrafficPicId, MealPicId, HabitatPicId, CarePicId, MoonPicId, PlayWithPicId, GoPicId, AnimalPicId, BodyPart, FamilyMember, DoingPicId, FoodPicId, GardenPicId, GroupPicId, LikePicId, SizePicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
 import { AnimalPic, GroupPic } from './Animals';
 import { RoomPic } from './Bedroom';
 import { DoingPic } from './Doing';
@@ -25,6 +25,7 @@ import { HealthPic } from './Health';
 import { SaladPic } from './Salad';
 import { WhosePic } from './Whose';
 import { TablePic } from './OnTable';
+import { RainbowPic } from './Rainbow';
 import { TrafficPic } from './Traffic';
 import { JobPic } from './Jobs';
 import { LikePic } from './Likes';
@@ -80,6 +81,7 @@ export function Picture({ pic, highlight = null, className = '' }: { pic: Pic; h
   if (HABITAT.includes(pic)) return <HabitatPic id={pic as HabitatPicId} className={className} />;
   if (MEALS.includes(pic)) return <MealPic id={pic as MealPicId} className={className} />;
   if (TRAFFIC.includes(pic)) return <TrafficPic id={pic as TrafficPicId} className={className} />;
+  if (pic === 'puddle-jump' || pic === 'see-rainbow' || pic === 'snail-leaf') return <RainbowPic id={pic as RainbowPicId} className={className} />;
   if (/^table-(cup|plate|apple)-\d$/.test(pic)) return <TablePic id={pic as TablePicId} className={className} />;
   if (/^whose-/.test(pic)) return <WhosePic id={pic as WhosePicId} className={className} />;
   if (pic === 'wash-fruit' || pic === 'cut-fruit' || pic === 'mix-salad' || pic === 'eat-salad') return <SaladPic id={pic as SaladPicId} className={className} />;
