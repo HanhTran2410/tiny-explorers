@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-8",
+  "contentVersion": "2026.12.31-9",
   "units": [
     {
       "id": "L1-body-u01",
@@ -209,6 +209,17 @@
       },
       "path": "content/L1/things-that-go/u02/unit.json",
       "sticker": "beep-beep"
+    },
+    {
+      "id": "L1-family-u02",
+      "level": 1,
+      "world": "my-family",
+      "title": {
+        "en": "Good Morning, Grandma!",
+        "vi": "Cháu chào bà ạ!"
+      },
+      "path": "content/L1/my-family/u02/unit.json",
+      "sticker": "good-morning"
     },
     {
       "id": "L2-home-u03",

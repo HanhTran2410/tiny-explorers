@@ -69,6 +69,7 @@ const SKILL_NAMES: Record<string, string> = {
   'logic:what-eat': 'Con vật ăn gì?',
   'vocab:toys': 'Từ vựng: đồ chơi và hành động',
   'logic:vehicle-sounds': 'Nghe tiếng xe đoán xe',
+  'logic:greetings': 'Chào hỏi, cảm ơn đúng lúc',
   'math:count-5': 'Đếm đến 5',
   'listening:before': 'Nghe câu before / after (trước / sau khi)',
   'listening:so': 'Nghe câu It is …, so I wear …',
