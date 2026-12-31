@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-13",
+  "contentVersion": "2026.12.31-14",
   "units": [
     {
       "id": "L1-body-u01",
@@ -429,6 +429,17 @@
       },
       "path": "content/L2/my-home/u01/unit.json",
       "sticker": "my-rooms"
+    },
+    {
+      "id": "L2-weather-u02",
+      "level": 2,
+      "world": "clothes-weather",
+      "title": {
+        "en": "Getting Dressed",
+        "vi": "Tự mặc quần áo"
+      },
+      "path": "content/L2/clothes-weather/u02/unit.json",
+      "sticker": "dressed"
     }
   ],
   "comingSoon": []

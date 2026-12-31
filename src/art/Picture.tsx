@@ -1,4 +1,4 @@
-import type { HousePicId, ChorePicId, TetPicId, SeePicId, ToyPicId, FeedPicId, ShapePicId, ColorPicId, TrafficPicId, MealPicId, HabitatPicId, CarePicId, MoonPicId, PlayWithPicId, GoPicId, AnimalPicId, BodyPart, FamilyMember, DoingPicId, FoodPicId, GardenPicId, GroupPicId, LikePicId, SizePicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
+import type { ClothesPicId, HousePicId, ChorePicId, TetPicId, SeePicId, ToyPicId, FeedPicId, ShapePicId, ColorPicId, TrafficPicId, MealPicId, HabitatPicId, CarePicId, MoonPicId, PlayWithPicId, GoPicId, AnimalPicId, BodyPart, FamilyMember, DoingPicId, FoodPicId, GardenPicId, GroupPicId, LikePicId, SizePicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
 import { AnimalPic, GroupPic } from './Animals';
 import { RoomPic } from './Bedroom';
 import { DoingPic } from './Doing';
@@ -16,6 +16,7 @@ import { SeePic } from './SeeCount';
 import { TetPic } from './Tet';
 import { ChorePic } from './Chores';
 import { HousePic } from './House';
+import { ClothesPic } from './Clothes';
 import { TrafficPic } from './Traffic';
 import { JobPic } from './Jobs';
 import { LikePic } from './Likes';
@@ -71,6 +72,7 @@ export function Picture({ pic, highlight = null, className = '' }: { pic: Pic; h
   if (HABITAT.includes(pic)) return <HabitatPic id={pic as HabitatPicId} className={className} />;
   if (MEALS.includes(pic)) return <MealPic id={pic as MealPicId} className={className} />;
   if (TRAFFIC.includes(pic)) return <TrafficPic id={pic as TrafficPicId} className={className} />;
+  if (pic === 'put-shirt' || pic === 'put-pants' || pic === 'put-socks' || pic === 'put-shoes') return <ClothesPic id={pic as ClothesPicId} className={className} />;
   if (pic === 'in-bedroom' || pic === 'in-kitchen' || pic === 'in-living') return <HousePic id={pic as HousePicId} className={className} />;
   if (/^(help-dishes|help-plants|toys-away|set-table)$/.test(pic)) return <ChorePic id={pic as ChorePicId} className={className} />;
   if (/^(tet-greet|get-envelope|peach-blossom|rice-cake|red-envelope)$/.test(pic)) return <TetPic id={pic as TetPicId} className={className} />;
