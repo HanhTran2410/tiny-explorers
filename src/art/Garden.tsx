@@ -63,7 +63,7 @@ function Flower() {
 }
 
 /** A leaf pointing up-right, centred on (0, 0), about 120 long. */
-function LeafShape() {
+export function LeafShape() {
   return (
     <g>
       <path d="M-56 50 Q-66 -40 56 -56 Q52 52 -56 50 Z" fill={GREEN} />

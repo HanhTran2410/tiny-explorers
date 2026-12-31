@@ -74,6 +74,8 @@ const SKILL_NAMES: Record<string, string> = {
   'vocab:tet': 'Từ vựng: Tết',
   'math:count-5': 'Đếm đến 5',
   'listening:help': 'Nghe câu I help … (giúp việc nhà)',
+  'listening:life-cycle': 'Nghe câu First … / Then … / Now it is a butterfly',
+  'logic:life-cycle': 'Xếp thứ tự trứng – sâu – kén – bướm',
   'listening:turns': 'Nghe câu It is my turn / your turn',
   'logic:turn-order': 'Xếp thứ tự hỏi – chờ lượt – đến lượt',
   'listening:school-day': 'Nghe câu In the morning … / After lunch …',

@@ -8,6 +8,7 @@ import { HealthIcon } from '../art/Health';
 import { TransportIcon } from '../art/Transport';
 import { OwnIcon } from '../art/Whose';
 import { SnailIcon } from '../art/Rainbow';
+import { BugIcon } from '../art/Bugs';
 import { BoneIcon } from '../art/Feed';
 import { MealIcon } from '../art/Meals';
 import { CrabIcon } from '../art/Habitat';
@@ -111,6 +112,9 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
       return <ClothesIcon kind={kind} className="" />;
     case 'snail':
       return <SnailIcon />;
+    case 'caterpillar':
+    case 'ladybug':
+      return <BugIcon kind={kind} className="" />;
     case 'baby-bottle':
       return <OwnIcon kind="baby-bottle" className="" />;
     case 'sailboat':

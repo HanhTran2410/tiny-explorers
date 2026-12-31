@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2027.01.01-5",
+  "contentVersion": "2027.01.01-6",
   "units": [
     {
       "id": "L1-body-u01",
@@ -594,6 +594,17 @@
       },
       "path": "content/L2/playground/u03/unit.json",
       "sticker": "take-turns"
+    },
+    {
+      "id": "L2-garden-u03",
+      "level": 2,
+      "world": "nature-garden",
+      "title": {
+        "en": "From Caterpillar to Butterfly",
+        "vi": "Từ sâu non thành bướm"
+      },
+      "path": "content/L2/nature-garden/u03/unit.json",
+      "sticker": "caterpillar"
     }
   ],
   "comingSoon": []
