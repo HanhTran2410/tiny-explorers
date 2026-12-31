@@ -67,7 +67,8 @@ export function Home({ manifest, onOpenUnit, onParent }: Props) {
             const prev = manifest.units[i - 1];
             const firstOfLevel = !prev || prev.level !== u.level;
             // Within a level, lessons open one after another: the next one unlocks when the one before it is finished.
-            const open = settings.unlockAll || firstOfLevel || !!progress.units[prev.id]?.completed;
+            // A finished lesson always stays open, even when a new lesson is added before it.
+            const open = settings.unlockAll || firstOfLevel || !!p?.completed || !!progress.units[prev.id]?.completed;
             const current = open && !p?.completed;
             const level = LEVEL_NAMES[u.level];
             return (

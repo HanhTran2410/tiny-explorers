@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-3",
+  "contentVersion": "2026.12.31-4",
   "units": [
     {
       "id": "L1-body-u01",
@@ -154,6 +154,17 @@
       },
       "path": "content/L1/festivals-fun/u01/unit.json",
       "sticker": "party"
+    },
+    {
+      "id": "L1-food-u02",
+      "level": 1,
+      "world": "yummy-food",
+      "title": {
+        "en": "Red, Yellow, Green",
+        "vi": "Đỏ, vàng, xanh lá"
+      },
+      "path": "content/L1/yummy-food/u02/unit.json",
+      "sticker": "colors"
     },
     {
       "id": "L2-home-u03",

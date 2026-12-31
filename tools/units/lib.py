@@ -76,7 +76,14 @@ def write_unit(uid,world,title,patterns,vocab,sticker,outro,acts,coming,cver,lev
     os.makedirs(os.path.dirname(f'{ROOT}/{p}'),exist_ok=True)
     json.dump(u,open(f'{ROOT}/{p}','w'),ensure_ascii=False,indent=2)
     mp=f'{ROOT}/content/manifest.json'; m=json.load(open(mp))
-    m['units']=[x for x in m['units'] if x['id']!=uid]+[{'id':uid,'level':level,'world':world,'title':t(*title),'path':p,'sticker':sticker}]
+    entry={'id':uid,'level':level,'world':world,'title':t(*title),'path':p,'sticker':sticker}
+    old=[x['id'] for x in m['units']]
+    units=[x for x in m['units'] if x['id']!=uid]
+    if uid in old: units.insert(old.index(uid),entry)  # a rewrite keeps its place on the map
+    else:  # a new lesson goes after the last one of its level, before the next level starts
+        at=max([i for i,x in enumerate(units) if x['level']<=level],default=-1)+1
+        units.insert(at,entry)
+    m['units']=units
     m['comingSoon']=[{'title':t(*c)} for c in coming]; m['contentVersion']=cver
     json.dump(m,open(mp,'w'),ensure_ascii=False,indent=2)
     print('wrote',p,len(acts),'activities')

@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-food-u02",
+  "level": 1,
+  "world": "yummy-food",
+  "title": {
+    "en": "Red, Yellow, Green",
+    "vi": "Đỏ, vàng, xanh lá"
+  },
+  "patterns": [
+    "The {food} is {color}.",
+    "I see something {color}."
+  ],
+  "vocab": [
+    "red",
+    "yellow",
+    "green",
+    "orange",
+    "apple",
+    "banana",
+    "corn",
+    "broccoli",
+    "carrot",
+    "color"
+  ],
+  "sticker": "colors",
+  "outro": {
+    "en": "Red, yellow and green. I love colors! Bye-bye!",
+    "vi": "Đỏ, vàng và xanh lá. Tớ thích màu sắc lắm! Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Let us find colors!",
+            "vi": "Chào bạn! Tớ là Momo. Cùng tìm màu sắc nhé!"
+          }
+        },
+        {
+          "pose": "apple",
+          "text": {
+            "en": "The apple is red.",
+            "vi": "Quả táo màu đỏ."
+          }
+        },
+        {
+          "pose": "banana",
+          "text": {
+            "en": "The banana is yellow.",
+            "vi": "Quả chuối màu vàng."
+          }
+        },
+        {
+          "pose": "corn",
+          "text": {
+            "en": "The corn is yellow too.",
+            "vi": "Bắp ngô cũng màu vàng."
+          }
+        },
+        {
+          "pose": "broccoli",
+          "text": {
+            "en": "The broccoli is green.",
+            "vi": "Súp lơ xanh màu xanh lá."
+          }
+        },
+        {
+          "pose": "carrot",
+          "text": {
+            "en": "The carrot is orange.",
+            "vi": "Củ cà rốt màu cam."
+          }
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "I like red, yellow and green!",
+            "vi": "Tớ thích màu đỏ, vàng và xanh lá!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "vocab:colors",
+      "instruction": {
+        "en": "What color is it? Listen and tap.",
+        "vi": "Màu gì nhỉ? Bé nghe rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "The broccoli is green."
+          },
+          "options": [
+            "carrot",
+            "broccoli"
+          ],
+          "answerId": "broccoli"
+        },
+        {
+          "prompt": {
+            "en": "The apple is red."
+          },
+          "options": [
+            "apple",
+            "banana"
+          ],
+          "answerId": "apple"
+        },
+        {
+          "prompt": {
+            "en": "The corn is yellow."
+          },
+          "options": [
+            "broccoli",
+            "corn"
+          ],
+          "answerId": "corn"
+        },
+        {
+          "prompt": {
+            "en": "The carrot is orange."
+          },
+          "options": [
+            "carrot",
+            "apple"
+          ],
+          "answerId": "carrot"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "The apple is red.",
+          "vi": "Quả táo màu đỏ."
+        },
+        {
+          "en": "The banana is yellow.",
+          "vi": "Quả chuối màu vàng."
+        },
+        {
+          "en": "The broccoli is green.",
+          "vi": "Súp lơ xanh màu xanh lá."
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "skill": "math:color-sort",
+      "instruction": {
+        "en": "Put each one with its color.",
+        "vi": "Bé đặt mỗi thứ vào đúng màu nhé!"
+      },
+      "groups": [
+        {
+          "id": "red",
+          "icon": "paint-red",
+          "label": {
+            "en": "red",
+            "vi": "màu đỏ"
+          }
+        },
+        {
+          "id": "yellow",
+          "icon": "paint-yellow",
+          "label": {
+            "en": "yellow",
+            "vi": "màu vàng"
+          }
+        },
+        {
+          "id": "green",
+          "icon": "paint-green",
+          "label": {
+            "en": "green",
+            "vi": "màu xanh lá"
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "r1",
+          "icon": "apple",
+          "group": "red"
+        },
+        {
+          "id": "r2",
+          "icon": "ball",
+          "group": "red",
+          "color": "#e8564a"
+        },
+        {
+          "id": "y1",
+          "icon": "banana",
+          "group": "yellow"
+        },
+        {
+          "id": "y2",
+          "icon": "corn",
+          "group": "yellow"
+        },
+        {
+          "id": "g1",
+          "icon": "broccoli",
+          "group": "green"
+        },
+        {
+          "id": "g2",
+          "icon": "ball",
+          "group": "green",
+          "color": "#5cbf6e"
+        }
+      ],
+      "conclusion": {
+        "en": "Red, yellow and green! Good job!",
+        "vi": "Đỏ, vàng và xanh lá! Bé giỏi quá!"
+      }
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-5",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many apples? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả táo nào?"
+          },
+          "object": "apple",
+          "count": 4,
+          "options": [
+            4,
+            3,
+            5
+          ],
+          "conclusion": {
+            "en": "Four red apples!",
+            "vi": "Bốn quả táo đỏ!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many bananas? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả chuối nào?"
+          },
+          "object": "banana",
+          "count": 5,
+          "options": [
+            5,
+            4,
+            3
+          ],
+          "conclusion": {
+            "en": "Five yellow bananas! One, two, three, four, five.",
+            "vi": "Năm quả chuối vàng! Một, hai, ba, bốn, năm."
+          }
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:color-sort",
+      "instruction": {
+        "en": "Which one is not green?",
+        "vi": "Hình nào không phải màu xanh lá?"
+      },
+      "items": [
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#5cbf6e"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "This circle is red. It is not green.",
+            "vi": "Hình tròn này màu đỏ. Không phải màu xanh lá."
+          }
+        },
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "star",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "d",
+              "shape": "star",
+              "color": "#f5c02e"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "This star is green. The others are yellow.",
+            "vi": "Ngôi sao này màu xanh lá. Mấy ngôi sao kia màu vàng."
+          }
+        }
+      ]
+    }
+  ]
+}
