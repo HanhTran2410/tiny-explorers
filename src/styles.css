@@ -670,7 +670,8 @@ button {
   width: 22vmin;
   height: 22vmin;
 }
-.match .card .shape {
+.match .card .shape,
+.match .card .thing-icon {
   width: 85%;
   height: 85%;
 }

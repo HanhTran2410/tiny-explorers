@@ -31,6 +31,14 @@ def nextrow(items):
     for row,opts,ans,c in items:
         out.append({'row':[sh('r%d'%(i+1),*r) for i,r in enumerate(row)],'options':[sh(chr(97+i),*o) for i,o in enumerate(opts)],'answerId':ans,'conclusion':t(*c)})
     return {'id':'next','type':'pattern','skill':'math:pattern','instruction':t('What comes next? Find it and put it in the box.','Tiếp theo là hình gì? Bé tìm rồi đặt vào ô trống nhé!'),'items':out}
+def missing(skill,instr,items):
+    """Find the missing part: items are (row of icons with None at the gap, option icons, answer icon, conclusion)."""
+    out=[]
+    for row,opts,ans,c in items:
+        gap=row.index(None); rest=[r for r in row if r is not None]
+        out.append({'row':[{'id':'r%d'%(i+1),'icon':r} for i,r in enumerate(rest)],'gap':gap,
+                    'options':[{'id':chr(97+i),'icon':o} for i,o in enumerate(opts)],'answerId':chr(97+opts.index(ans)),'conclusion':t(*c)})
+    return {'id':'missing','type':'pattern','skill':skill,'instruction':t(*instr),'items':out}
 def odd(skill,instr,items):
     return {'id':'odd','type':'odd_one_out','skill':skill,'instruction':t(*instr),'items':[{'options':[sh(chr(97+i),*o) for i,o in enumerate(opts)],'answerId':ans,'conclusion':t(*c)} for opts,ans,c in items]}
 def find_it(id,skill,instr,items):

@@ -1,12 +1,18 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type PointerEvent } from 'react';
 import { Shape } from '../art/Shapes';
-import { shuffle, type PatternActivity, type ShapeItem } from '../content';
+import { ThingIcon } from '../art/ThingIcon';
+import { shuffle, type PatternActivity, type PatternThing } from '../content';
 import { say, sfx, sleep, stopSpeech } from '../speech';
 import { useLesson, useReplay, useShake, useTries, type ActivityProps } from './kit';
 
 const DRAG_THRESHOLD_PX = 10;
 
 type Drag = { id: string; el: HTMLElement; x0: number; y0: number; moved: boolean };
+
+const label = (t: PatternThing) => ('icon' in t ? t.icon : t.shape);
+function Thing({ t }: { t: PatternThing }) {
+  return 'icon' in t ? <ThingIcon kind={t.icon} /> : <Shape shape={t.shape} color={t.color} />;
+}
 
 /**
  * Pattern: put the matching shape in the empty slot, or the shape that comes next in a row.
@@ -21,7 +27,7 @@ export function MatchShape({ act, onDone }: ActivityProps<PatternActivity>) {
   const tries = useTries();
   const { shaking, shake } = useShake();
   const [selected, setSelected] = useState<string | null>(null);
-  const [placed, setPlaced] = useState<ShapeItem | null>(null);
+  const [placed, setPlaced] = useState<PatternThing | null>(null);
   const slotRef = useRef<HTMLDivElement>(null);
   const drag = useRef<Drag | null>(null);
   const busy = useRef(false);
@@ -108,9 +114,9 @@ export function MatchShape({ act, onDone }: ActivityProps<PatternActivity>) {
     <div className="match">
       <div className={`match-row${item.row ? ' seq' : ''}`}>
         {item.row ? (
-          item.row.map((r, k) => (
+          item.row.slice(0, item.gap ?? item.row.length).map((r, k) => (
             <div key={`${index}-row-${k}`} className="card target">
-              <Shape shape={r.shape} color={r.color} />
+              <Thing t={r} />
             </div>
           ))
         ) : item.target ? (
@@ -126,8 +132,14 @@ export function MatchShape({ act, onDone }: ActivityProps<PatternActivity>) {
           className={`card slot${selected ? ' ready' : ''}${placed ? ' right' : ''}`}
           onClick={() => selected && place(selected)}
         >
-          {placed ? <Shape shape={placed.shape} color={placed.color} /> : <span className="q">?</span>}
+          {placed ? <Thing t={placed} /> : <span className="q">?</span>}
         </div>
+        {item.row && item.gap !== undefined &&
+          item.row.slice(item.gap).map((r, k) => (
+            <div key={`${index}-after-${k}`} className="card target">
+              <Thing t={r} />
+            </div>
+          ))}
       </div>
       <div className="tray">
         {order.map((o) =>
@@ -148,9 +160,9 @@ export function MatchShape({ act, onDone }: ActivityProps<PatternActivity>) {
               onPointerUp={onUp}
               onPointerCancel={onUp}
               data-id={o.id}
-              aria-label={o.shape}
+              aria-label={label(o)}
             >
-              <Shape shape={o.shape} color={o.color} />
+              <Thing t={o} />
             </button>
           ),
         )}

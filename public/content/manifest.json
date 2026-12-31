@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-1",
+  "contentVersion": "2026.12.31-2",
   "units": [
     {
       "id": "L1-body-u01",
@@ -297,6 +297,17 @@
       },
       "path": "content/L2/animals/u02/unit.json",
       "sticker": "animal-homes"
+    },
+    {
+      "id": "L2-food-u02",
+      "level": 2,
+      "world": "yummy-food",
+      "title": {
+        "en": "I Am Hungry",
+        "vi": "Tớ đói rồi"
+      },
+      "path": "content/L2/yummy-food/u02/unit.json",
+      "sticker": "hungry-rice"
     }
   ],
   "comingSoon": []

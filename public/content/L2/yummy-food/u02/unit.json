@@ -1,0 +1,561 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-food-u02",
+  "level": 2,
+  "world": "yummy-food",
+  "title": {
+    "en": "I Am Hungry",
+    "vi": "Tớ đói rồi"
+  },
+  "patterns": [
+    "I am hungry, so I eat some {food}.",
+    "I am thirsty, so I drink some {drink}.",
+    "What do you eat for {meal}?"
+  ],
+  "vocab": [
+    "hungry",
+    "thirsty",
+    "eat",
+    "drink",
+    "rice",
+    "bread",
+    "water",
+    "juice",
+    "breakfast",
+    "lunch",
+    "full"
+  ],
+  "sticker": "hungry-rice",
+  "outro": {
+    "en": "Eat well and drink water every day. Bye-bye!",
+    "vi": "Ăn ngon và uống nước mỗi ngày nhé. Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. It is lunchtime!",
+            "vi": "Chào bạn! Tớ là Momo. Đến giờ ăn trưa rồi!"
+          }
+        },
+        {
+          "pose": "hungry",
+          "text": {
+            "en": "Are you hungry, Momo? Yes! I am hungry. My tummy says grr.",
+            "vi": "Momo đói không? Có! Tớ đói rồi. Bụng tớ kêu ục ục."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Are you hungry, Momo?",
+                "vi": "Momo đói không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes! I am hungry. My tummy says grr.",
+                "vi": "Có! Tớ đói rồi. Bụng tớ kêu ục ục."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "eat-rice",
+          "text": {
+            "en": "What do you eat? I am hungry, so I eat some rice.",
+            "vi": "Momo ăn gì thế? Tớ đói, nên tớ ăn cơm."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you eat?",
+                "vi": "Momo ăn gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am hungry, so I eat some rice.",
+                "vi": "Tớ đói, nên tớ ăn cơm."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "thirsty",
+          "text": {
+            "en": "It is so hot today! Yes, it is hot. I am thirsty.",
+            "vi": "Hôm nay nóng quá! Ừ, trời nóng. Tớ khát nước."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "It is so hot today!",
+                "vi": "Hôm nay nóng quá!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, it is hot. I am thirsty.",
+                "vi": "Ừ, trời nóng. Tớ khát nước."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "drink-water",
+          "text": {
+            "en": "What do you drink? I am thirsty, so I drink some water.",
+            "vi": "Momo uống gì thế? Tớ khát, nên tớ uống nước."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you drink?",
+                "vi": "Momo uống gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am thirsty, so I drink some water.",
+                "vi": "Tớ khát, nên tớ uống nước."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "Now I am full and happy. Thank you for the yummy food!",
+            "vi": "Giờ tớ no và vui rồi. Cảm ơn vì đồ ăn ngon nhé!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:hungry",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Are you hungry or thirsty? I am thirsty. I want some water."
+          },
+          "options": [
+            "hungry",
+            "thirsty"
+          ],
+          "answerId": "thirsty",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Are you hungry or thirsty?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am thirsty. I want some water."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you eat? I am hungry, so I eat some rice."
+          },
+          "options": [
+            "drink-water",
+            "eat-rice"
+          ],
+          "answerId": "eat-rice",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you eat?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am hungry, so I eat some rice."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you drink? I am thirsty, so I drink some water."
+          },
+          "options": [
+            "drink-water",
+            "eat-bread"
+          ],
+          "answerId": "drink-water",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you drink?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am thirsty, so I drink some water."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you eat for breakfast? I eat some bread for breakfast."
+          },
+          "options": [
+            "eat-rice",
+            "eat-bread"
+          ],
+          "answerId": "eat-bread",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you eat for breakfast?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I eat some bread for breakfast."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "skill": "math:sort",
+      "instruction": {
+        "en": "Do we eat it or drink it? Put each one in the right place.",
+        "vi": "Mình ăn hay uống nhỉ? Bé đặt mỗi thứ vào đúng chỗ nhé!"
+      },
+      "groups": [
+        {
+          "id": "eat",
+          "icon": "plate",
+          "label": {
+            "en": "to eat",
+            "vi": "để ăn"
+          }
+        },
+        {
+          "id": "drink",
+          "icon": "cup",
+          "label": {
+            "en": "to drink",
+            "vi": "để uống"
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "e1",
+          "icon": "rice",
+          "group": "eat"
+        },
+        {
+          "id": "e2",
+          "icon": "bread",
+          "group": "eat"
+        },
+        {
+          "id": "e3",
+          "icon": "banana",
+          "group": "eat"
+        },
+        {
+          "id": "d1",
+          "icon": "water-glass",
+          "group": "drink"
+        },
+        {
+          "id": "d2",
+          "icon": "juice",
+          "group": "drink"
+        },
+        {
+          "id": "d3",
+          "icon": "milk",
+          "group": "drink"
+        }
+      ],
+      "conclusion": {
+        "en": "We eat rice, bread and bananas. We drink water, juice and milk.",
+        "vi": "Mình ăn cơm, bánh mì và chuối. Mình uống nước, nước cam và sữa."
+      }
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I am hungry,"
+            },
+            {
+              "id": "w1",
+              "text": "so I eat"
+            },
+            {
+              "id": "w2",
+              "text": "some rice.",
+              "icon": "rice"
+            }
+          ],
+          "sentence": {
+            "en": "I am hungry, so I eat some rice.",
+            "vi": "Tớ đói, nên tớ ăn cơm."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I am thirsty,"
+            },
+            {
+              "id": "w1",
+              "text": "so I drink"
+            },
+            {
+              "id": "w2",
+              "text": "some juice.",
+              "icon": "juice"
+            }
+          ],
+          "sentence": {
+            "en": "I am thirsty, so I drink some juice.",
+            "vi": "Tớ khát, nên tớ uống nước cam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I am hungry, so I eat some rice.",
+          "vi": "Tớ đói, nên tớ ăn cơm."
+        },
+        {
+          "en": "I am thirsty, so I drink some water.",
+          "vi": "Tớ khát, nên tớ uống nước."
+        },
+        {
+          "en": "I eat some bread for breakfast.",
+          "vi": "Bữa sáng tớ ăn bánh mì."
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-missing",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "apple"
+            },
+            {
+              "id": "r2",
+              "icon": "banana"
+            },
+            {
+              "id": "r3",
+              "icon": "apple"
+            },
+            {
+              "id": "r4",
+              "icon": "apple"
+            },
+            {
+              "id": "r5",
+              "icon": "banana"
+            }
+          ],
+          "gap": 3,
+          "options": [
+            {
+              "id": "a",
+              "icon": "banana"
+            },
+            {
+              "id": "b",
+              "icon": "carrot"
+            },
+            {
+              "id": "c",
+              "icon": "apple"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Apple, banana, apple, banana, apple, banana! The banana was missing.",
+            "vi": "Táo, chuối, táo, chuối, táo, chuối! Còn thiếu quả chuối."
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "rice"
+            },
+            {
+              "id": "r2",
+              "icon": "water-glass"
+            },
+            {
+              "id": "r3",
+              "icon": "water-glass"
+            },
+            {
+              "id": "r4",
+              "icon": "rice"
+            },
+            {
+              "id": "r5",
+              "icon": "water-glass"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "rice"
+            },
+            {
+              "id": "b",
+              "icon": "water-glass"
+            },
+            {
+              "id": "c",
+              "icon": "bread"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Rice, water, water, rice, water, water! The water was missing.",
+            "vi": "Cơm, nước, nước, cơm, nước, nước! Còn thiếu cốc nước."
+          }
+        }
+      ]
+    },
+    {
+      "id": "puzzle",
+      "type": "puzzle",
+      "skill": "math:puzzle",
+      "instruction": {
+        "en": "Put the picture back together.",
+        "vi": "Bé ghép lại bức tranh nhé!"
+      },
+      "items": [
+        {
+          "pic": "eat-bread",
+          "pieces": 3,
+          "conclusion": {
+            "en": "I eat some bread for breakfast.",
+            "vi": "Bữa sáng tớ ăn bánh mì."
+          }
+        },
+        {
+          "pic": "eat-rice",
+          "pieces": 4,
+          "conclusion": {
+            "en": "I am hungry, so I eat some rice.",
+            "vi": "Tớ đói, nên tớ ăn cơm."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many glasses of juice? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy cốc nước cam nào?"
+          },
+          "object": "juice",
+          "count": 7,
+          "options": [
+            7,
+            6,
+            8
+          ],
+          "conclusion": {
+            "en": "Seven glasses of orange juice!",
+            "vi": "Bảy cốc nước cam!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many bowls of rice? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy bát cơm nào?"
+          },
+          "object": "rice",
+          "count": 9,
+          "options": [
+            9,
+            10,
+            8
+          ],
+          "conclusion": {
+            "en": "Nine bowls of rice! One, two, three, four, five, six, seven, eight, nine.",
+            "vi": "Chín bát cơm! Một, hai, ba, bốn, năm, sáu, bảy, tám, chín."
+          }
+        }
+      ]
+    }
+  ]
+}
