@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-14",
+  "contentVersion": "2026.12.31-15",
   "units": [
     {
       "id": "L1-body-u01",
@@ -440,6 +440,17 @@
       },
       "path": "content/L2/clothes-weather/u02/unit.json",
       "sticker": "dressed"
+    },
+    {
+      "id": "L2-school-u02",
+      "level": 2,
+      "world": "at-school",
+      "title": {
+        "en": "Can I Have the Red Crayon?",
+        "vi": "Cho tớ mượn bút sáp đỏ nhé?"
+      },
+      "path": "content/L2/at-school/u02/unit.json",
+      "sticker": "sharing"
     }
   ],
   "comingSoon": []
