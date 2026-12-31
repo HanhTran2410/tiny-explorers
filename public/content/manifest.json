@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2027.01.01-3",
+  "contentVersion": "2027.01.01-4",
   "units": [
     {
       "id": "L1-body-u01",
@@ -572,6 +572,17 @@
       },
       "path": "content/L2/clothes-weather/u03/unit.json",
       "sticker": "rainbow"
+    },
+    {
+      "id": "L2-school-u03",
+      "level": 2,
+      "world": "at-school",
+      "title": {
+        "en": "My Day at School",
+        "vi": "Một ngày ở trường"
+      },
+      "path": "content/L2/at-school/u03/unit.json",
+      "sticker": "school-day"
     }
   ],
   "comingSoon": []

@@ -27,6 +27,7 @@ const STICKERS: Record<string, { pic: Pic; bg: string; name: Say }> = {
   'clean-hands': { pic: 'wash-hands', bg: '#e3f1fb', name: { en: 'I wash my hands before I eat.', vi: 'Tớ rửa tay trước khi ăn.' } },
   'hungry-rice': { pic: 'eat-rice', bg: '#fff0d6', name: { en: 'I am hungry, so I eat some rice.', vi: 'Tớ đói, nên tớ ăn cơm.' } },
   'my-rooms': { pic: 'in-living', bg: '#fff3dc', name: { en: 'I watch TV in the living room.', vi: 'Tớ xem ti vi ở phòng khách.' } },
+  'school-day': { pic: 'class-sing', bg: '#fff3dc', name: { en: 'At school, we sing songs together.', vi: 'Ở trường, bọn tớ cùng hát.' } },
   'rainbow': { pic: 'see-rainbow', bg: '#e3f3ff', name: { en: 'It stops raining, and I see a rainbow!', vi: 'Trời tạnh mưa, và tớ thấy cầu vồng!' } },
   'there-are': { pic: 'table-cup-3', bg: '#e9f4f1', name: { en: 'There are three cups on the table.', vi: 'Có ba cái cốc trên bàn.' } },
   'whose': { pic: 'whose-dad', bg: '#e6effd', name: { en: 'Whose hat is this? It is Dad\'s hat.', vi: 'Mũ này của ai? Mũ của bố.' } },

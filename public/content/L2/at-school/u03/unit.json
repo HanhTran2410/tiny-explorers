@@ -1,0 +1,539 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-school-u03",
+  "level": 2,
+  "world": "at-school",
+  "title": {
+    "en": "My Day at School",
+    "vi": "Một ngày ở trường"
+  },
+  "patterns": [
+    "In the morning, I go to school.",
+    "Then we {do}.",
+    "After lunch, we take a nap."
+  ],
+  "vocab": [
+    "morning",
+    "afternoon",
+    "lunch",
+    "nap",
+    "sing",
+    "songs",
+    "teacher",
+    "say hello",
+    "pick up",
+    "then",
+    "after"
+  ],
+  "sticker": "school-day",
+  "outro": {
+    "en": "I love my school. See you tomorrow! Bye-bye!",
+    "vi": "Tớ yêu trường tớ. Hẹn gặp lại ngày mai! Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Come to school with me!",
+            "vi": "Chào bạn! Tớ là Momo. Đến trường cùng tớ nhé!"
+          }
+        },
+        {
+          "pose": "school",
+          "text": {
+            "en": "Where are you going, Momo? In the morning, I go to school. I say hello to my teacher.",
+            "vi": "Momo đi đâu thế? Buổi sáng, tớ đi học. Tớ chào cô giáo."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where are you going, Momo?",
+                "vi": "Momo đi đâu thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In the morning, I go to school. I say hello to my teacher.",
+                "vi": "Buổi sáng, tớ đi học. Tớ chào cô giáo."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "class-sing",
+          "text": {
+            "en": "What do you do in class? Then we sing songs together. La, la, la!",
+            "vi": "Ở lớp Momo làm gì? Rồi bọn tớ cùng hát. La, la, la!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do in class?",
+                "vi": "Ở lớp Momo làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Then we sing songs together. La, la, la!",
+                "vi": "Rồi bọn tớ cùng hát. La, la, la!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "eat-rice",
+          "text": {
+            "en": "Is it time for lunch? Yes! At noon, we eat lunch. I eat rice.",
+            "vi": "Đến giờ ăn trưa chưa? Rồi! Buổi trưa, bọn tớ ăn trưa. Tớ ăn cơm."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Is it time for lunch?",
+                "vi": "Đến giờ ăn trưa chưa?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes! At noon, we eat lunch. I eat rice.",
+                "vi": "Rồi! Buổi trưa, bọn tớ ăn trưa. Tớ ăn cơm."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "nap-time",
+          "text": {
+            "en": "What do you do after lunch? After lunch, we take a nap. Shh!",
+            "vi": "Ăn trưa xong Momo làm gì? Ăn trưa xong, bọn tớ ngủ trưa. Suỵt!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do after lunch?",
+                "vi": "Ăn trưa xong Momo làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "After lunch, we take a nap. Shh!",
+                "vi": "Ăn trưa xong, bọn tớ ngủ trưa. Suỵt!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "go-home",
+          "text": {
+            "en": "Who picks you up? In the afternoon, Mom picks me up. Bye-bye, school!",
+            "vi": "Ai đón Momo? Buổi chiều, mẹ đón tớ. Tạm biệt trường nhé!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who picks you up?",
+                "vi": "Ai đón Momo?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In the afternoon, Mom picks me up. Bye-bye, school!",
+                "vi": "Buổi chiều, mẹ đón tớ. Tạm biệt trường nhé!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:school-day",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What do you do after lunch? After lunch, we take a nap."
+          },
+          "options": [
+            "class-sing",
+            "nap-time",
+            "go-home"
+          ],
+          "answerId": "nap-time",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do after lunch?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "After lunch, we take a nap."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you do in class? We sing songs together."
+          },
+          "options": [
+            "class-sing",
+            "eat-rice"
+          ],
+          "answerId": "class-sing",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do in class?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "We sing songs together."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Who picks you up? Mom picks me up."
+          },
+          "options": [
+            "nap-time",
+            "go-home",
+            "class-sing"
+          ],
+          "answerId": "go-home",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who picks you up?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Mom picks me up."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you eat at noon? I eat rice for lunch."
+          },
+          "options": [
+            "eat-rice",
+            "nap-time"
+          ],
+          "answerId": "eat-rice",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you eat at noon?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I eat rice for lunch."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "logic:day-routine",
+      "instruction": {
+        "en": "What comes first? Tap the pictures in order.",
+        "vi": "Cái gì đến trước? Bé chạm các tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "sing",
+              "pic": "class-sing"
+            },
+            {
+              "id": "p1",
+              "text": "lunch",
+              "pic": "eat-rice"
+            },
+            {
+              "id": "p2",
+              "text": "nap",
+              "pic": "nap-time"
+            }
+          ],
+          "sentence": {
+            "en": "We sing, then we eat lunch, and then we take a nap.",
+            "vi": "Bọn tớ hát, rồi ăn trưa, rồi ngủ trưa."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "nap",
+              "pic": "nap-time"
+            },
+            {
+              "id": "p1",
+              "text": "home",
+              "pic": "go-home"
+            }
+          ],
+          "sentence": {
+            "en": "After my nap, Mom picks me up.",
+            "vi": "Ngủ trưa dậy, mẹ đón tớ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-abc",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "book"
+            },
+            {
+              "id": "r2",
+              "icon": "ball"
+            },
+            {
+              "id": "r3",
+              "icon": "teddy"
+            },
+            {
+              "id": "r4",
+              "icon": "book"
+            },
+            {
+              "id": "r5",
+              "icon": "ball"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "teddy"
+            },
+            {
+              "id": "b",
+              "icon": "book"
+            },
+            {
+              "id": "c",
+              "icon": "ball"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Book, ball, teddy! Book, ball, teddy!",
+            "vi": "Sách, bóng, gấu! Sách, bóng, gấu!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "book"
+            },
+            {
+              "id": "r2",
+              "icon": "book"
+            },
+            {
+              "id": "r3",
+              "icon": "ball"
+            },
+            {
+              "id": "r4",
+              "icon": "book"
+            },
+            {
+              "id": "r5",
+              "icon": "ball"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "ball"
+            },
+            {
+              "id": "b",
+              "icon": "book"
+            },
+            {
+              "id": "c",
+              "icon": "teddy"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Book, book, ball! Book, book, ball!",
+            "vi": "Sách, sách, bóng! Sách, sách, bóng!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "After lunch,"
+            },
+            {
+              "id": "w1",
+              "text": "we take"
+            },
+            {
+              "id": "w2",
+              "text": "a nap."
+            }
+          ],
+          "sentence": {
+            "en": "After lunch, we take a nap.",
+            "vi": "Ăn trưa xong, bọn tớ ngủ trưa."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "In the morning,"
+            },
+            {
+              "id": "w1",
+              "text": "I go"
+            },
+            {
+              "id": "w2",
+              "text": "to school."
+            }
+          ],
+          "sentence": {
+            "en": "In the morning, I go to school.",
+            "vi": "Buổi sáng, tớ đi học."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "In the morning, I go to school.",
+          "vi": "Buổi sáng, tớ đi học."
+        },
+        {
+          "en": "Then we sing songs together.",
+          "vi": "Rồi bọn tớ cùng hát."
+        },
+        {
+          "en": "After lunch, we take a nap.",
+          "vi": "Ăn trưa xong, bọn tớ ngủ trưa."
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many pencils? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy cây bút chì nào?"
+          },
+          "object": "pencil",
+          "count": 8,
+          "options": [
+            8,
+            9,
+            7
+          ],
+          "conclusion": {
+            "en": "Eight pencils for my class!",
+            "vi": "Tám cây bút chì cho lớp tớ!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many books? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quyển sách nào?"
+          },
+          "object": "book",
+          "count": 6,
+          "options": [
+            5,
+            6,
+            7
+          ],
+          "conclusion": {
+            "en": "Six books on the shelf!",
+            "vi": "Sáu quyển sách trên giá!"
+          }
+        }
+      ]
+    }
+  ]
+}
