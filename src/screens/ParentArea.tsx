@@ -80,6 +80,8 @@ const SKILL_NAMES: Record<string, string> = {
   'logic:helper-sort': 'Xếp đồ vào nhóm chữa bệnh / làm ra đồ ăn',
   'listening:birthday': 'Nghe câu How old are you? I am … years old',
   'logic:birthday-order': 'Xếp thứ tự ước – thổi nến – mở quà',
+  'listening:sick': 'Nghe câu What is wrong? I have a cold / a tummy ache',
+  'logic:sick-order': 'Xếp thứ tự ốm – uống thuốc – nghỉ – khỏe lại',
   'listening:turns': 'Nghe câu It is my turn / your turn',
   'logic:turn-order': 'Xếp thứ tự hỏi – chờ lượt – đến lượt',
   'listening:school-day': 'Nghe câu In the morning … / After lunch …',

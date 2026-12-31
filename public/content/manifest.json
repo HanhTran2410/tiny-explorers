@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2027.01.01-8",
+  "contentVersion": "2027.01.01-9",
   "units": [
     {
       "id": "L1-body-u01",
@@ -627,6 +627,17 @@
       },
       "path": "content/L2/festivals-fun/u03/unit.json",
       "sticker": "birthday"
+    },
+    {
+      "id": "L2-body-u03",
+      "level": 2,
+      "world": "me-and-my-body",
+      "title": {
+        "en": "I Have a Cold",
+        "vi": "Tớ bị cảm rồi"
+      },
+      "path": "content/L2/me-and-my-body/u03/unit.json",
+      "sticker": "feel-better"
     }
   ],
   "comingSoon": []

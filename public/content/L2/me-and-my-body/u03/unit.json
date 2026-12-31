@@ -1,0 +1,528 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-body-u03",
+  "level": 2,
+  "world": "me-and-my-body",
+  "title": {
+    "en": "I Have a Cold",
+    "vi": "Tớ bị cảm rồi"
+  },
+  "patterns": [
+    "What's wrong?",
+    "I have a cold. / I have a tummy ache.",
+    "I take my medicine and rest in bed.",
+    "Now I feel better!"
+  ],
+  "vocab": [
+    "wrong",
+    "cold",
+    "tummy ache",
+    "sneeze",
+    "medicine",
+    "spoon",
+    "rest",
+    "bed",
+    "feel better",
+    "sick"
+  ],
+  "sticker": "feel-better",
+  "outro": {
+    "en": "When I am sick, I rest. Now I feel better. Bye-bye!",
+    "vi": "Khi bị ốm, tớ nghỉ ngơi. Giờ tớ khỏe hơn rồi. Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "sad",
+          "text": {
+            "en": "Oh no! I do not feel well today.",
+            "vi": "Ôi không! Hôm nay tớ thấy không khỏe."
+          }
+        },
+        {
+          "pose": "have-cold",
+          "text": {
+            "en": "What's wrong, Momo? I have a cold. Achoo! My nose is red.",
+            "vi": "Momo bị sao thế? Tớ bị cảm. Hắt xì! Mũi tớ đỏ lên rồi."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What's wrong, Momo?",
+                "vi": "Momo bị sao thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I have a cold. Achoo! My nose is red.",
+                "vi": "Tớ bị cảm. Hắt xì! Mũi tớ đỏ lên rồi."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "tummy-ache",
+          "text": {
+            "en": "Does your tummy hurt too? Yes, I have a tummy ache. Ouch!",
+            "vi": "Momo có đau bụng không? Có, tớ bị đau bụng. Ui da!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Does your tummy hurt too?",
+                "vi": "Momo có đau bụng không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, I have a tummy ache. Ouch!",
+                "vi": "Có, tớ bị đau bụng. Ui da!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "take-medicine",
+          "text": {
+            "en": "What does Mom give you? I take my medicine on a spoon.",
+            "vi": "Mẹ cho Momo cái gì? Tớ uống thuốc bằng thìa."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What does Mom give you?",
+                "vi": "Mẹ cho Momo cái gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I take my medicine on a spoon.",
+                "vi": "Tớ uống thuốc bằng thìa."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "rest-bed",
+          "text": {
+            "en": "What do you do now? I rest in bed and sleep a lot.",
+            "vi": "Giờ Momo làm gì? Tớ nằm nghỉ trên giường và ngủ thật nhiều."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do now?",
+                "vi": "Giờ Momo làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I rest in bed and sleep a lot.",
+                "vi": "Tớ nằm nghỉ trên giường và ngủ thật nhiều."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "jump",
+          "text": {
+            "en": "The next day ... now I feel better! Hooray!",
+            "vi": "Hôm sau ... giờ tớ khỏe hơn rồi! Hoan hô!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:sick",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What's wrong, Momo? I have a cold. Achoo!"
+          },
+          "options": [
+            "tummy-ache",
+            "have-cold",
+            "rest-bed"
+          ],
+          "answerId": "have-cold",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What's wrong, Momo?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I have a cold. Achoo!"
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What's wrong, Momo? I have a tummy ache."
+          },
+          "options": [
+            "tummy-ache",
+            "take-medicine"
+          ],
+          "answerId": "tummy-ache",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What's wrong, Momo?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I have a tummy ache."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you do? I rest in bed."
+          },
+          "options": [
+            "have-cold",
+            "rest-bed"
+          ],
+          "answerId": "rest-bed",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I rest in bed."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you take? I take my medicine on a spoon."
+          },
+          "options": [
+            "rest-bed",
+            "jump",
+            "take-medicine"
+          ],
+          "answerId": "take-medicine",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you take?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I take my medicine on a spoon."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "logic:sick-order",
+      "instruction": {
+        "en": "What happens first? Tap the pictures in order.",
+        "vi": "Chuyện gì xảy ra trước? Bé chạm các tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "cold",
+              "pic": "have-cold"
+            },
+            {
+              "id": "p1",
+              "text": "medicine",
+              "pic": "take-medicine"
+            },
+            {
+              "id": "p2",
+              "text": "rest",
+              "pic": "rest-bed"
+            },
+            {
+              "id": "p3",
+              "text": "better",
+              "pic": "jump"
+            }
+          ],
+          "sentence": {
+            "en": "I have a cold. I take my medicine. I rest in bed. Now I feel better!",
+            "vi": "Tớ bị cảm. Tớ uống thuốc. Tớ nằm nghỉ. Giờ tớ khỏe hơn rồi!"
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "tummy ache",
+              "pic": "tummy-ache"
+            },
+            {
+              "id": "p1",
+              "text": "better",
+              "pic": "jump"
+            }
+          ],
+          "sentence": {
+            "en": "I have a tummy ache, and then I feel better.",
+            "vi": "Tớ bị đau bụng, rồi tớ khỏe lại."
+          }
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-abc",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "orange"
+            },
+            {
+              "id": "r2",
+              "icon": "water-glass"
+            },
+            {
+              "id": "r3",
+              "icon": "orange"
+            },
+            {
+              "id": "r4",
+              "icon": "water-glass"
+            },
+            {
+              "id": "r5",
+              "icon": "water-glass"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "water-glass"
+            },
+            {
+              "id": "b",
+              "icon": "orange"
+            },
+            {
+              "id": "c",
+              "icon": "bandage"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Orange, water! Good when you have a cold.",
+            "vi": "Cam, nước! Tốt khi bị cảm đấy."
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "bandage"
+            },
+            {
+              "id": "r2",
+              "icon": "bandage"
+            },
+            {
+              "id": "r3",
+              "icon": "stethoscope"
+            },
+            {
+              "id": "r4",
+              "icon": "bandage"
+            },
+            {
+              "id": "r5",
+              "icon": "bandage"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "bandage"
+            },
+            {
+              "id": "b",
+              "icon": "stethoscope"
+            },
+            {
+              "id": "c",
+              "icon": "orange"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Bandage, bandage, stethoscope!",
+            "vi": "Băng dán, băng dán, ống nghe!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I have"
+            },
+            {
+              "id": "w1",
+              "text": "a"
+            },
+            {
+              "id": "w2",
+              "text": "cold."
+            }
+          ],
+          "sentence": {
+            "en": "I have a cold.",
+            "vi": "Tớ bị cảm."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I take my medicine"
+            },
+            {
+              "id": "w1",
+              "text": "and rest"
+            },
+            {
+              "id": "w2",
+              "text": "in bed."
+            }
+          ],
+          "sentence": {
+            "en": "I take my medicine and rest in bed.",
+            "vi": "Tớ uống thuốc và nằm nghỉ trên giường."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "What's wrong?",
+          "vi": "Bạn bị sao thế?"
+        },
+        {
+          "en": "I have a cold.",
+          "vi": "Tớ bị cảm."
+        },
+        {
+          "en": "Now I feel better!",
+          "vi": "Giờ tớ khỏe hơn rồi!"
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "Oranges help you get better. How many oranges? Tap and count.",
+            "vi": "Cam giúp mau khỏe. Bé chạm và đếm xem có mấy quả cam nào?"
+          },
+          "object": "orange",
+          "count": 9,
+          "options": [
+            9,
+            8,
+            10
+          ],
+          "conclusion": {
+            "en": "Nine oranges for Momo!",
+            "vi": "Chín quả cam cho Momo!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many bandages? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy miếng băng dán nào?"
+          },
+          "object": "bandage",
+          "count": 6,
+          "options": [
+            6,
+            5,
+            7
+          ],
+          "conclusion": {
+            "en": "Six bandages in the doctor bag!",
+            "vi": "Sáu miếng băng dán trong túi bác sĩ!"
+          }
+        }
+      ]
+    }
+  ]
+}
