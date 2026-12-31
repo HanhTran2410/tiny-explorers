@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-21",
+  "contentVersion": "2026.12.31-22",
   "units": [
     {
       "id": "L1-body-u01",
@@ -517,6 +517,17 @@
       },
       "path": "content/L2/animals/u03/unit.json",
       "sticker": "can-fly"
+    },
+    {
+      "id": "L2-food-u03",
+      "level": 2,
+      "world": "yummy-food",
+      "title": {
+        "en": "Let's Make a Fruit Salad",
+        "vi": "Mình làm salad trái cây nhé"
+      },
+      "path": "content/L2/yummy-food/u03/unit.json",
+      "sticker": "fruit-salad"
     }
   ],
   "comingSoon": []

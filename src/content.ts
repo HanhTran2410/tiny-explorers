@@ -62,6 +62,7 @@ export type XmasPicId = 'plain-tree' | 'hang-balls' | 'put-star' | 'merry-xmas';
 export type XmasThing = 'ball-red' | 'ball-gold' | 'bell';
 export type HealthPicId = 'eat-veggies' | 'grow-strong';
 export type HealthThing = 'candy' | 'chips' | 'ice-cream' | 'every-day' | 'a-little';
+export type SaladPicId = 'wash-fruit' | 'cut-fruit' | 'mix-salad' | 'eat-salad';
 export type ShareThing = 'crayon-red' | 'crayon-yellow' | 'crayon-blue';
 export type ChorePicId = 'help-dishes' | 'help-plants' | 'toys-away' | 'set-table';
 export type TetPicId = 'tet-greet' | 'get-envelope' | 'peach-blossom' | 'rice-cake' | 'red-envelope';
@@ -93,7 +94,7 @@ export type SchoolPicId = 'school' | 'bag' | 'book' | 'pencil' | 'crayons';
 export type WeatherPicId = 'sunny' | 'rainy' | 'snowy' | 'windy' | 'hat' | 'umbrella' | 'boots' | 'coat' | 'scarf' | 'sunglasses';
 /** Level 2 sort: clothes, and the sun / rain / snow signs on the groups. */
 export type WeatherThing = 'hat' | 'umbrella' | 'boots' | 'coat' | 'scarf' | 'sunglasses' | 'sun' | 'rain' | 'snow';
-export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId | DoingPicId | SizePicId | GoPicId | PlayWithPicId | MoonPicId | CarePicId | HabitatPicId | MealPicId | TrafficPicId | ColorPicId | ShapePicId | FeedPicId | ToyPicId | SeePicId | TetPicId | ChorePicId | HousePicId | ClothesPicId | SharePicId | HidePicId | DayPicId | XmasPicId | HealthPicId;
+export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId | DoingPicId | SizePicId | GoPicId | PlayWithPicId | MoonPicId | CarePicId | HabitatPicId | MealPicId | TrafficPicId | ColorPicId | ShapePicId | FeedPicId | ToyPicId | SeePicId | TetPicId | ChorePicId | HousePicId | ClothesPicId | SharePicId | HidePicId | DayPicId | XmasPicId | HealthPicId | SaladPicId;
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
 export type ShapeItem = { id: string; shape: ShapeKind; color: string; size?: 'big' | 'small' };
