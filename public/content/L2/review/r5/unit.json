@@ -1,0 +1,555 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-review-r5",
+  "level": 2,
+  "world": "review",
+  "title": {
+    "en": "Review Time 9",
+    "vi": "Ôn tập 9"
+  },
+  "patterns": [
+    "In the morning, the sun comes up.",
+    "What does a {job} use?",
+    "I hang {color} balls on the tree.",
+    "I {eat / drink / sleep / play} ..., so I grow big and strong.",
+    "A {animal} can {verb}."
+  ],
+  "vocab": [
+    "Christmas",
+    "balls",
+    "bell",
+    "big",
+    "bird",
+    "book",
+    "but",
+    "can",
+    "can't",
+    "candy",
+    "chef",
+    "climb",
+    "comes up",
+    "cook",
+    "day",
+    "decorate"
+  ],
+  "sticker": "review-2-5",
+  "outro": {
+    "en": "Great job! You remember everything. Bye-bye!",
+    "vi": "Giỏi quá! Bạn nhớ hết rồi. Tạm biệt nhé!"
+  },
+  "review": [
+    "L2-garden-u02",
+    "L2-jobs-u02",
+    "L2-party-u02",
+    "L2-body-u02",
+    "L2-animals-u03"
+  ],
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Let's remember! We learned five lessons. Can you say them with me?",
+            "vi": "Mình cùng ôn lại nhé! Bọn mình đã học năm bài. Bạn nói cùng tớ nhé!"
+          }
+        },
+        {
+          "pose": "morning-sun",
+          "text": {
+            "en": "Good morning, Momo! What do you see? In the morning, the sun comes up. Wake up, garden!",
+            "vi": "Chào buổi sáng Momo! Cậu thấy gì thế? Buổi sáng, mặt trời mọc. Dậy thôi khu vườn ơi!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Good morning, Momo! What do you see?",
+                "vi": "Chào buổi sáng Momo! Cậu thấy gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In the morning, the sun comes up. Wake up, garden!",
+                "vi": "Buổi sáng, mặt trời mọc. Dậy thôi khu vườn ơi!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "doctor",
+          "text": {
+            "en": "What does a doctor use? A doctor uses a stethoscope to listen to your heart.",
+            "vi": "Bác sĩ dùng gì? Bác sĩ dùng ống nghe để nghe tim của bạn."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What does a doctor use?",
+                "vi": "Bác sĩ dùng gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A doctor uses a stethoscope to listen to your heart.",
+                "vi": "Bác sĩ dùng ống nghe để nghe tim của bạn."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "plain-tree",
+          "text": {
+            "en": "Look at this big tree! It is green and tall, but it has no decorations.",
+            "vi": "Nhìn cây thông to này! Cây xanh và cao, nhưng chưa có đồ trang trí."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Look at this big tree!",
+                "vi": "Nhìn cây thông to này!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is green and tall, but it has no decorations.",
+                "vi": "Cây xanh và cao, nhưng chưa có đồ trang trí."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "eat-veggies",
+          "text": {
+            "en": "What do you eat, Momo? I eat vegetables every day, like broccoli and carrots.",
+            "vi": "Momo ăn gì thế? Ngày nào tớ cũng ăn rau, như súp lơ và cà rốt."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you eat, Momo?",
+                "vi": "Momo ăn gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I eat vegetables every day, like broccoli and carrots.",
+                "vi": "Ngày nào tớ cũng ăn rau, như súp lơ và cà rốt."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "bird",
+          "text": {
+            "en": "I am a bird. What can I do? A bird can fly. You can fly high in the sky!",
+            "vi": "Tớ là chim. Tớ làm được gì nào? Chim bay được. Cậu bay cao trên trời!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "I am a bird. What can I do?",
+                "vi": "Tớ là chim. Tớ làm được gì nào?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A bird can fly. You can fly high in the sky!",
+                "vi": "Chim bay được. Cậu bay cao trên trời!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "clap",
+          "text": {
+            "en": "You remember so much! Now let us play.",
+            "vi": "Bạn nhớ nhiều quá! Giờ mình cùng chơi nhé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:review",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What do you see? In the morning, the sun comes up."
+          },
+          "options": [
+            "morning-sun",
+            "night-sky"
+          ],
+          "answerId": "morning-sun",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you see?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In the morning, the sun comes up."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Who uses a hose? A firefighter uses a hose to put out fires."
+          },
+          "options": [
+            "chef",
+            "firefighter",
+            "doctor"
+          ],
+          "answerId": "firefighter",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who uses a hose?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A firefighter uses a hose to put out fires."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What are you doing? I hang red and gold balls on the tree."
+          },
+          "options": [
+            "plain-tree",
+            "hang-balls"
+          ],
+          "answerId": "hang-balls",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What are you doing?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I hang red and gold balls on the tree."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you eat every day? I eat vegetables every day."
+          },
+          "options": [
+            "eat-veggies",
+            "kick-ball"
+          ],
+          "answerId": "eat-veggies",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you eat every day?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I eat vegetables every day."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Which one can fly? A bird can fly."
+          },
+          "options": [
+            "fish",
+            "bird",
+            "cow"
+          ],
+          "answerId": "bird",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Which one can fly?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A bird can fly."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "At night,"
+            },
+            {
+              "id": "w1",
+              "text": "I see"
+            },
+            {
+              "id": "w2",
+              "text": "the moon.",
+              "icon": "moon"
+            }
+          ],
+          "sentence": {
+            "en": "At night, I see the moon.",
+            "vi": "Buổi tối, tớ thấy mặt trăng."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "A doctor uses"
+            },
+            {
+              "id": "w1",
+              "text": "a stethoscope",
+              "icon": "stethoscope"
+            },
+            {
+              "id": "w2",
+              "text": "to listen to your heart."
+            }
+          ],
+          "sentence": {
+            "en": "A doctor uses a stethoscope to listen to your heart.",
+            "vi": "Bác sĩ dùng ống nghe để nghe tim của bạn."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I put"
+            },
+            {
+              "id": "w1",
+              "text": "a big star",
+              "icon": "star"
+            },
+            {
+              "id": "w2",
+              "text": "on top of the tree."
+            }
+          ],
+          "sentence": {
+            "en": "I put a big star on top of the tree.",
+            "vi": "Tớ gắn ngôi sao to lên ngọn cây."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "In the morning, the sun comes up.",
+          "vi": "Buổi sáng, mặt trời mọc."
+        },
+        {
+          "en": "I hang red and gold balls on the tree.",
+          "vi": "Tớ treo quả châu đỏ và vàng lên cây."
+        },
+        {
+          "en": "A bird can fly.",
+          "vi": "Chim bay được."
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-missing",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "fish"
+            },
+            {
+              "id": "r2",
+              "icon": "bird"
+            },
+            {
+              "id": "r3",
+              "icon": "fish"
+            },
+            {
+              "id": "r4",
+              "icon": "bird"
+            },
+            {
+              "id": "r5",
+              "icon": "bird"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "bird"
+            },
+            {
+              "id": "b",
+              "icon": "fish"
+            },
+            {
+              "id": "c",
+              "icon": "cow"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Fish, bird, fish, bird! Swim, fly, swim, fly!",
+            "vi": "Cá, chim, cá, chim! Bơi, bay, bơi, bay!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "cow"
+            },
+            {
+              "id": "r2",
+              "icon": "cow"
+            },
+            {
+              "id": "r3",
+              "icon": "bee"
+            },
+            {
+              "id": "r4",
+              "icon": "cow"
+            },
+            {
+              "id": "r5",
+              "icon": "cow"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "cow"
+            },
+            {
+              "id": "b",
+              "icon": "dog"
+            },
+            {
+              "id": "c",
+              "icon": "bee"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "Cow, cow, bee! Cow, cow, bee!",
+            "vi": "Bò, bò, ong! Bò, bò, ong!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many bandages? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy miếng băng dán nào?"
+          },
+          "object": "bandage",
+          "count": 7,
+          "options": [
+            7,
+            8,
+            6
+          ],
+          "conclusion": {
+            "en": "Seven bandages for the doctor!",
+            "vi": "Bảy miếng băng dán cho bác sĩ!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many fish can swim? Tap and count.",
+            "vi": "Có mấy con cá đang bơi? Bé chạm và đếm nhé!"
+          },
+          "object": "fish",
+          "count": 10,
+          "options": [
+            10,
+            9,
+            8
+          ],
+          "conclusion": {
+            "en": "Ten fish! Swim, swim, swim!",
+            "vi": "Mười con cá! Bơi, bơi, bơi!"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-review-r4",
+  "level": 2,
+  "world": "review",
+  "title": {
+    "en": "Review Time 8",
+    "vi": "Ôn tập 8"
+  },
+  "patterns": [
+    "I help {person} {job}.",
+    "Where do you {verb}?",
+    "First, I put on my {clothes}.",
+    "Can I have the {color} crayon, please?",
+    "Where are you?"
+  ],
+  "vocab": [
+    "bathroom",
+    "bedroom",
+    "behind",
+    "can I have",
+    "cook",
+    "count",
+    "crayon",
+    "dinner",
+    "dishes",
+    "draw",
+    "find",
+    "first",
+    "help",
+    "here I come",
+    "here you are",
+    "hide"
+  ],
+  "sticker": "review-2-4",
+  "outro": {
+    "en": "Great job! You remember everything. Bye-bye!",
+    "vi": "Giỏi quá! Bạn nhớ hết rồi. Tạm biệt nhé!"
+  },
+  "review": [
+    "L2-family-u02",
+    "L2-home-u01",
+    "L2-weather-u02",
+    "L2-school-u02",
+    "L2-play-u02"
+  ],
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Let's remember! We learned five lessons. Can you say them with me?",
+            "vi": "Mình cùng ôn lại nhé! Bọn mình đã học năm bài. Bạn nói cùng tớ nhé!"
+          }
+        },
+        {
+          "pose": "help-dishes",
+          "text": {
+            "en": "What are you doing, Momo? I help Mom wash the dishes.",
+            "vi": "Momo đang làm gì thế? Tớ giúp mẹ rửa bát."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What are you doing, Momo?",
+                "vi": "Momo đang làm gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I help Mom wash the dishes.",
+                "vi": "Tớ giúp mẹ rửa bát."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "in-living",
+          "text": {
+            "en": "What room is this? It is the living room. I watch TV in the living room.",
+            "vi": "Đây là phòng gì thế? Đây là phòng khách. Tớ xem ti vi ở phòng khách."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What room is this?",
+                "vi": "Đây là phòng gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is the living room. I watch TV in the living room.",
+                "vi": "Đây là phòng khách. Tớ xem ti vi ở phòng khách."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "put-shirt",
+          "text": {
+            "en": "What do you put on first, Momo? First, I put on my green shirt.",
+            "vi": "Momo mặc gì trước nào? Đầu tiên, tớ mặc áo màu xanh lá."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you put on first, Momo?",
+                "vi": "Momo mặc gì trước nào?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "First, I put on my green shirt.",
+                "vi": "Đầu tiên, tớ mặc áo màu xanh lá."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "give-crayon",
+          "text": {
+            "en": "Can I have the red crayon, please? Yes, here you are.",
+            "vi": "Cho tớ mượn bút sáp đỏ nhé? Ừ, của cậu đây."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Can I have the red crayon, please?",
+                "vi": "Cho tớ mượn bút sáp đỏ nhé?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, here you are.",
+                "vi": "Ừ, của cậu đây."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "count-ten",
+          "text": {
+            "en": "One, two, three, four, five, six, seven, eight, nine, ten! Ready or not, here I come! Shh! I am hiding.",
+            "vi": "Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Tớ đi tìm đây! Suỵt! Tớ đang trốn."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "One, two, three, four, five, six, seven, eight, nine, ten! Ready or not, here I come!",
+                "vi": "Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Tớ đi tìm đây!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Shh! I am hiding.",
+                "vi": "Suỵt! Tớ đang trốn."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "clap",
+          "text": {
+            "en": "You remember so much! Now let us play.",
+            "vi": "Bạn nhớ nhiều quá! Giờ mình cùng chơi nhé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:review",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "How do you help Mom? I help Mom wash the dishes."
+          },
+          "options": [
+            "help-plants",
+            "help-dishes"
+          ],
+          "answerId": "help-dishes",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How do you help Mom?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I help Mom wash the dishes."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where do you sleep? I sleep in the bedroom."
+          },
+          "options": [
+            "in-kitchen",
+            "in-bedroom"
+          ],
+          "answerId": "in-bedroom",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where do you sleep?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I sleep in the bedroom."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you put on first? First, I put on my shirt."
+          },
+          "options": [
+            "put-shirt",
+            "put-shoes"
+          ],
+          "answerId": "put-shirt",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you put on first?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "First, I put on my shirt."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Can I have the red crayon, please? Yes, here you are."
+          },
+          "options": [
+            "give-crayon",
+            "draw-sun"
+          ],
+          "answerId": "give-crayon",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Can I have the red crayon, please?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, here you are."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where are you, Momo? I am behind the tree."
+          },
+          "options": [
+            "next-to-tree",
+            "behind-tree",
+            "in-front-tree"
+          ],
+          "answerId": "behind-tree",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where are you, Momo?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am behind the tree."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I help Mom"
+            },
+            {
+              "id": "w1",
+              "text": "wash"
+            },
+            {
+              "id": "w2",
+              "text": "the dishes.",
+              "icon": "plate"
+            }
+          ],
+          "sentence": {
+            "en": "I help Mom wash the dishes.",
+            "vi": "Tớ giúp mẹ rửa bát."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I sleep"
+            },
+            {
+              "id": "w1",
+              "text": "in the"
+            },
+            {
+              "id": "w2",
+              "text": "bedroom.",
+              "icon": "bed-icon"
+            }
+          ],
+          "sentence": {
+            "en": "I sleep in the bedroom.",
+            "vi": "Tớ ngủ trong phòng ngủ."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "First,"
+            },
+            {
+              "id": "w1",
+              "text": "I put on"
+            },
+            {
+              "id": "w2",
+              "text": "my shirt.",
+              "icon": "shirt"
+            }
+          ],
+          "sentence": {
+            "en": "First, I put on my shirt.",
+            "vi": "Đầu tiên, tớ mặc áo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I help Mom wash the dishes.",
+          "vi": "Tớ giúp mẹ rửa bát."
+        },
+        {
+          "en": "First, I put on my shirt.",
+          "vi": "Đầu tiên, tớ mặc áo."
+        },
+        {
+          "en": "I am behind the tree.",
+          "vi": "Tớ ở sau cái cây."
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-abc",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "crayon-red"
+            },
+            {
+              "id": "r2",
+              "icon": "crayon-yellow"
+            },
+            {
+              "id": "r3",
+              "icon": "crayon-blue"
+            },
+            {
+              "id": "r4",
+              "icon": "crayon-red"
+            },
+            {
+              "id": "r5",
+              "icon": "crayon-yellow"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "crayon-red"
+            },
+            {
+              "id": "b",
+              "icon": "crayon-blue"
+            },
+            {
+              "id": "c",
+              "icon": "crayon-yellow"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Red, yellow, blue! Red, yellow, blue!",
+            "vi": "Đỏ, vàng, xanh! Đỏ, vàng, xanh!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "crayon-blue"
+            },
+            {
+              "id": "r2",
+              "icon": "crayon-red"
+            },
+            {
+              "id": "r3",
+              "icon": "crayon-blue"
+            },
+            {
+              "id": "r4",
+              "icon": "crayon-red"
+            },
+            {
+              "id": "r5",
+              "icon": "crayon-yellow"
+            }
+          ],
+          "gap": 2,
+          "options": [
+            {
+              "id": "a",
+              "icon": "crayon-yellow"
+            },
+            {
+              "id": "b",
+              "icon": "crayon-blue"
+            },
+            {
+              "id": "c",
+              "icon": "crayon-red"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Blue, red, yellow! Blue, red, yellow!",
+            "vi": "Xanh, đỏ, vàng! Xanh, đỏ, vàng!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many teddies? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con gấu bông nào?"
+          },
+          "object": "teddy",
+          "count": 7,
+          "options": [
+            7,
+            6,
+            8
+          ],
+          "conclusion": {
+            "en": "Seven teddies in my bedroom!",
+            "vi": "Bảy con gấu bông trong phòng ngủ của tớ!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "Count with Pip! How many birds? Tap and count.",
+            "vi": "Bé đếm cùng Pip nhé! Có mấy chú chim nào?"
+          },
+          "object": "bird",
+          "count": 10,
+          "options": [
+            10,
+            9,
+            8
+          ],
+          "conclusion": {
+            "en": "One, two, three, four, five, six, seven, eight, nine, ten! Ready or not, here I come!",
+            "vi": "Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Tớ đi tìm đây!"
+          }
+        }
+      ]
+    }
+  ]
+}

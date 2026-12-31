@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2027.01.01-9",
+  "contentVersion": "2027.01.01-10",
   "units": [
     {
       "id": "L1-body-u01",
@@ -57,6 +57,18 @@
       "sticker": "my-home"
     },
     {
+      "id": "L1-review-r1",
+      "level": 1,
+      "world": "review",
+      "title": {
+        "en": "Review Time 1",
+        "vi": "Ôn tập 1"
+      },
+      "path": "content/L1/review/r1/unit.json",
+      "sticker": "review-1-1",
+      "review": true
+    },
+    {
       "id": "L1-food-u01",
       "level": 1,
       "world": "yummy-food",
@@ -110,6 +122,18 @@
       },
       "path": "content/L1/things-that-go/u01/unit.json",
       "sticker": "vehicles"
+    },
+    {
+      "id": "L1-review-r2",
+      "level": 1,
+      "world": "review",
+      "title": {
+        "en": "Review Time 2",
+        "vi": "Ôn tập 2"
+      },
+      "path": "content/L1/review/r2/unit.json",
+      "sticker": "review-1-2",
+      "review": true
     },
     {
       "id": "L1-play-u01",
@@ -167,6 +191,18 @@
       "sticker": "colors"
     },
     {
+      "id": "L1-review-r3",
+      "level": 1,
+      "world": "review",
+      "title": {
+        "en": "Review Time 3",
+        "vi": "Ôn tập 3"
+      },
+      "path": "content/L1/review/r3/unit.json",
+      "sticker": "review-1-3",
+      "review": true
+    },
+    {
       "id": "L1-school-u02",
       "level": 1,
       "world": "at-school",
@@ -220,6 +256,18 @@
       },
       "path": "content/L1/my-family/u02/unit.json",
       "sticker": "good-morning"
+    },
+    {
+      "id": "L1-review-r4",
+      "level": 1,
+      "world": "review",
+      "title": {
+        "en": "Review Time 4",
+        "vi": "Ôn tập 4"
+      },
+      "path": "content/L1/review/r4/unit.json",
+      "sticker": "review-1-4",
+      "review": true
     },
     {
       "id": "L1-garden-u02",
@@ -299,6 +347,18 @@
       "sticker": "garden-grow"
     },
     {
+      "id": "L2-review-r1",
+      "level": 2,
+      "world": "review",
+      "title": {
+        "en": "Review Time 5",
+        "vi": "Ôn tập 5"
+      },
+      "path": "content/L2/review/r1/unit.json",
+      "sticker": "review-2-1",
+      "review": true
+    },
+    {
       "id": "L2-school-u01",
       "level": 2,
       "world": "at-school",
@@ -352,6 +412,18 @@
       },
       "path": "content/L2/jobs-helpers/u01/unit.json",
       "sticker": "who-helps"
+    },
+    {
+      "id": "L2-review-r2",
+      "level": 2,
+      "world": "review",
+      "title": {
+        "en": "Review Time 6",
+        "vi": "Ôn tập 6"
+      },
+      "path": "content/L2/review/r2/unit.json",
+      "sticker": "review-2-2",
+      "review": true
     },
     {
       "id": "L2-party-u01",
@@ -409,6 +481,18 @@
       "sticker": "stop-go"
     },
     {
+      "id": "L2-review-r3",
+      "level": 2,
+      "world": "review",
+      "title": {
+        "en": "Review Time 7",
+        "vi": "Ôn tập 7"
+      },
+      "path": "content/L2/review/r3/unit.json",
+      "sticker": "review-2-3",
+      "review": true
+    },
+    {
       "id": "L2-family-u02",
       "level": 2,
       "world": "my-family",
@@ -462,6 +546,18 @@
       },
       "path": "content/L2/playground/u02/unit.json",
       "sticker": "hide-seek"
+    },
+    {
+      "id": "L2-review-r4",
+      "level": 2,
+      "world": "review",
+      "title": {
+        "en": "Review Time 8",
+        "vi": "Ôn tập 8"
+      },
+      "path": "content/L2/review/r4/unit.json",
+      "sticker": "review-2-4",
+      "review": true
     },
     {
       "id": "L2-garden-u02",
@@ -519,6 +615,18 @@
       "sticker": "can-fly"
     },
     {
+      "id": "L2-review-r5",
+      "level": 2,
+      "world": "review",
+      "title": {
+        "en": "Review Time 9",
+        "vi": "Ôn tập 9"
+      },
+      "path": "content/L2/review/r5/unit.json",
+      "sticker": "review-2-5",
+      "review": true
+    },
+    {
       "id": "L2-food-u03",
       "level": 2,
       "world": "yummy-food",
@@ -574,6 +682,18 @@
       "sticker": "rainbow"
     },
     {
+      "id": "L2-review-r6",
+      "level": 2,
+      "world": "review",
+      "title": {
+        "en": "Review Time 10",
+        "vi": "Ôn tập 10"
+      },
+      "path": "content/L2/review/r6/unit.json",
+      "sticker": "review-2-6",
+      "review": true
+    },
+    {
       "id": "L2-school-u03",
       "level": 2,
       "world": "at-school",
@@ -627,6 +747,18 @@
       },
       "path": "content/L2/festivals-fun/u03/unit.json",
       "sticker": "birthday"
+    },
+    {
+      "id": "L2-review-r7",
+      "level": 2,
+      "world": "review",
+      "title": {
+        "en": "Review Time 11",
+        "vi": "Ôn tập 11"
+      },
+      "path": "content/L2/review/r7/unit.json",
+      "sticker": "review-2-7",
+      "review": true
     },
     {
       "id": "L2-body-u03",

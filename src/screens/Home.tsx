@@ -81,7 +81,7 @@ export function Home({ manifest, onOpenUnit, onParent }: Props) {
                   </div>
                 )}
                 <button
-                  className={`node${current ? ' current' : ''}${p?.completed ? ' done' : ''}${open ? '' : ' locked'}`}
+                  className={`node${u.review ? ' review' : ''}${current ? ' current' : ''}${p?.completed ? ' done' : ''}${open ? '' : ' locked'}`}
                   onClick={() => {
                     if (!open) {
                       sfx('wrong');
@@ -92,7 +92,7 @@ export function Home({ manifest, onOpenUnit, onParent }: Props) {
                     onOpenUnit(u);
                   }}
                 >
-                  <span className="star">{!open ? '🔒' : p?.completed ? '★' : '☆'}</span>
+                  <span className="star">{!open ? '🔒' : p?.completed ? '★' : u.review ? '🔁' : '☆'}</span>
                   <span className="label">{u.title.en}</span>
                   {lang === 'vi' && u.title.vi && <small>{u.title.vi}</small>}
                 </button>

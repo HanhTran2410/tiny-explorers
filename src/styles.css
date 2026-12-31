@@ -325,6 +325,11 @@ button {
 .node.current {
   animation: bob 1.6s ease-in-out infinite;
 }
+/* review lessons: a golden card so they stand out between the lessons */
+.node.review {
+  background: #fff6cf;
+  box-shadow: 0 8px 0 #f2d77a, 0 12px 24px rgba(74, 38, 24, 0.12);
+}
 .node.locked {
   background: #fbeee0;
   box-shadow: none;

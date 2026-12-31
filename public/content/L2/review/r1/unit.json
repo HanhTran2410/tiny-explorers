@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-review-r1",
+  "level": 2,
+  "world": "review",
+  "title": {
+    "en": "Review Time 5",
+    "vi": "Ôn tập 5"
+  },
+  "patterns": [
+    "Where is the {noun}?",
+    "Do you like {noun}s?",
+    "I have {number} {noun}s.",
+    "What is {person} doing?",
+    "What is this? It is a {noun}."
+  ],
+  "vocab": [
+    "apple",
+    "ball",
+    "banana",
+    "bed",
+    "bee",
+    "bird",
+    "birds",
+    "blanket",
+    "book",
+    "box",
+    "broccoli",
+    "butterfly",
+    "carrot",
+    "cat",
+    "cats",
+    "chair"
+  ],
+  "sticker": "review-2-1",
+  "outro": {
+    "en": "Great job! You remember everything. Bye-bye!",
+    "vi": "Giỏi quá! Bạn nhớ hết rồi. Tạm biệt nhé!"
+  },
+  "review": [
+    "L2-home-u03",
+    "L2-food-u01",
+    "L2-animals-u01",
+    "L2-family-u01",
+    "L2-garden-u01"
+  ],
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Let's remember! We learned five lessons. Can you say them with me?",
+            "vi": "Mình cùng ôn lại nhé! Bọn mình đã học năm bài. Bạn nói cùng tớ nhé!"
+          }
+        },
+        {
+          "pose": "bedroom",
+          "text": {
+            "en": "This is my bedroom.",
+            "vi": "Đây là phòng ngủ của tớ."
+          }
+        },
+        {
+          "pose": "like-apple",
+          "text": {
+            "en": "Do you like apples, Momo? Yes, I do. I like apples.",
+            "vi": "Momo có thích táo không? Có, tớ thích. Tớ thích táo."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Do you like apples, Momo?",
+                "vi": "Momo có thích táo không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, I do. I like apples.",
+                "vi": "Có, tớ thích. Tớ thích táo."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "many-dog-1",
+          "text": {
+            "en": "I have one dog. One dog. Woof!",
+            "vi": "Tớ có một con chó. Một con chó. Gâu gâu!"
+          }
+        },
+        {
+          "pose": "dad-reading",
+          "text": {
+            "en": "What is Dad doing? He is reading. Dad is reading a book.",
+            "vi": "Bố đang làm gì? Bố đang đọc. Bố đang đọc sách."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is Dad doing?",
+                "vi": "Bố đang làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "He is reading. Dad is reading a book.",
+                "vi": "Bố đang đọc. Bố đang đọc sách."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "seed",
+          "text": {
+            "en": "What is this? It is a seed. A little seed.",
+            "vi": "Cái gì đây? Đây là hạt. Một hạt nhỏ."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is this?",
+                "vi": "Cái gì đây?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is a seed. A little seed.",
+                "vi": "Đây là hạt. Một hạt nhỏ."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "clap",
+          "text": {
+            "en": "You remember so much! Now let us play.",
+            "vi": "Bạn nhớ nhiều quá! Giờ mình cùng chơi nhé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:review",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Where is the book? The book is under the chair."
+          },
+          "options": [
+            "book-under-chair",
+            "book-on-chair",
+            "book-in-box"
+          ],
+          "answerId": "book-under-chair",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where is the book?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The book is under the chair."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Do you like bananas? Yes, I do."
+          },
+          "options": [
+            "like-banana",
+            "nolike-banana",
+            "like-corn"
+          ],
+          "answerId": "like-banana",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Do you like bananas?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, I do."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How many cats do you have? I have two cats."
+          },
+          "options": [
+            "many-cat-1",
+            "many-cat-2",
+            "many-dog-2"
+          ],
+          "answerId": "many-cat-2",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How many cats do you have?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I have two cats."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What is Mom doing? She is reading."
+          },
+          "options": [
+            "mom-reading",
+            "mom-cooking",
+            "dad-reading"
+          ],
+          "answerId": "mom-reading",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is Mom doing?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "She is reading."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What is this? It is a sprout."
+          },
+          "options": [
+            "seed",
+            "sprout",
+            "bloom"
+          ],
+          "answerId": "sprout",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is this?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is a sprout."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "Teddy",
+              "icon": "teddy"
+            },
+            {
+              "id": "w1",
+              "text": "is"
+            },
+            {
+              "id": "w2",
+              "text": "in"
+            },
+            {
+              "id": "w3",
+              "text": "the box",
+              "icon": "box"
+            }
+          ],
+          "sentence": {
+            "en": "Teddy is in the box.",
+            "vi": "Teddy ở trong hộp."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "Do"
+            },
+            {
+              "id": "w1",
+              "text": "you"
+            },
+            {
+              "id": "w2",
+              "text": "like"
+            },
+            {
+              "id": "w3",
+              "text": "apples?",
+              "icon": "apple"
+            }
+          ],
+          "sentence": {
+            "en": "Do you like apples?",
+            "vi": "Bạn có thích táo không?"
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I"
+            },
+            {
+              "id": "w1",
+              "text": "have"
+            },
+            {
+              "id": "w2",
+              "text": "two"
+            },
+            {
+              "id": "w3",
+              "text": "cats."
+            }
+          ],
+          "sentence": {
+            "en": "I have two cats.",
+            "vi": "Tớ có hai con mèo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "Where is Teddy?",
+          "vi": "Teddy đâu rồi?"
+        },
+        {
+          "en": "One cat. Two cats.",
+          "vi": "Một con mèo. Hai con mèo."
+        },
+        {
+          "en": "What is this? It is a seed.",
+          "vi": "Cái gì đây? Đây là hạt."
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "type": "pattern",
+      "skill": "math:pattern",
+      "instruction": {
+        "en": "What comes next? Find it and put it in the box.",
+        "vi": "Tiếp theo là hình gì? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r2",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r3",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r4",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r5",
+              "shape": "heart",
+              "color": "#e8564a"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#4f9be8"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Heart, heart, star. Heart, heart, star!",
+            "vi": "Tim, tim, sao. Tim, tim, sao!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "circle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "r2",
+              "shape": "circle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "r3",
+              "shape": "square",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "r4",
+              "shape": "circle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "r5",
+              "shape": "circle",
+              "color": "#4f9be8"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "b",
+              "shape": "triangle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "c",
+              "shape": "square",
+              "color": "#5cbf6e"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "Circle, circle, square. Circle, circle, square!",
+            "vi": "Tròn, tròn, vuông. Tròn, tròn, vuông!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many carrots? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy củ cà rốt nào?"
+          },
+          "object": "carrot",
+          "count": 6,
+          "options": [
+            5,
+            6,
+            7
+          ],
+          "conclusion": {
+            "en": "Six carrots! I like carrots.",
+            "vi": "Sáu củ cà rốt! Tớ thích cà rốt."
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many flowers? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy bông hoa nào?"
+          },
+          "object": "flower",
+          "count": 8,
+          "options": [
+            7,
+            8,
+            9
+          ],
+          "conclusion": {
+            "en": "Eight flowers!",
+            "vi": "Tám bông hoa!"
+          }
+        }
+      ]
+    }
+  ]
+}

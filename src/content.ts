@@ -234,7 +234,8 @@ export type Unit = {
   activities: Activity[];
 };
 
-export type UnitEntry = { id: string; level: number; world: string; title: Say; path: string; sticker: string };
+/** review: a review lesson made from the lessons just before it (tools/units/review.py). */
+export type UnitEntry = { id: string; level: number; world: string; title: Say; path: string; sticker: string; review?: boolean };
 export type Manifest = { contentVersion: string; units: UnitEntry[]; comingSoon?: { title: Say }[] };
 
 const SUPPORTED_SCHEMA = 1;

@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-review-r4",
+  "level": 1,
+  "world": "review",
+  "title": {
+    "en": "Review Time 4",
+    "vi": "Ôn tập 4"
+  },
+  "patterns": [
+    "It is a {shape}.",
+    "The {animal} eats {food}.",
+    "I {verb} my {toy}.",
+    "The {vehicle} goes {sound}.",
+    "Good morning, {person}."
+  ],
+  "vocab": [
+    "ball",
+    "beep",
+    "big",
+    "bike",
+    "boat",
+    "bone",
+    "book",
+    "car",
+    "choo-choo",
+    "circle",
+    "dad",
+    "drink",
+    "eat",
+    "eats",
+    "good morning",
+    "good night"
+  ],
+  "sticker": "review-1-4",
+  "outro": {
+    "en": "Great job! You remember everything. Bye-bye!",
+    "vi": "Giỏi quá! Bạn nhớ hết rồi. Tạm biệt nhé!"
+  },
+  "review": [
+    "L1-school-u02",
+    "L1-animals-u02",
+    "L1-home-u02",
+    "L1-vehicles-u02",
+    "L1-family-u02"
+  ],
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Let's remember! We learned five lessons. Can you say them with me?",
+            "vi": "Mình cùng ôn lại nhé! Bọn mình đã học năm bài. Bạn nói cùng tớ nhé!"
+          }
+        },
+        {
+          "pose": "shape-circle",
+          "text": {
+            "en": "It is a circle. It is round.",
+            "vi": "Đây là hình tròn. Nó tròn xoe."
+          }
+        },
+        {
+          "pose": "feed-cow",
+          "text": {
+            "en": "The cow eats grass.",
+            "vi": "Con bò ăn cỏ."
+          }
+        },
+        {
+          "pose": "hug-teddy",
+          "text": {
+            "en": "I hug my teddy.",
+            "vi": "Tớ ôm gấu bông."
+          }
+        },
+        {
+          "pose": "car",
+          "text": {
+            "en": "The car goes beep, beep.",
+            "vi": "Ô tô kêu bíp bíp."
+          }
+        },
+        {
+          "pose": "grandma",
+          "text": {
+            "en": "Good morning, Grandma!",
+            "vi": "Cháu chào bà buổi sáng ạ!"
+          }
+        },
+        {
+          "pose": "clap",
+          "text": {
+            "en": "You remember so much! Now let us play.",
+            "vi": "Bạn nhớ nhiều quá! Giờ mình cùng chơi nhé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:review",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "It is a triangle."
+          },
+          "options": [
+            "shape-circle",
+            "shape-triangle"
+          ],
+          "answerId": "shape-triangle"
+        },
+        {
+          "prompt": {
+            "en": "The dog eats a bone."
+          },
+          "options": [
+            "feed-cow",
+            "feed-dog"
+          ],
+          "answerId": "feed-dog"
+        },
+        {
+          "prompt": {
+            "en": "I hug my teddy."
+          },
+          "options": [
+            "read-book",
+            "hug-teddy"
+          ],
+          "answerId": "hug-teddy"
+        },
+        {
+          "prompt": {
+            "en": "The train goes choo-choo."
+          },
+          "options": [
+            "car",
+            "train"
+          ],
+          "answerId": "train"
+        },
+        {
+          "prompt": {
+            "en": "Good morning, Grandma!"
+          },
+          "options": [
+            "dad",
+            "grandma"
+          ],
+          "answerId": "grandma"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "It is a circle.",
+          "vi": "Đây là hình tròn."
+        },
+        {
+          "en": "I hug my teddy.",
+          "vi": "Tớ ôm gấu bông."
+        },
+        {
+          "en": "Good morning, Grandma!",
+          "vi": "Cháu chào bà buổi sáng ạ!"
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "type": "pattern",
+      "skill": "math:pattern",
+      "instruction": {
+        "en": "What comes next? Find it and put it in the box.",
+        "vi": "Tiếp theo là hình gì? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "heart",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "r2",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r3",
+              "shape": "heart",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "r4",
+              "shape": "star",
+              "color": "#f5c02e"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "heart",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#4f9be8"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Heart, star, heart, star, heart!",
+            "vi": "Tim, sao, tim, sao, tim!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r2",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r3",
+              "shape": "square",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "r4",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r5",
+              "shape": "circle",
+              "color": "#e8564a"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "square",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "c",
+              "shape": "star",
+              "color": "#f5c02e"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Circle, circle, square! Circle, circle, square!",
+            "vi": "Tròn, tròn, vuông! Tròn, tròn, vuông!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-5",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many bones? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy khúc xương nào?"
+          },
+          "object": "bone",
+          "count": 5,
+          "options": [
+            5,
+            4,
+            3
+          ],
+          "conclusion": {
+            "en": "Five bones for the dog!",
+            "vi": "Năm khúc xương cho chú chó!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many people? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy người nào?"
+          },
+          "object": "family",
+          "count": 4,
+          "options": [
+            4,
+            3,
+            5
+          ],
+          "conclusion": {
+            "en": "Four people. I love my family!",
+            "vi": "Bốn người. Tớ yêu gia đình tớ!"
+          }
+        }
+      ]
+    }
+  ]
+}

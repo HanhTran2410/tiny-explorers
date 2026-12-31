@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-review-r2",
+  "level": 1,
+  "world": "review",
+  "title": {
+    "en": "Review Time 2",
+    "vi": "Ôn tập 2"
+  },
+  "patterns": [
+    "This is {a food}.",
+    "It is {weather}.",
+    "I have a {thing}.",
+    "The {animal} says {sound}.",
+    "The {thing} is big."
+  ],
+  "vocab": [
+    "apple",
+    "bag",
+    "banana",
+    "big",
+    "bike",
+    "bird",
+    "boat",
+    "book",
+    "boots",
+    "bus",
+    "car",
+    "cat",
+    "coat",
+    "cold",
+    "cow",
+    "crayons"
+  ],
+  "sticker": "review-1-2",
+  "outro": {
+    "en": "Great job! You remember everything. Bye-bye!",
+    "vi": "Giỏi quá! Bạn nhớ hết rồi. Tạm biệt nhé!"
+  },
+  "review": [
+    "L1-food-u01",
+    "L1-weather-u01",
+    "L1-school-u01",
+    "L1-animals-u01",
+    "L1-vehicles-u01"
+  ],
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Let's remember! We learned five lessons. Can you say them with me?",
+            "vi": "Mình cùng ôn lại nhé! Bọn mình đã học năm bài. Bạn nói cùng tớ nhé!"
+          }
+        },
+        {
+          "pose": "apple",
+          "text": {
+            "en": "This is an apple. I like apples.",
+            "vi": "Đây là quả táo. Tớ thích táo."
+          }
+        },
+        {
+          "pose": "sunny",
+          "text": {
+            "en": "It is sunny. I wear my hat.",
+            "vi": "Trời nắng. Tớ đội mũ."
+          }
+        },
+        {
+          "pose": "school",
+          "text": {
+            "en": "This is my school. I like my school.",
+            "vi": "Đây là trường của tớ. Tớ thích trường của tớ."
+          }
+        },
+        {
+          "pose": "dog",
+          "text": {
+            "en": "This is a dog. The dog says woof!",
+            "vi": "Đây là con chó. Con chó kêu gâu gâu!"
+          }
+        },
+        {
+          "pose": "bus",
+          "text": {
+            "en": "This is a bus. The bus is big.",
+            "vi": "Đây là xe buýt. Xe buýt to lắm."
+          }
+        },
+        {
+          "pose": "clap",
+          "text": {
+            "en": "You remember so much! Now let us play.",
+            "vi": "Bạn nhớ nhiều quá! Giờ mình cùng chơi nhé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:review",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "This is a banana. I like bananas."
+          },
+          "options": [
+            "apple",
+            "banana"
+          ],
+          "answerId": "banana"
+        },
+        {
+          "prompt": {
+            "en": "It is sunny. I wear my hat."
+          },
+          "options": [
+            "sunny",
+            "rainy"
+          ],
+          "answerId": "sunny"
+        },
+        {
+          "prompt": {
+            "en": "I have a bag."
+          },
+          "options": [
+            "bag",
+            "book"
+          ],
+          "answerId": "bag"
+        },
+        {
+          "prompt": {
+            "en": "This is a dog."
+          },
+          "options": [
+            "dog",
+            "cat"
+          ],
+          "answerId": "dog"
+        },
+        {
+          "prompt": {
+            "en": "This is a bus."
+          },
+          "options": [
+            "car",
+            "bus"
+          ],
+          "answerId": "bus"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I like apples.",
+          "vi": "Tớ thích táo."
+        },
+        {
+          "en": "I have a book.",
+          "vi": "Tớ có một quyển sách."
+        },
+        {
+          "en": "The bus is big.",
+          "vi": "Xe buýt to lắm."
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:big-small",
+      "instruction": {
+        "en": "Which one is small? Tap it.",
+        "vi": "Hình nào nhỏ? Bé chạm vào nhé!"
+      },
+      "items": [
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#e8564a",
+              "size": "small"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#e8564a"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "This circle is small.",
+            "vi": "Hình tròn này nhỏ."
+          }
+        },
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "star",
+              "color": "#f5c02e",
+              "size": "small"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "star",
+              "color": "#f5c02e"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "This star is small.",
+            "vi": "Ngôi sao này nhỏ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-3",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many umbrellas? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy cái ô nào?"
+          },
+          "object": "umbrella",
+          "count": 3,
+          "options": [
+            3,
+            2,
+            1
+          ],
+          "conclusion": {
+            "en": "Three umbrellas! It is rainy.",
+            "vi": "Ba cái ô! Trời mưa rồi."
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many cars? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc ô tô nào?"
+          },
+          "object": "car",
+          "count": 3,
+          "options": [
+            3,
+            1,
+            2
+          ],
+          "conclusion": {
+            "en": "Three cars. Beep, beep, beep!",
+            "vi": "Ba chiếc ô tô. Bim, bim, bim!"
+          }
+        }
+      ]
+    }
+  ]
+}

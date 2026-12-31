@@ -65,11 +65,21 @@ const STICKERS: Record<string, { pic: Pic; bg: string; name: Say }> = {
 
 const FALLBACK = { pic: 'happy' as Pic, bg: '#d8ecff', name: { en: 'Well done!', vi: 'Giỏi lắm!' } };
 
+// Review lessons (review-<level>-<n>) share one look, with Momo in a different pose each time.
+const REVIEW_POSES: Pic[] = ['clap', 'jump', 'happy', 'wave'];
+function lookup(id: string) {
+  const s = STICKERS[id];
+  if (s) return s;
+  const m = /^review-(\d+)-(\d+)$/.exec(id);
+  if (m) return { pic: REVIEW_POSES[Number(m[2]) % REVIEW_POSES.length], bg: '#fff3b0', name: { en: 'I remember! I can do it!', vi: 'Tớ nhớ rồi! Tớ làm được!' } };
+  return FALLBACK;
+}
+
 /** The sentence a sticker says when tapped. */
-export const stickerName = (id: string): Say => (STICKERS[id] ?? FALLBACK).name;
+export const stickerName = (id: string): Say => lookup(id).name;
 
 export function StickerBadge({ id, className = '', onTap }: { id: string; className?: string; onTap?: () => void }) {
-  const s = STICKERS[id] ?? FALLBACK;
+  const s = lookup(id);
   return (
     <div
       className={`sticker ${className}`}

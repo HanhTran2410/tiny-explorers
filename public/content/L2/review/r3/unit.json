@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-review-r3",
+  "level": 2,
+  "world": "review",
+  "title": {
+    "en": "Review Time 7",
+    "vi": "Ôn tập 7"
+  },
+  "patterns": [
+    "At Mid-Autumn Festival, we {verb} {things}.",
+    "I {do} before I {do}.",
+    "Where does the {animal} live?",
+    "I am hungry, so I eat some {food}.",
+    "The light is {color}, so the car {action}."
+  ],
+  "vocab": [
+    "Mid-Autumn Festival",
+    "after",
+    "before",
+    "boom",
+    "bread",
+    "breakfast",
+    "bright",
+    "brush",
+    "car",
+    "carry",
+    "clean",
+    "crab",
+    "cross",
+    "doghouse",
+    "drink",
+    "drum"
+  ],
+  "sticker": "review-2-3",
+  "outro": {
+    "en": "Great job! You remember everything. Bye-bye!",
+    "vi": "Giỏi quá! Bạn nhớ hết rồi. Tạm biệt nhé!"
+  },
+  "review": [
+    "L2-party-u01",
+    "L2-body-u01",
+    "L2-animals-u02",
+    "L2-food-u02",
+    "L2-vehicles-u02"
+  ],
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Let's remember! We learned five lessons. Can you say them with me?",
+            "vi": "Mình cùng ôn lại nhé! Bọn mình đã học năm bài. Bạn nói cùng tớ nhé!"
+          }
+        },
+        {
+          "pose": "full-moon",
+          "text": {
+            "en": "What do you see in the sky, Momo? I see a big, round moon. It is so bright!",
+            "vi": "Momo thấy gì trên trời thế? Tớ thấy ông trăng to và tròn. Sáng quá!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you see in the sky, Momo?",
+                "vi": "Momo thấy gì trên trời thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I see a big, round moon. It is so bright!",
+                "vi": "Tớ thấy ông trăng to và tròn. Sáng quá!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "wash-hands",
+          "text": {
+            "en": "What are you doing, Momo? I am washing my hands. I wash my hands before I eat.",
+            "vi": "Momo đang làm gì thế? Tớ đang rửa tay. Tớ rửa tay trước khi ăn."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What are you doing, Momo?",
+                "vi": "Momo đang làm gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am washing my hands. I wash my hands before I eat.",
+                "vi": "Tớ đang rửa tay. Tớ rửa tay trước khi ăn."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "live-sea",
+          "text": {
+            "en": "Where does the fish live? The fish lives in the water. It can swim.",
+            "vi": "Cá sống ở đâu nhỉ? Cá sống dưới nước. Cá biết bơi."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where does the fish live?",
+                "vi": "Cá sống ở đâu nhỉ?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The fish lives in the water. It can swim.",
+                "vi": "Cá sống dưới nước. Cá biết bơi."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "hungry",
+          "text": {
+            "en": "Are you hungry, Momo? Yes! I am hungry. My tummy says grr.",
+            "vi": "Momo đói không? Có! Tớ đói rồi. Bụng tớ kêu ục ục."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Are you hungry, Momo?",
+                "vi": "Momo đói không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes! I am hungry. My tummy says grr.",
+                "vi": "Có! Tớ đói rồi. Bụng tớ kêu ục ục."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "light-red",
+          "text": {
+            "en": "Why does the car stop? The light is red, so the car stops.",
+            "vi": "Sao xe lại dừng thế? Đèn đỏ, nên xe dừng lại."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Why does the car stop?",
+                "vi": "Sao xe lại dừng thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The light is red, so the car stops.",
+                "vi": "Đèn đỏ, nên xe dừng lại."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "clap",
+          "text": {
+            "en": "You remember so much! Now let us play.",
+            "vi": "Bạn nhớ nhiều quá! Giờ mình cùng chơi nhé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:review",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What do we do at Mid-Autumn Festival? We carry lanterns."
+          },
+          "options": [
+            "eat-mooncake",
+            "carry-lantern"
+          ],
+          "answerId": "carry-lantern",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do we do at Mid-Autumn Festival?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "We carry lanterns."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you do before you eat? I wash my hands before I eat."
+          },
+          "options": [
+            "take-bath",
+            "wash-hands"
+          ],
+          "answerId": "wash-hands",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do before you eat?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I wash my hands before I eat."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where does the fish live? The fish lives in the water."
+          },
+          "options": [
+            "live-farm",
+            "live-sea"
+          ],
+          "answerId": "live-sea",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where does the fish live?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The fish lives in the water."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Are you hungry or thirsty? I am thirsty. I want some water."
+          },
+          "options": [
+            "hungry",
+            "thirsty"
+          ],
+          "answerId": "thirsty",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Are you hungry or thirsty?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am thirsty. I want some water."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What color is the light? The light is red, so the car stops."
+          },
+          "options": [
+            "light-green",
+            "light-red"
+          ],
+          "answerId": "light-red",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What color is the light?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The light is red, so the car stops."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "At Mid-Autumn Festival,"
+            },
+            {
+              "id": "w1",
+              "text": "we carry"
+            },
+            {
+              "id": "w2",
+              "text": "lanterns."
+            }
+          ],
+          "sentence": {
+            "en": "At Mid-Autumn Festival, we carry lanterns.",
+            "vi": "Tết Trung thu, chúng mình rước đèn."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I wash my hands"
+            },
+            {
+              "id": "w1",
+              "text": "before"
+            },
+            {
+              "id": "w2",
+              "text": "I eat."
+            }
+          ],
+          "sentence": {
+            "en": "I wash my hands before I eat.",
+            "vi": "Tớ rửa tay trước khi ăn."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "The fish",
+              "icon": "fish"
+            },
+            {
+              "id": "w1",
+              "text": "lives"
+            },
+            {
+              "id": "w2",
+              "text": "in the water.",
+              "icon": "water"
+            }
+          ],
+          "sentence": {
+            "en": "The fish lives in the water.",
+            "vi": "Cá sống dưới nước."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "At Mid-Autumn Festival, we carry lanterns.",
+          "vi": "Tết Trung thu, chúng mình rước đèn."
+        },
+        {
+          "en": "The fish lives in the water.",
+          "vi": "Cá sống dưới nước."
+        },
+        {
+          "en": "The light is red, so the car stops.",
+          "vi": "Đèn đỏ, nên xe dừng lại."
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-missing",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "red-light"
+            },
+            {
+              "id": "r2",
+              "icon": "green-light"
+            },
+            {
+              "id": "r3",
+              "icon": "green-light"
+            },
+            {
+              "id": "r4",
+              "icon": "red-light"
+            },
+            {
+              "id": "r5",
+              "icon": "green-light"
+            }
+          ],
+          "gap": 2,
+          "options": [
+            {
+              "id": "a",
+              "icon": "green-light"
+            },
+            {
+              "id": "b",
+              "icon": "red-light"
+            },
+            {
+              "id": "c",
+              "icon": "yellow-light"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Red, green, red, green, red, green! The red light was missing.",
+            "vi": "Đỏ, xanh, đỏ, xanh, đỏ, xanh! Còn thiếu đèn đỏ."
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "green-light"
+            },
+            {
+              "id": "r2",
+              "icon": "yellow-light"
+            },
+            {
+              "id": "r3",
+              "icon": "red-light"
+            },
+            {
+              "id": "r4",
+              "icon": "green-light"
+            },
+            {
+              "id": "r5",
+              "icon": "red-light"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "red-light"
+            },
+            {
+              "id": "b",
+              "icon": "yellow-light"
+            },
+            {
+              "id": "c",
+              "icon": "green-light"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Green, yellow, red, green, yellow, red! The yellow light was missing.",
+            "vi": "Xanh, vàng, đỏ, xanh, vàng, đỏ! Còn thiếu đèn vàng."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many rubber ducks? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con vịt cao su nào?"
+          },
+          "object": "rubber-duck",
+          "count": 8,
+          "options": [
+            8,
+            7,
+            9
+          ],
+          "conclusion": {
+            "en": "Eight rubber ducks in my bath!",
+            "vi": "Tám con vịt cao su trong bồn tắm của tớ!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many cars stop at the red light? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc xe dừng đèn đỏ nào?"
+          },
+          "object": "car",
+          "count": 8,
+          "options": [
+            8,
+            7,
+            9
+          ],
+          "conclusion": {
+            "en": "Eight cars stop at the red light.",
+            "vi": "Tám chiếc xe dừng đèn đỏ."
+          }
+        }
+      ]
+    }
+  ]
+}
