@@ -9,11 +9,11 @@ const RED = '#e8564a';
 const BLUE = '#4f9be8';
 const YELLOW = '#f5c02e';
 
-function Grass() {
+export function Grass() {
   return <ellipse cx="100" cy="258" rx="98" ry="14" fill="#bfe3a5" />;
 }
 
-function Slide() {
+export function Slide() {
   return (
     <g>
       <Grass />
@@ -168,7 +168,7 @@ export function PlayIcon({ kind }: { kind: 'kite' | 'soccer' }) {
   );
 }
 
-function Sky() {
+export function Sky() {
   return (
     <g>
       <rect x="0" y="0" width="200" height="270" rx="24" fill="#e3f3ff" />

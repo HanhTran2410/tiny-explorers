@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2027.01.01-4",
+  "contentVersion": "2027.01.01-5",
   "units": [
     {
       "id": "L1-body-u01",
@@ -583,6 +583,17 @@
       },
       "path": "content/L2/at-school/u03/unit.json",
       "sticker": "school-day"
+    },
+    {
+      "id": "L2-play-u03",
+      "level": 2,
+      "world": "playground",
+      "title": {
+        "en": "Let's Take Turns",
+        "vi": "Mình chơi lần lượt nhé"
+      },
+      "path": "content/L2/playground/u03/unit.json",
+      "sticker": "take-turns"
     }
   ],
   "comingSoon": []
