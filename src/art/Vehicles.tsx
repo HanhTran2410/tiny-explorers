@@ -55,7 +55,7 @@ function Car() {
   );
 }
 
-function CarBody() {
+export function CarBody() {
   return (
     <g>
       <path d="M50 170 Q62 132 96 132 L122 132 Q146 132 158 170 Z" fill="#e8564a" />

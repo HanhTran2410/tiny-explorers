@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-2",
+  "contentVersion": "2026.12.31-3",
   "units": [
     {
       "id": "L1-body-u01",
@@ -308,6 +308,17 @@
       },
       "path": "content/L2/yummy-food/u02/unit.json",
       "sticker": "hungry-rice"
+    },
+    {
+      "id": "L2-vehicles-u02",
+      "level": 2,
+      "world": "things-that-go",
+      "title": {
+        "en": "Stop and Go",
+        "vi": "Dừng lại và đi"
+      },
+      "path": "content/L2/things-that-go/u02/unit.json",
+      "sticker": "stop-go"
     }
   ],
   "comingSoon": []

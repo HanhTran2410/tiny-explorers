@@ -1,0 +1,543 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-vehicles-u02",
+  "level": 2,
+  "world": "things-that-go",
+  "title": {
+    "en": "Stop and Go",
+    "vi": "Dừng lại và đi"
+  },
+  "patterns": [
+    "The light is {color}, so the car {action}.",
+    "I look left and right, and then I cross the road."
+  ],
+  "vocab": [
+    "light",
+    "red",
+    "yellow",
+    "green",
+    "stop",
+    "go",
+    "slow down",
+    "car",
+    "road",
+    "cross",
+    "left",
+    "right"
+  ],
+  "sticker": "stop-go",
+  "outro": {
+    "en": "Red means stop, and green means go. Bye-bye!",
+    "vi": "Đèn đỏ là dừng, đèn xanh là đi. Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Look at the cars on the road!",
+            "vi": "Chào bạn! Tớ là Momo. Nhìn những chiếc xe trên đường kìa!"
+          }
+        },
+        {
+          "pose": "light-red",
+          "text": {
+            "en": "Why does the car stop? The light is red, so the car stops.",
+            "vi": "Sao xe lại dừng thế? Đèn đỏ, nên xe dừng lại."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Why does the car stop?",
+                "vi": "Sao xe lại dừng thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The light is red, so the car stops.",
+                "vi": "Đèn đỏ, nên xe dừng lại."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "light-yellow",
+          "text": {
+            "en": "Now the light is yellow! The light is yellow, so the car slows down.",
+            "vi": "Giờ đèn vàng rồi! Đèn vàng, nên xe đi chậm lại."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Now the light is yellow!",
+                "vi": "Giờ đèn vàng rồi!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The light is yellow, so the car slows down.",
+                "vi": "Đèn vàng, nên xe đi chậm lại."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "light-green",
+          "text": {
+            "en": "Look! The car goes! The light is green, so the car goes.",
+            "vi": "Nhìn kìa! Xe đi rồi! Đèn xanh, nên xe đi."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Look! The car goes!",
+                "vi": "Nhìn kìa! Xe đi rồi!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The light is green, so the car goes.",
+                "vi": "Đèn xanh, nên xe đi."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "cross-road",
+          "text": {
+            "en": "How do you cross the road? I look left and right, and then I cross the road.",
+            "vi": "Momo qua đường thế nào? Tớ nhìn trái, nhìn phải, rồi tớ qua đường."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How do you cross the road?",
+                "vi": "Momo qua đường thế nào?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I look left and right, and then I cross the road.",
+                "vi": "Tớ nhìn trái, nhìn phải, rồi tớ qua đường."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "Red means stop. Green means go. I am safe on the road!",
+            "vi": "Đỏ là dừng. Xanh là đi. Tớ đi đường an toàn!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:stop-go",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What color is the light? The light is red, so the car stops."
+          },
+          "options": [
+            "light-green",
+            "light-red"
+          ],
+          "answerId": "light-red",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What color is the light?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The light is red, so the car stops."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What color is the light? The light is green, so the car goes."
+          },
+          "options": [
+            "light-green",
+            "light-yellow"
+          ],
+          "answerId": "light-green",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What color is the light?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The light is green, so the car goes."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What color is the light? The light is yellow, so the car slows down."
+          },
+          "options": [
+            "light-yellow",
+            "light-red"
+          ],
+          "answerId": "light-yellow",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What color is the light?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The light is yellow, so the car slows down."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you do? I look left and right, and then I cross the road."
+          },
+          "options": [
+            "light-green",
+            "cross-road"
+          ],
+          "answerId": "cross-road",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I look left and right, and then I cross the road."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "math:sequence",
+      "instruction": {
+        "en": "What comes first? Tap the lights in order.",
+        "vi": "Đèn nào sáng trước? Bé chạm các đèn theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "green, go",
+              "pic": "light-green"
+            },
+            {
+              "id": "p1",
+              "text": "yellow, slow down",
+              "pic": "light-yellow"
+            },
+            {
+              "id": "p2",
+              "text": "red, stop",
+              "pic": "light-red"
+            }
+          ],
+          "sentence": {
+            "en": "First the light is green, then yellow, then red.",
+            "vi": "Đầu tiên đèn xanh, rồi đèn vàng, sau đó đèn đỏ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "The light is red,",
+              "icon": "red-light"
+            },
+            {
+              "id": "w1",
+              "text": "so the car"
+            },
+            {
+              "id": "w2",
+              "text": "stops."
+            }
+          ],
+          "sentence": {
+            "en": "The light is red, so the car stops.",
+            "vi": "Đèn đỏ, nên xe dừng lại."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "The light is green,",
+              "icon": "green-light"
+            },
+            {
+              "id": "w1",
+              "text": "so the car"
+            },
+            {
+              "id": "w2",
+              "text": "goes."
+            }
+          ],
+          "sentence": {
+            "en": "The light is green, so the car goes.",
+            "vi": "Đèn xanh, nên xe đi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "The light is red, so the car stops.",
+          "vi": "Đèn đỏ, nên xe dừng lại."
+        },
+        {
+          "en": "The light is green, so the car goes.",
+          "vi": "Đèn xanh, nên xe đi."
+        },
+        {
+          "en": "I look left and right, and then I cross the road.",
+          "vi": "Tớ nhìn trái, nhìn phải, rồi tớ qua đường."
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-missing",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "red-light"
+            },
+            {
+              "id": "r2",
+              "icon": "green-light"
+            },
+            {
+              "id": "r3",
+              "icon": "green-light"
+            },
+            {
+              "id": "r4",
+              "icon": "red-light"
+            },
+            {
+              "id": "r5",
+              "icon": "green-light"
+            }
+          ],
+          "gap": 2,
+          "options": [
+            {
+              "id": "a",
+              "icon": "green-light"
+            },
+            {
+              "id": "b",
+              "icon": "red-light"
+            },
+            {
+              "id": "c",
+              "icon": "yellow-light"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Red, green, red, green, red, green! The red light was missing.",
+            "vi": "Đỏ, xanh, đỏ, xanh, đỏ, xanh! Còn thiếu đèn đỏ."
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "green-light"
+            },
+            {
+              "id": "r2",
+              "icon": "yellow-light"
+            },
+            {
+              "id": "r3",
+              "icon": "red-light"
+            },
+            {
+              "id": "r4",
+              "icon": "green-light"
+            },
+            {
+              "id": "r5",
+              "icon": "red-light"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "red-light"
+            },
+            {
+              "id": "b",
+              "icon": "yellow-light"
+            },
+            {
+              "id": "c",
+              "icon": "green-light"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Green, yellow, red, green, yellow, red! The yellow light was missing.",
+            "vi": "Xanh, vàng, đỏ, xanh, vàng, đỏ! Còn thiếu đèn vàng."
+          }
+        }
+      ]
+    },
+    {
+      "id": "maze",
+      "type": "maze",
+      "skill": "math:maze",
+      "instruction": {
+        "en": "Help Momo get to school. Stay on the path!",
+        "vi": "Bé giúp Momo đến trường nhé. Đi đúng đường nha!"
+      },
+      "items": [
+        {
+          "grid": [
+            "S.###",
+            "#.#..",
+            "#...#",
+            "###.G"
+          ],
+          "goal": "school",
+          "conclusion": {
+            "en": "I cross the road and walk to school.",
+            "vi": "Tớ qua đường và đi bộ đến trường."
+          }
+        },
+        {
+          "grid": [
+            "S..#..",
+            "#.##.#",
+            "#....#",
+            "##.#..",
+            "...#.G"
+          ],
+          "goal": "school",
+          "conclusion": {
+            "en": "I am at school. I am safe!",
+            "vi": "Tớ đến trường rồi. Tớ an toàn!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many cars stop at the red light? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc xe dừng đèn đỏ nào?"
+          },
+          "object": "car",
+          "count": 8,
+          "options": [
+            8,
+            7,
+            9
+          ],
+          "conclusion": {
+            "en": "Eight cars stop at the red light.",
+            "vi": "Tám chiếc xe dừng đèn đỏ."
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many bikes? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc xe đạp nào?"
+          },
+          "object": "bike",
+          "count": 10,
+          "options": [
+            10,
+            9,
+            8
+          ],
+          "conclusion": {
+            "en": "Ten bikes! One, two, three, four, five, six, seven, eight, nine, ten.",
+            "vi": "Mười chiếc xe đạp! Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười."
+          }
+        }
+      ]
+    }
+  ]
+}

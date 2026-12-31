@@ -1,4 +1,4 @@
-import type { MealPicId, HabitatPicId, CarePicId, MoonPicId, PlayWithPicId, GoPicId, AnimalPicId, BodyPart, FamilyMember, DoingPicId, FoodPicId, GardenPicId, GroupPicId, LikePicId, SizePicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
+import type { TrafficPicId, MealPicId, HabitatPicId, CarePicId, MoonPicId, PlayWithPicId, GoPicId, AnimalPicId, BodyPart, FamilyMember, DoingPicId, FoodPicId, GardenPicId, GroupPicId, LikePicId, SizePicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
 import { AnimalPic, GroupPic } from './Animals';
 import { RoomPic } from './Bedroom';
 import { DoingPic } from './Doing';
@@ -8,6 +8,7 @@ import { GardenPic } from './Garden';
 import { HabitatPic } from './Habitat';
 import { HomePic } from './Home';
 import { MealPic } from './Meals';
+import { TrafficPic } from './Traffic';
 import { JobPic } from './Jobs';
 import { LikePic } from './Likes';
 import { CarePic } from './Care';
@@ -44,6 +45,7 @@ const MOON: readonly string[] = ['full-moon', 'carry-lantern', 'eat-mooncake', '
 const CARE: readonly string[] = ['wash-hands', 'brush-teeth', 'take-bath'] satisfies CarePicId[];
 const HABITAT: readonly string[] = ['live-sea', 'live-farm', 'live-nest', 'live-doghouse'] satisfies HabitatPicId[];
 const MEALS: readonly string[] = ['hungry', 'thirsty', 'eat-rice', 'drink-water', 'eat-bread'] satisfies MealPicId[];
+const TRAFFIC: readonly string[] = ['light-red', 'light-yellow', 'light-green', 'cross-road'] satisfies TrafficPicId[];
 const GO = /^go-(bus|car|train|boat|walk)$/;
 const SIZE = /^(pencil-[1-3]|tower-[1-5])$/;
 const GROUP = /^many-(dog|cat|duck|bird)-[1-5]$/;
@@ -60,6 +62,7 @@ export function Picture({ pic, highlight = null, className = '' }: { pic: Pic; h
   if (CARE.includes(pic)) return <CarePic id={pic as CarePicId} className={className} />;
   if (HABITAT.includes(pic)) return <HabitatPic id={pic as HabitatPicId} className={className} />;
   if (MEALS.includes(pic)) return <MealPic id={pic as MealPicId} className={className} />;
+  if (TRAFFIC.includes(pic)) return <TrafficPic id={pic as TrafficPicId} className={className} />;
   if (GO.test(pic)) return <GoPic id={pic as GoPicId} className={className} />;
   if (SIZE.test(pic)) return <SizePic id={pic as SizePicId} className={className} />;
   if (GROUP.test(pic)) return <GroupPic id={pic as GroupPicId} className={className} />;
