@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-18",
+  "contentVersion": "2026.12.31-19",
   "units": [
     {
       "id": "L1-body-u01",
@@ -484,6 +484,17 @@
       },
       "path": "content/L2/jobs-helpers/u02/unit.json",
       "sticker": "helper-tools"
+    },
+    {
+      "id": "L2-party-u02",
+      "level": 2,
+      "world": "festivals-fun",
+      "title": {
+        "en": "Merry Christmas!",
+        "vi": "Giáng sinh vui vẻ!"
+      },
+      "path": "content/L2/festivals-fun/u02/unit.json",
+      "sticker": "xmas"
     }
   ],
   "comingSoon": []

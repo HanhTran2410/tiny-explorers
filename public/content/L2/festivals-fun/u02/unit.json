@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-party-u02",
+  "level": 2,
+  "world": "festivals-fun",
+  "title": {
+    "en": "Merry Christmas!",
+    "vi": "Giáng sinh vui vẻ!"
+  },
+  "patterns": [
+    "I hang {color} balls on the tree.",
+    "I put a big star on top of the tree.",
+    "Merry Christmas!"
+  ],
+  "vocab": [
+    "Christmas",
+    "tree",
+    "decorate",
+    "hang",
+    "balls",
+    "star",
+    "on top of",
+    "bell",
+    "gift",
+    "merry"
+  ],
+  "sticker": "xmas",
+  "outro": {
+    "en": "Merry Christmas, everyone! Bye-bye!",
+    "vi": "Giáng sinh vui vẻ, mọi người! Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. It is Christmas soon. Let us decorate the tree!",
+            "vi": "Chào bạn! Tớ là Momo. Sắp đến Giáng sinh rồi. Mình cùng trang trí cây thông nhé!"
+          }
+        },
+        {
+          "pose": "plain-tree",
+          "text": {
+            "en": "Look at this big tree! It is green and tall, but it has no decorations.",
+            "vi": "Nhìn cây thông to này! Cây xanh và cao, nhưng chưa có đồ trang trí."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Look at this big tree!",
+                "vi": "Nhìn cây thông to này!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is green and tall, but it has no decorations.",
+                "vi": "Cây xanh và cao, nhưng chưa có đồ trang trí."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "hang-balls",
+          "text": {
+            "en": "What are you doing, Momo? I hang red and gold balls on the tree.",
+            "vi": "Momo đang làm gì thế? Tớ treo quả châu đỏ và vàng lên cây."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What are you doing, Momo?",
+                "vi": "Momo đang làm gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I hang red and gold balls on the tree.",
+                "vi": "Tớ treo quả châu đỏ và vàng lên cây."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "put-star",
+          "text": {
+            "en": "What is the last thing? I put a big star on top of the tree. Jump!",
+            "vi": "Cái cuối cùng là gì? Tớ gắn ngôi sao to lên ngọn cây. Nhảy nào!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is the last thing?",
+                "vi": "Cái cuối cùng là gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I put a big star on top of the tree. Jump!",
+                "vi": "Tớ gắn ngôi sao to lên ngọn cây. Nhảy nào!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "merry-xmas",
+          "text": {
+            "en": "Wow! The tree is so pretty! Merry Christmas! There are gifts under the tree.",
+            "vi": "Oa! Cây thông đẹp quá! Giáng sinh vui vẻ! Có quà dưới gốc cây nữa."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Wow! The tree is so pretty!",
+                "vi": "Oa! Cây thông đẹp quá!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Merry Christmas! There are gifts under the tree.",
+                "vi": "Giáng sinh vui vẻ! Có quà dưới gốc cây nữa."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "Merry Christmas, everyone!",
+            "vi": "Giáng sinh vui vẻ, mọi người!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:xmas",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What are you doing? I hang red and gold balls on the tree."
+          },
+          "options": [
+            "plain-tree",
+            "hang-balls"
+          ],
+          "answerId": "hang-balls",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What are you doing?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I hang red and gold balls on the tree."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What are you doing? I put a big star on top of the tree."
+          },
+          "options": [
+            "put-star",
+            "hang-balls",
+            "merry-xmas"
+          ],
+          "answerId": "put-star",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What are you doing?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I put a big star on top of the tree."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where are the gifts? The gifts are under the tree."
+          },
+          "options": [
+            "plain-tree",
+            "merry-xmas",
+            "put-star"
+          ],
+          "answerId": "merry-xmas",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where are the gifts?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The gifts are under the tree."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Does the tree have decorations? No. It is green and tall, but it has no decorations."
+          },
+          "options": [
+            "plain-tree",
+            "merry-xmas"
+          ],
+          "answerId": "plain-tree",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Does the tree have decorations?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "No. It is green and tall, but it has no decorations."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "logic:decorate-order",
+      "instruction": {
+        "en": "What comes first? Tap the pictures in order.",
+        "vi": "Cái gì làm trước? Bé chạm các tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "tree",
+              "pic": "plain-tree"
+            },
+            {
+              "id": "p1",
+              "text": "balls",
+              "pic": "hang-balls"
+            },
+            {
+              "id": "p2",
+              "text": "star",
+              "pic": "put-star"
+            }
+          ],
+          "sentence": {
+            "en": "First the tree, then the balls, and last the star.",
+            "vi": "Đầu tiên là cây, rồi đến quả châu, cuối cùng là ngôi sao."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "star",
+              "pic": "put-star"
+            },
+            {
+              "id": "p1",
+              "text": "Merry Christmas!",
+              "pic": "merry-xmas"
+            }
+          ],
+          "sentence": {
+            "en": "I put the star on top, and then I say Merry Christmas!",
+            "vi": "Tớ gắn ngôi sao lên ngọn, rồi tớ nói Giáng sinh vui vẻ!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-missing",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "ball-red"
+            },
+            {
+              "id": "r2",
+              "icon": "ball-gold"
+            },
+            {
+              "id": "r3",
+              "icon": "ball-red"
+            },
+            {
+              "id": "r4",
+              "icon": "ball-gold"
+            },
+            {
+              "id": "r5",
+              "icon": "ball-red"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "bell"
+            },
+            {
+              "id": "b",
+              "icon": "ball-gold"
+            },
+            {
+              "id": "c",
+              "icon": "ball-red"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Red, gold, red, gold, red, gold!",
+            "vi": "Đỏ, vàng, đỏ, vàng, đỏ, vàng!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "ball-red"
+            },
+            {
+              "id": "r2",
+              "icon": "bell"
+            },
+            {
+              "id": "r3",
+              "icon": "star"
+            },
+            {
+              "id": "r4",
+              "icon": "ball-red"
+            },
+            {
+              "id": "r5",
+              "icon": "star"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "star"
+            },
+            {
+              "id": "b",
+              "icon": "ball-red"
+            },
+            {
+              "id": "c",
+              "icon": "bell"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "Ball, bell, star! Ball, bell, star!",
+            "vi": "Quả châu, chuông, ngôi sao! Quả châu, chuông, ngôi sao!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I put"
+            },
+            {
+              "id": "w1",
+              "text": "a big star",
+              "icon": "star"
+            },
+            {
+              "id": "w2",
+              "text": "on top of the tree."
+            }
+          ],
+          "sentence": {
+            "en": "I put a big star on top of the tree.",
+            "vi": "Tớ gắn ngôi sao to lên ngọn cây."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I hang"
+            },
+            {
+              "id": "w1",
+              "text": "red balls",
+              "icon": "ball-red"
+            },
+            {
+              "id": "w2",
+              "text": "on the tree."
+            }
+          ],
+          "sentence": {
+            "en": "I hang red balls on the tree.",
+            "vi": "Tớ treo quả châu đỏ lên cây."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I hang red and gold balls on the tree.",
+          "vi": "Tớ treo quả châu đỏ và vàng lên cây."
+        },
+        {
+          "en": "I put a big star on top of the tree.",
+          "vi": "Tớ gắn ngôi sao to lên ngọn cây."
+        },
+        {
+          "en": "Merry Christmas!",
+          "vi": "Giáng sinh vui vẻ!"
+        }
+      ]
+    },
+    {
+      "id": "puzzle",
+      "type": "puzzle",
+      "skill": "math:puzzle",
+      "instruction": {
+        "en": "Put the picture back together.",
+        "vi": "Bé ghép lại bức tranh nhé!"
+      },
+      "items": [
+        {
+          "pic": "merry-xmas",
+          "pieces": 3,
+          "conclusion": {
+            "en": "Merry Christmas! The tree is so pretty.",
+            "vi": "Giáng sinh vui vẻ! Cây thông đẹp quá."
+          }
+        },
+        {
+          "pic": "hang-balls",
+          "pieces": 4,
+          "conclusion": {
+            "en": "I hang red and gold balls on the tree.",
+            "vi": "Tớ treo quả châu đỏ và vàng lên cây."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many balls? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả châu nào?"
+          },
+          "object": "bauble",
+          "count": 8,
+          "options": [
+            8,
+            9,
+            7
+          ],
+          "conclusion": {
+            "en": "Eight balls for the tree!",
+            "vi": "Tám quả châu cho cây thông!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many gifts? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy hộp quà nào?"
+          },
+          "object": "gift",
+          "count": 10,
+          "options": [
+            10,
+            8,
+            9
+          ],
+          "conclusion": {
+            "en": "Ten gifts! Merry Christmas!",
+            "vi": "Mười hộp quà! Giáng sinh vui vẻ!"
+          }
+        }
+      ]
+    }
+  ]
+}
