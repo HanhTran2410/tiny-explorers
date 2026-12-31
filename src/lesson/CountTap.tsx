@@ -1,3 +1,4 @@
+import { EnvelopeIcon } from '../art/Tet';
 import { BoneIcon } from '../art/Feed';
 import { MealIcon } from '../art/Meals';
 import { CrabIcon } from '../art/Habitat';
@@ -75,6 +76,8 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
       return <CrabIcon />;
     case 'bone':
       return <BoneIcon />;
+    case 'envelope':
+      return <EnvelopeIcon />;
     case 'rice':
     case 'juice':
       return <MealIcon kind={kind} className="" />;

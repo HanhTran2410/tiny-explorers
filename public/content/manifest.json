@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-10",
+  "contentVersion": "2026.12.31-11",
   "units": [
     {
       "id": "L1-body-u01",
@@ -231,6 +231,17 @@
       },
       "path": "content/L1/nature-garden/u02/unit.json",
       "sticker": "garden-count"
+    },
+    {
+      "id": "L1-party-u02",
+      "level": 1,
+      "world": "festivals-fun",
+      "title": {
+        "en": "Happy New Year!",
+        "vi": "Chúc mừng năm mới!"
+      },
+      "path": "content/L1/festivals-fun/u02/unit.json",
+      "sticker": "tet"
     },
     {
       "id": "L2-home-u03",
