@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-12",
+  "contentVersion": "2026.12.31-13",
   "units": [
     {
       "id": "L1-body-u01",
@@ -418,6 +418,17 @@
       },
       "path": "content/L2/my-family/u02/unit.json",
       "sticker": "helper"
+    },
+    {
+      "id": "L2-home-u01",
+      "level": 2,
+      "world": "my-home",
+      "title": {
+        "en": "Rooms in My House",
+        "vi": "Các phòng trong nhà"
+      },
+      "path": "content/L2/my-home/u01/unit.json",
+      "sticker": "my-rooms"
     }
   ],
   "comingSoon": []

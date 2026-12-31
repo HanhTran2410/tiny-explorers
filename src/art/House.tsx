@@ -108,15 +108,24 @@ function Scene({ id }: { id: HousePicId }) {
       return (
         <g>
           <Room wall="#fff3dc" />
-          <rect x="60" y="34" width="84" height="56" rx="6" fill="#3a3f47" />
-          <rect x="66" y="40" width="72" height="44" rx="3" fill="#8fc8f5" />
-          <circle cx="90" cy="60" r="8" fill="#f5c02e" />
-          <path d="M66 84 L96 64 L120 78 L138 70 V84 Z" fill="#5cbf6e" />
-          <g transform="translate(10 150) scale(1.8)">
-            <SofaShape />
+          <rect x="10" y="186" width="74" height="36" rx="4" fill="#b07a4f" />
+          <rect x="16" y="196" width="62" height="4" rx="2" fill="#8a5a36" />
+          <rect x="44" y="176" width="8" height="12" fill="#3a3f47" />
+          <rect x="12" y="124" width="72" height="54" rx="6" fill="#3a3f47" />
+          <rect x="18" y="130" width="60" height="42" rx="3" fill="#8fc8f5" />
+          <circle cx="36" cy="146" r="7" fill="#f5c02e" />
+          <path d="M18 172 L44 152 L62 164 L78 156 V172 Z" fill="#5cbf6e" />
+          <g transform="translate(92 136) scale(1.06)">
+            <rect x="14" y="30" width="72" height="34" rx="12" fill="#4f9be8" />
           </g>
-          <g transform="translate(40 66) scale(0.6)">
-            <Momo pose="clap" asGroup />
+          <g transform="translate(88 82) scale(0.5)">
+            <Momo pose="happy" asGroup />
+          </g>
+          <g transform="translate(92 136) scale(1.06)">
+            <rect x="6" y="50" width="88" height="30" rx="12" fill="#3a78c4" />
+            <rect x="4" y="44" width="16" height="40" rx="8" fill="#4f9be8" />
+            <rect x="80" y="44" width="16" height="40" rx="8" fill="#4f9be8" />
+            <path d="M14 84 V94 M86 84 V94" stroke="#6b4331" strokeWidth="5" strokeLinecap="round" />
           </g>
         </g>
       );
