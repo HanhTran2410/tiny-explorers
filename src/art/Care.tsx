@@ -156,13 +156,13 @@ export function CarePic({ id, className = '' }: { id: CarePicId; className?: str
 }
 
 /** For counting: one toothbrush, or one rubber duck. */
-export function CareIcon({ kind }: { kind: 'toothbrush' | 'rubber-duck' }) {
+export function CareIcon({ kind, className }: { kind: 'toothbrush' | 'rubber-duck'; className?: string }) {
   return kind === 'toothbrush' ? (
-    <svg viewBox="0 0 100 100" aria-label="toothbrush">
+    <svg viewBox="0 0 100 100" className={className} aria-label="toothbrush">
       <ToothbrushShape />
     </svg>
   ) : (
-    <svg viewBox="-18 -20 42 32" aria-label="rubber duck">
+    <svg viewBox="-18 -20 42 32" className={className} aria-label="rubber duck">
       <RubberDuck x={0} y={0} />
     </svg>
   );

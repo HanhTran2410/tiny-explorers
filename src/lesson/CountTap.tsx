@@ -80,6 +80,7 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
       return <EnvelopeIcon />;
     case 'rice':
     case 'juice':
+    case 'cup':
       return <MealIcon kind={kind} className="" />;
     case 'butterfly':
     case 'bee':

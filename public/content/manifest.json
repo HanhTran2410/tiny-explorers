@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-11",
+  "contentVersion": "2026.12.31-12",
   "units": [
     {
       "id": "L1-body-u01",
@@ -407,6 +407,17 @@
       },
       "path": "content/L2/things-that-go/u02/unit.json",
       "sticker": "stop-go"
+    },
+    {
+      "id": "L2-family-u02",
+      "level": 2,
+      "world": "my-family",
+      "title": {
+        "en": "I Help at Home",
+        "vi": "Tớ giúp việc nhà"
+      },
+      "path": "content/L2/my-family/u02/unit.json",
+      "sticker": "helper"
     }
   ],
   "comingSoon": []

@@ -63,7 +63,20 @@ const step = async (label, fn) => {
 async function playUnit(u, ui) {
 unit = u; tag = u.id; acts = Object.fromEntries(unit.activities.map((a) => [a.type, a]));
 console.log('---', unit.id);
-if (ui === 0) await page.goto(URL, { waitUntil: 'networkidle0' });
+if (ui === 0) {
+  await page.goto(URL, { waitUntil: 'networkidle0' });
+  // A full run takes longer than a child's daily limit, so the test gets ten hours a day.
+  await page.evaluate(() => new Promise((res, rej) => {
+    const req = indexedDB.open('tiny-explorers', 1);
+    req.onupgradeneeded = () => req.result.createObjectStore('kv');
+    req.onsuccess = () => {
+      const tx = req.result.transaction('kv', 'readwrite');
+      tx.objectStore('kv').put({ langDefault: 'vi', lang: 'vi', langLocked: false, dailyLimitMin: 600, unlockAll: false }, 'settings');
+      tx.oncomplete = () => res(); tx.onerror = () => rej(tx.error);
+    };
+  }));
+  if (!process.env.SEED) await page.reload({ waitUntil: 'networkidle0' });
+}
 if (ui === 0 && process.env.SEED) {
   // Mark earlier units done so the first unit under test is the current one.
   await page.evaluate((ids) => new Promise((res, rej) => {
@@ -390,6 +403,18 @@ await step('parent area after 3 s hold', async () => {
   await page.$eval('.parent-panel', (el) => el.scrollTo(0, el.scrollHeight));
   await sleep(200);
   await shot('parent-bottom');
+});
+await step('learn the level again from the parent area', async () => {
+  page.once('dialog', (d) => d.accept());
+  await click(`.parent-panel .restart button[data-level="${unit.level}"]`);
+  await sleep(300);
+  await click('.parent-panel .close');
+  await page.waitForSelector('.home', { timeout: 3000 });
+  await sleep(300);
+  if (await page.$(`.album .sticker[data-sticker="${unit.sticker}"]`)) throw new Error('the sticker is still on the shelf');
+  const done = await page.$$eval('.node', (els, title) => els.find((el) => el.querySelector('.label')?.textContent === title)?.classList.contains('done'), unit.title.en);
+  if (done) throw new Error('the lesson still has its star');
+  await shot('level-restarted');
 });
 
 const spoken = await page.evaluate(() => window.__spoken);

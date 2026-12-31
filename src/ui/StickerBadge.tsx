@@ -26,6 +26,8 @@ const STICKERS: Record<string, { pic: Pic; bg: string; name: Say }> = {
   'mid-autumn': { pic: 'carry-lantern', bg: '#e6e9f8', name: { en: 'At Mid-Autumn Festival, we carry lanterns.', vi: 'Tết Trung thu, chúng mình rước đèn.' } },
   'clean-hands': { pic: 'wash-hands', bg: '#e3f1fb', name: { en: 'I wash my hands before I eat.', vi: 'Tớ rửa tay trước khi ăn.' } },
   'hungry-rice': { pic: 'eat-rice', bg: '#fff0d6', name: { en: 'I am hungry, so I eat some rice.', vi: 'Tớ đói, nên tớ ăn cơm.' } },
+  'my-rooms': { pic: 'in-living', bg: '#fff3dc', name: { en: 'I watch TV in the living room.', vi: 'Tớ xem ti vi ở phòng khách.' } },
+  'helper': { pic: 'help-plants', bg: '#e6f4ff', name: { en: 'I help Dad water the plants.', vi: 'Tớ giúp bố tưới cây.' } },
   'tet': { pic: 'red-envelope', bg: '#fff1e6', name: { en: 'Happy New Year! I get a red envelope.', vi: 'Chúc mừng năm mới! Tớ được lì xì.' } },
   'garden-count': { pic: 'see-butterfly-3', bg: '#e6f4ff', name: { en: 'I see three butterflies.', vi: 'Tớ thấy ba con bướm.' } },
   'good-morning': { pic: 'grandma', bg: '#fff0e6', name: { en: 'Good morning, Grandma!', vi: 'Cháu chào bà buổi sáng ạ!' } },

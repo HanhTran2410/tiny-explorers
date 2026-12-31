@@ -1,0 +1,530 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-family-u02",
+  "level": 2,
+  "world": "my-family",
+  "title": {
+    "en": "I Help at Home",
+    "vi": "Tớ giúp việc nhà"
+  },
+  "patterns": [
+    "I help {person} {job}.",
+    "I put my toys away.",
+    "First I ___, then I ___."
+  ],
+  "vocab": [
+    "help",
+    "wash",
+    "dishes",
+    "water",
+    "plants",
+    "put away",
+    "toys",
+    "set the table",
+    "dinner"
+  ],
+  "sticker": "helper",
+  "outro": {
+    "en": "I am a good helper. My family is happy! Bye-bye!",
+    "vi": "Tớ là người giúp việc giỏi. Cả nhà tớ vui lắm! Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. I like to help my family!",
+            "vi": "Chào bạn! Tớ là Momo. Tớ thích giúp đỡ gia đình!"
+          }
+        },
+        {
+          "pose": "help-dishes",
+          "text": {
+            "en": "What are you doing, Momo? I help Mom wash the dishes.",
+            "vi": "Momo đang làm gì thế? Tớ giúp mẹ rửa bát."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What are you doing, Momo?",
+                "vi": "Momo đang làm gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I help Mom wash the dishes.",
+                "vi": "Tớ giúp mẹ rửa bát."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "help-plants",
+          "text": {
+            "en": "Who are you helping now? I help Dad water the plants.",
+            "vi": "Giờ Momo giúp ai thế? Tớ giúp bố tưới cây."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who are you helping now?",
+                "vi": "Giờ Momo giúp ai thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I help Dad water the plants.",
+                "vi": "Tớ giúp bố tưới cây."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "toys-away",
+          "text": {
+            "en": "Wow, your room is so clean! I put my toys away in the box.",
+            "vi": "Ồ, phòng Momo sạch quá! Tớ cất đồ chơi vào hộp."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Wow, your room is so clean!",
+                "vi": "Ồ, phòng Momo sạch quá!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I put my toys away in the box.",
+                "vi": "Tớ cất đồ chơi vào hộp."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "set-table",
+          "text": {
+            "en": "Is it time for dinner? Yes! I set the table for dinner.",
+            "vi": "Đến giờ ăn tối rồi à? Đúng rồi! Tớ dọn bàn ăn tối."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Is it time for dinner?",
+                "vi": "Đến giờ ăn tối rồi à?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes! I set the table for dinner.",
+                "vi": "Đúng rồi! Tớ dọn bàn ăn tối."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "I am a good helper!",
+            "vi": "Tớ là người giúp việc giỏi!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:help",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "How do you help Mom? I help Mom wash the dishes."
+          },
+          "options": [
+            "help-plants",
+            "help-dishes"
+          ],
+          "answerId": "help-dishes",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How do you help Mom?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I help Mom wash the dishes."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How do you help Dad? I help Dad water the plants."
+          },
+          "options": [
+            "help-plants",
+            "set-table"
+          ],
+          "answerId": "help-plants",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How do you help Dad?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I help Dad water the plants."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where are your toys? I put my toys away in the box."
+          },
+          "options": [
+            "toys-away",
+            "help-dishes"
+          ],
+          "answerId": "toys-away",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where are your toys?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I put my toys away in the box."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you do before dinner? I set the table for dinner."
+          },
+          "options": [
+            "toys-away",
+            "set-table"
+          ],
+          "answerId": "set-table",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do before dinner?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I set the table for dinner."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "math:sequence",
+      "instruction": {
+        "en": "What comes first? Tap the pictures in order.",
+        "vi": "Việc nào làm trước? Bé chạm các tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "set the table",
+              "pic": "set-table"
+            },
+            {
+              "id": "p1",
+              "text": "eat",
+              "pic": "eat-rice"
+            },
+            {
+              "id": "p2",
+              "text": "wash the dishes",
+              "pic": "help-dishes"
+            }
+          ],
+          "sentence": {
+            "en": "First I set the table, then I eat, then I wash the dishes.",
+            "vi": "Đầu tiên tớ dọn bàn, rồi tớ ăn, sau đó tớ rửa bát."
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I help Mom"
+            },
+            {
+              "id": "w1",
+              "text": "wash"
+            },
+            {
+              "id": "w2",
+              "text": "the dishes.",
+              "icon": "plate"
+            }
+          ],
+          "sentence": {
+            "en": "I help Mom wash the dishes.",
+            "vi": "Tớ giúp mẹ rửa bát."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I put"
+            },
+            {
+              "id": "w1",
+              "text": "my toys"
+            },
+            {
+              "id": "w2",
+              "text": "away.",
+              "icon": "teddy"
+            }
+          ],
+          "sentence": {
+            "en": "I put my toys away.",
+            "vi": "Tớ cất đồ chơi đi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I help Mom wash the dishes.",
+          "vi": "Tớ giúp mẹ rửa bát."
+        },
+        {
+          "en": "I help Dad water the plants.",
+          "vi": "Tớ giúp bố tưới cây."
+        },
+        {
+          "en": "I set the table for dinner.",
+          "vi": "Tớ dọn bàn ăn tối."
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-missing",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "plate"
+            },
+            {
+              "id": "r2",
+              "icon": "cup"
+            },
+            {
+              "id": "r3",
+              "icon": "plate"
+            },
+            {
+              "id": "r4",
+              "icon": "plate"
+            },
+            {
+              "id": "r5",
+              "icon": "cup"
+            }
+          ],
+          "gap": 3,
+          "options": [
+            {
+              "id": "a",
+              "icon": "cup"
+            },
+            {
+              "id": "b",
+              "icon": "plate"
+            },
+            {
+              "id": "c",
+              "icon": "rice"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Plate, cup, plate, cup, plate, cup! The cup was missing.",
+            "vi": "Đĩa, cốc, đĩa, cốc, đĩa, cốc! Còn thiếu cái cốc."
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "teddy"
+            },
+            {
+              "id": "r2",
+              "icon": "ball"
+            },
+            {
+              "id": "r3",
+              "icon": "ball"
+            },
+            {
+              "id": "r4",
+              "icon": "teddy"
+            },
+            {
+              "id": "r5",
+              "icon": "ball"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "teddy"
+            },
+            {
+              "id": "b",
+              "icon": "ball"
+            },
+            {
+              "id": "c",
+              "icon": "car"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Teddy, ball, ball, teddy, ball, ball! The ball was missing.",
+            "vi": "Gấu, bóng, bóng, gấu, bóng, bóng! Còn thiếu quả bóng."
+          }
+        }
+      ]
+    },
+    {
+      "id": "puzzle",
+      "type": "puzzle",
+      "skill": "math:puzzle",
+      "instruction": {
+        "en": "Put the picture back together.",
+        "vi": "Bé ghép lại bức tranh nhé!"
+      },
+      "items": [
+        {
+          "pic": "toys-away",
+          "pieces": 3,
+          "conclusion": {
+            "en": "I put my toys away.",
+            "vi": "Tớ cất đồ chơi đi."
+          }
+        },
+        {
+          "pic": "help-plants",
+          "pieces": 4,
+          "conclusion": {
+            "en": "I help Dad water the plants.",
+            "vi": "Tớ giúp bố tưới cây."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many cups? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy cái cốc nào?"
+          },
+          "object": "cup",
+          "count": 8,
+          "options": [
+            8,
+            7,
+            9
+          ],
+          "conclusion": {
+            "en": "Eight cups on the table for dinner.",
+            "vi": "Tám cái cốc trên bàn ăn tối."
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many flowers? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy bông hoa nào?"
+          },
+          "object": "flower",
+          "count": 10,
+          "options": [
+            10,
+            9,
+            8
+          ],
+          "conclusion": {
+            "en": "Ten flowers! I water them all.",
+            "vi": "Mười bông hoa! Tớ tưới hết luôn."
+          }
+        }
+      ]
+    }
+  ]
+}

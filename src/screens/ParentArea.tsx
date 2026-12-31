@@ -73,6 +73,8 @@ const SKILL_NAMES: Record<string, string> = {
   'math:count-listen': 'Nghe số lượng, chọn tranh đúng',
   'vocab:tet': 'Từ vựng: Tết',
   'math:count-5': 'Đếm đến 5',
+  'listening:help': 'Nghe câu I help … (giúp việc nhà)',
+  'listening:rooms': 'Nghe câu I … in the bedroom / kitchen',
   'listening:before': 'Nghe câu before / after (trước / sau khi)',
   'listening:so': 'Nghe câu It is …, so I wear …',
   'grammar:plural': 'Số nhiều (-s)',
@@ -101,7 +103,23 @@ function updateText(u: UpdateState, contentVersion: string) {
 }
 
 export function ParentArea({ manifest, onClose }: { manifest: Manifest; onClose: () => void }) {
-  const { settings, progress, updateSettings, replaceAll } = useApp();
+  const { settings, progress, updateSettings, updateProgress, replaceAll } = useApp();
+  const levels = [...new Set(manifest.units.map((u) => u.level))];
+
+  /** Learn a level again: its lessons lose their stars, place and stickers, and lock again in order. */
+  const restartLevel = (level: number) => {
+    const units = manifest.units.filter((u) => u.level === level);
+    const done = units.filter((u) => progress.units[u.id]).length;
+    if (!window.confirm(`Xoá tiến độ của ${done} bài ở Level ${level} (cả ★ và sticker) để bé học lại từ đầu? Không lấy lại được.`)) return;
+    const ids = new Set(units.map((u) => u.id));
+    const stickers = new Set(units.map((u) => u.sticker));
+    updateProgress((p) => ({
+      ...p,
+      units: Object.fromEntries(Object.entries(p.units).filter(([id]) => !ids.has(id))),
+      stickers: p.stickers.filter((s) => !stickers.has(s)),
+      log: p.log.filter((a) => !ids.has(a.unit)),
+    }));
+  };
   const upd = useUpdateState();
   const [persisted, setPersisted] = useState<boolean | null>(null);
   const [message, setMessage] = useState('');
@@ -195,6 +213,13 @@ export function ParentArea({ manifest, onClose }: { manifest: Manifest; onClose:
             <input type="checkbox" checked={settings.unlockAll} onChange={(e) => updateSettings({ unlockAll: e.target.checked })} />
             Mở khoá tất cả bài (bỏ chọn để bé học lần lượt từng bài)
           </label>
+          <div className="seg restart">
+            {levels.map((l) => (
+              <button key={l} data-level={l} onClick={() => restartLevel(l)}>
+                ↺ Học lại Level {l}
+              </button>
+            ))}
+          </div>
           {manifest.units.map((u) => {
             const p = progress.units[u.id];
             return (
