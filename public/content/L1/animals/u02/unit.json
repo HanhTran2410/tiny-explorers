@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-animals-u02",
+  "level": 1,
+  "world": "animals",
+  "title": {
+    "en": "Feed the Animals",
+    "vi": "Cho con vật ăn"
+  },
+  "patterns": [
+    "The {animal} eats {food}.",
+    "The cat drinks milk."
+  ],
+  "vocab": [
+    "eat",
+    "eats",
+    "drink",
+    "grass",
+    "bone",
+    "milk",
+    "seeds",
+    "hungry"
+  ],
+  "sticker": "feed-animals",
+  "outro": {
+    "en": "The animals are full and happy. Bye-bye!",
+    "vi": "Các con vật no rồi và rất vui. Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. The animals are hungry!",
+            "vi": "Chào bạn! Tớ là Momo. Các con vật đói rồi!"
+          }
+        },
+        {
+          "pose": "feed-cow",
+          "text": {
+            "en": "The cow eats grass.",
+            "vi": "Con bò ăn cỏ."
+          }
+        },
+        {
+          "pose": "feed-dog",
+          "text": {
+            "en": "The dog eats a bone.",
+            "vi": "Chú chó ăn xương."
+          }
+        },
+        {
+          "pose": "feed-cat",
+          "text": {
+            "en": "The cat drinks milk.",
+            "vi": "Chú mèo uống sữa."
+          }
+        },
+        {
+          "pose": "feed-bird",
+          "text": {
+            "en": "The bird eats seeds.",
+            "vi": "Chú chim ăn hạt."
+          }
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "Yummy! The animals are happy.",
+            "vi": "Ngon quá! Các con vật vui lắm."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "vocab:animals",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "The dog eats a bone."
+          },
+          "options": [
+            "feed-cow",
+            "feed-dog"
+          ],
+          "answerId": "feed-dog"
+        },
+        {
+          "prompt": {
+            "en": "The cat drinks milk."
+          },
+          "options": [
+            "feed-cat",
+            "feed-bird"
+          ],
+          "answerId": "feed-cat"
+        },
+        {
+          "prompt": {
+            "en": "The bird eats seeds."
+          },
+          "options": [
+            "feed-dog",
+            "feed-bird"
+          ],
+          "answerId": "feed-bird"
+        },
+        {
+          "prompt": {
+            "en": "The cow eats grass."
+          },
+          "options": [
+            "feed-cow",
+            "feed-cat"
+          ],
+          "answerId": "feed-cow"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "The cow eats grass.",
+          "vi": "Con bò ăn cỏ."
+        },
+        {
+          "en": "The dog eats a bone.",
+          "vi": "Chú chó ăn xương."
+        },
+        {
+          "en": "The cat drinks milk.",
+          "vi": "Chú mèo uống sữa."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "type": "listen_pick",
+      "skill": "logic:what-eat",
+      "instruction": {
+        "en": "What does it eat? Listen and tap.",
+        "vi": "Con vật ăn gì nhỉ? Bé nghe rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "The cow is hungry. The cow eats grass."
+          },
+          "options": [
+            "food-bone",
+            "food-grass"
+          ],
+          "answerId": "food-grass",
+          "conclusion": {
+            "en": "Here you are, cow! Grass!",
+            "vi": "Của bò đây! Cỏ nè!"
+          }
+        },
+        {
+          "prompt": {
+            "en": "The dog is hungry. The dog eats a bone."
+          },
+          "options": [
+            "food-bone",
+            "food-seeds"
+          ],
+          "answerId": "food-bone",
+          "conclusion": {
+            "en": "Here you are, dog! A bone!",
+            "vi": "Của chó đây! Khúc xương nè!"
+          }
+        },
+        {
+          "prompt": {
+            "en": "The cat is thirsty. The cat drinks milk."
+          },
+          "options": [
+            "food-grass",
+            "food-milk-bowl"
+          ],
+          "answerId": "food-milk-bowl",
+          "conclusion": {
+            "en": "Here you are, cat! Milk!",
+            "vi": "Của mèo đây! Sữa nè!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-5",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many bones? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy khúc xương nào?"
+          },
+          "object": "bone",
+          "count": 5,
+          "options": [
+            5,
+            4,
+            3
+          ],
+          "conclusion": {
+            "en": "Five bones for the dog!",
+            "vi": "Năm khúc xương cho chú chó!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many birds? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chú chim nào?"
+          },
+          "object": "bird",
+          "count": 4,
+          "options": [
+            3,
+            4,
+            5
+          ],
+          "conclusion": {
+            "en": "Four birds eat seeds.",
+            "vi": "Bốn chú chim ăn hạt."
+          }
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern",
+      "instruction": {
+        "en": "What comes next? Find it and put it in the box.",
+        "vi": "Tiếp theo là gì? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "dog"
+            },
+            {
+              "id": "r2",
+              "icon": "cat"
+            },
+            {
+              "id": "r3",
+              "icon": "dog"
+            },
+            {
+              "id": "r4",
+              "icon": "cat"
+            },
+            {
+              "id": "r5",
+              "icon": "dog"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "cat"
+            },
+            {
+              "id": "b",
+              "icon": "cow"
+            },
+            {
+              "id": "c",
+              "icon": "dog"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Dog, cat, dog, cat, dog, cat!",
+            "vi": "Chó, mèo, chó, mèo, chó, mèo!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "cow"
+            },
+            {
+              "id": "r2",
+              "icon": "bird"
+            },
+            {
+              "id": "r3",
+              "icon": "cow"
+            },
+            {
+              "id": "r4",
+              "icon": "bird"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "bird"
+            },
+            {
+              "id": "b",
+              "icon": "cow"
+            },
+            {
+              "id": "c",
+              "icon": "fish"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Cow, bird, cow, bird, cow!",
+            "vi": "Bò, chim, bò, chim, bò!"
+          }
+        }
+      ]
+    }
+  ]
+}

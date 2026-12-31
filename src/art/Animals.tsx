@@ -40,7 +40,7 @@ export function Dog() {
   );
 }
 
-function Cat() {
+export function Cat() {
   const fur = '#9aa5b1';
   const light = '#e6eaee';
   return (

@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-5",
+  "contentVersion": "2026.12.31-6",
   "units": [
     {
       "id": "L1-body-u01",
@@ -176,6 +176,17 @@
       },
       "path": "content/L1/at-school/u02/unit.json",
       "sticker": "shapes"
+    },
+    {
+      "id": "L1-animals-u02",
+      "level": 1,
+      "world": "animals",
+      "title": {
+        "en": "Feed the Animals",
+        "vi": "Cho con vật ăn"
+      },
+      "path": "content/L1/animals/u02/unit.json",
+      "sticker": "feed-animals"
     },
     {
       "id": "L2-home-u03",

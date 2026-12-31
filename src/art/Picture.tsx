@@ -1,4 +1,4 @@
-import type { ShapePicId, ColorPicId, TrafficPicId, MealPicId, HabitatPicId, CarePicId, MoonPicId, PlayWithPicId, GoPicId, AnimalPicId, BodyPart, FamilyMember, DoingPicId, FoodPicId, GardenPicId, GroupPicId, LikePicId, SizePicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
+import type { FeedPicId, ShapePicId, ColorPicId, TrafficPicId, MealPicId, HabitatPicId, CarePicId, MoonPicId, PlayWithPicId, GoPicId, AnimalPicId, BodyPart, FamilyMember, DoingPicId, FoodPicId, GardenPicId, GroupPicId, LikePicId, SizePicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
 import { AnimalPic, GroupPic } from './Animals';
 import { RoomPic } from './Bedroom';
 import { DoingPic } from './Doing';
@@ -10,6 +10,7 @@ import { HomePic } from './Home';
 import { MealPic } from './Meals';
 import { ColorPic } from './Colors';
 import { ShapePic } from './Shapes';
+import { FeedPic } from './Feed';
 import { TrafficPic } from './Traffic';
 import { JobPic } from './Jobs';
 import { LikePic } from './Likes';
@@ -65,6 +66,7 @@ export function Picture({ pic, highlight = null, className = '' }: { pic: Pic; h
   if (HABITAT.includes(pic)) return <HabitatPic id={pic as HabitatPicId} className={className} />;
   if (MEALS.includes(pic)) return <MealPic id={pic as MealPicId} className={className} />;
   if (TRAFFIC.includes(pic)) return <TrafficPic id={pic as TrafficPicId} className={className} />;
+  if (/^(feed-(cow|dog|cat|bird)|food-(grass|bone|seeds|milk-bowl))$/.test(pic)) return <FeedPic id={pic as FeedPicId} className={className} />;
   if (/^shape-(circle|square|triangle|star|heart)$/.test(pic)) return <ShapePic id={pic as ShapePicId} className={className} />;
   if (pic === 'paints') return <ColorPic id={pic as ColorPicId} className={className} />;
   if (GO.test(pic)) return <GoPic id={pic as GoPicId} className={className} />;
