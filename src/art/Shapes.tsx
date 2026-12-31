@@ -1,4 +1,4 @@
-import type { ShapeKind } from '../content';
+import type { ShapeKind, ShapePicId } from '../content';
 
 function starPath(cx: number, cy: number, outer: number, inner: number) {
   const pts: string[] = [];
@@ -13,16 +13,51 @@ function starPath(cx: number, cy: number, outer: number, inner: number) {
 const STAR = starPath(50, 54, 44, 19);
 const HEART = 'M50 88 C12 62 8 32 28 20 C40 13 50 22 50 32 C50 22 60 13 72 20 C92 32 88 62 50 88Z';
 
-export function Shape({ shape, color, size = 'big' }: { shape: ShapeKind; color: string; size?: 'big' | 'small' }) {
+/** The shape itself in a 100 x 100 box. */
+function ShapeGeom({ shape, color }: { shape: ShapeKind; color: string }) {
   const common = { fill: color, stroke: 'rgba(0,0,0,0.18)', strokeWidth: 4, strokeLinejoin: 'round' as const };
   return (
-    <svg viewBox="0 0 100 100" className="shape" aria-label={size === 'small' ? `small ${shape}` : shape}>
-      <g transform={size === 'small' ? 'translate(50 50) scale(0.5) translate(-50 -50)' : undefined}>
+    <>
       {shape === 'circle' && <circle cx="50" cy="50" r="40" {...common} />}
       {shape === 'square' && <rect x="12" y="12" width="76" height="76" rx="10" {...common} />}
       {shape === 'triangle' && <path d="M50 10 L92 86 L8 86 Z" {...common} />}
       {shape === 'star' && <path d={STAR} {...common} />}
       {shape === 'heart' && <path d={HEART} {...common} />}
+    </>
+  );
+}
+
+export function Shape({ shape, color, size = 'big' }: { shape: ShapeKind; color: string; size?: 'big' | 'small' }) {
+  return (
+    <svg viewBox="0 0 100 100" className="shape" aria-label={size === 'small' ? `small ${shape}` : shape}>
+      <g transform={size === 'small' ? 'translate(50 50) scale(0.5) translate(-50 -50)' : undefined}>
+        <ShapeGeom shape={shape} color={color} />
+      </g>
+    </svg>
+  );
+}
+
+const PIC_COLOR: Record<ShapeKind, string> = { circle: '#e8564a', square: '#4f9be8', triangle: '#5cbf6e', star: '#f5c02e', heart: '#ff6f91' };
+// Where the face sits on each shape, so it stays inside: [x, y].
+const FACE: Record<ShapeKind, [number, number]> = { circle: [50, 50], square: [50, 50], triangle: [50, 64], star: [50, 56], heart: [50, 48] };
+
+/** "Circle, Square": one big friendly shape with a face, in the 200 x 270 picture box. */
+export function ShapePic({ id, className = '' }: { id: ShapePicId; className?: string }) {
+  const shape = id.slice(6) as ShapeKind;
+  const [fx, fy] = FACE[shape];
+  return (
+    <svg viewBox="0 0 200 270" className={`momo shape-pic ${id} ${className}`} role="img" aria-label={id}>
+      <rect x="0" y="0" width="200" height="270" rx="24" fill="#fff6e8" />
+      <ellipse cx="100" cy="236" rx="70" ry="9" fill="#000" opacity="0.06" />
+      <g transform="translate(10 50) scale(1.8)">
+        <ShapeGeom shape={shape} color={PIC_COLOR[shape]} />
+        <g transform={`translate(${fx} ${fy})`}>
+          <circle cx="-10" cy="-4" r="4" fill="#3a2418" />
+          <circle cx="10" cy="-4" r="4" fill="#3a2418" />
+          <circle cx="-8.6" cy="-5.4" r="1.4" fill="#fff" />
+          <circle cx="11.4" cy="-5.4" r="1.4" fill="#fff" />
+          <path d="M-7 5 Q0 11 7 5" stroke="#3a2418" strokeWidth="2.6" fill="none" strokeLinecap="round" />
+        </g>
       </g>
     </svg>
   );

@@ -39,6 +39,10 @@ def missing(skill,instr,items):
         out.append({'row':[{'id':'r%d'%(i+1),'icon':r} for i,r in enumerate(rest)],'gap':gap,
                     'options':[{'id':chr(97+i),'icon':o} for i,o in enumerate(opts)],'answerId':chr(97+opts.index(ans)),'conclusion':t(*c)})
     return {'id':'missing','type':'pattern','skill':skill,'instruction':t(*instr),'items':out}
+def match(skill,instr,items):
+    """Find the same shape: items are (target (shape, color), options [(shape, color), ...], answer id, conclusion)."""
+    return {'id':'match','type':'pattern','skill':skill,'instruction':t(*instr),
+            'items':[{'target':sh('t1',*tg),'options':[sh(chr(97+i),*o) for i,o in enumerate(opts)],'answerId':ans,'conclusion':t(*c)} for tg,opts,ans,c in items]}
 def odd(skill,instr,items):
     return {'id':'odd','type':'odd_one_out','skill':skill,'instruction':t(*instr),'items':[{'options':[sh(chr(97+i),*o) for i,o in enumerate(opts)],'answerId':ans,'conclusion':t(*c)} for opts,ans,c in items]}
 def find_it(id,skill,instr,items):

@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-4",
+  "contentVersion": "2026.12.31-5",
   "units": [
     {
       "id": "L1-body-u01",
@@ -165,6 +165,17 @@
       },
       "path": "content/L1/yummy-food/u02/unit.json",
       "sticker": "colors"
+    },
+    {
+      "id": "L1-school-u02",
+      "level": 1,
+      "world": "at-school",
+      "title": {
+        "en": "Circle, Square",
+        "vi": "Hình tròn, hình vuông"
+      },
+      "path": "content/L1/at-school/u02/unit.json",
+      "sticker": "shapes"
     },
     {
       "id": "L2-home-u03",

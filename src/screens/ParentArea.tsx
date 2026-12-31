@@ -64,6 +64,8 @@ const SKILL_NAMES: Record<string, string> = {
   'listening:hungry': 'Nghe câu I am hungry / thirsty, so I …',
   'math:pattern-missing': 'Quy luật: tìm phần còn thiếu',
   'listening:stop-go': 'Nghe câu The light is …, so the car …',
+  'vocab:shapes': 'Từ vựng: hình khối',
+  'math:shape-sort': 'Tìm hình khác loại',
   'math:count-5': 'Đếm đến 5',
   'listening:before': 'Nghe câu before / after (trước / sau khi)',
   'listening:so': 'Nghe câu It is …, so I wear …',
