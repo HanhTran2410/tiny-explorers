@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-vehicles-u02",
+  "level": 1,
+  "world": "things-that-go",
+  "title": {
+    "en": "Beep, Beep!",
+    "vi": "Bíp bíp!"
+  },
+  "patterns": [
+    "The {vehicle} goes {sound}."
+  ],
+  "vocab": [
+    "car",
+    "train",
+    "bike",
+    "plane",
+    "boat",
+    "beep",
+    "choo-choo",
+    "ring",
+    "zoom",
+    "toot"
+  ],
+  "sticker": "beep-beep",
+  "outro": {
+    "en": "Beep, beep! Choo-choo! See you next time!",
+    "vi": "Bíp bíp! Tu tu! Hẹn gặp lại nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Listen to the things that go!",
+            "vi": "Chào bạn! Tớ là Momo. Bé nghe tiếng xe cộ nhé!"
+          }
+        },
+        {
+          "pose": "car",
+          "text": {
+            "en": "The car goes beep, beep.",
+            "vi": "Ô tô kêu bíp bíp."
+          }
+        },
+        {
+          "pose": "train",
+          "text": {
+            "en": "The train goes choo-choo.",
+            "vi": "Tàu hoả kêu tu tu."
+          }
+        },
+        {
+          "pose": "bike",
+          "text": {
+            "en": "The bike goes ring, ring.",
+            "vi": "Xe đạp kêu kính coong."
+          }
+        },
+        {
+          "pose": "boat",
+          "text": {
+            "en": "The boat goes toot, toot.",
+            "vi": "Thuyền kêu tuýt tuýt."
+          }
+        },
+        {
+          "pose": "plane",
+          "text": {
+            "en": "The plane goes zoom!",
+            "vi": "Máy bay bay vèo vèo!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "vocab:vehicles",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "The train goes choo-choo."
+          },
+          "options": [
+            "car",
+            "train"
+          ],
+          "answerId": "train"
+        },
+        {
+          "prompt": {
+            "en": "The bike goes ring, ring."
+          },
+          "options": [
+            "bike",
+            "boat"
+          ],
+          "answerId": "bike"
+        },
+        {
+          "prompt": {
+            "en": "The car goes beep, beep."
+          },
+          "options": [
+            "plane",
+            "car"
+          ],
+          "answerId": "car"
+        },
+        {
+          "prompt": {
+            "en": "The boat goes toot, toot."
+          },
+          "options": [
+            "boat",
+            "train"
+          ],
+          "answerId": "boat"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "The car goes beep, beep.",
+          "vi": "Ô tô kêu bíp bíp."
+        },
+        {
+          "en": "The train goes choo-choo.",
+          "vi": "Tàu hoả kêu tu tu."
+        },
+        {
+          "en": "The bike goes ring, ring.",
+          "vi": "Xe đạp kêu kính coong."
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "type": "listen_pick",
+      "skill": "logic:vehicle-sounds",
+      "instruction": {
+        "en": "Listen to the sound. Which one is it?",
+        "vi": "Bé nghe tiếng kêu. Đó là xe nào nhỉ?"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Choo-choo! Choo-choo!"
+          },
+          "options": [
+            "bike",
+            "train"
+          ],
+          "answerId": "train",
+          "conclusion": {
+            "en": "It is the train. The train goes choo-choo.",
+            "vi": "Đó là tàu hoả. Tàu hoả kêu tu tu."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Beep, beep! Beep, beep!"
+          },
+          "options": [
+            "car",
+            "boat"
+          ],
+          "answerId": "car",
+          "conclusion": {
+            "en": "It is the car. The car goes beep, beep.",
+            "vi": "Đó là ô tô. Ô tô kêu bíp bíp."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Ring, ring! Ring, ring!"
+          },
+          "options": [
+            "plane",
+            "bike"
+          ],
+          "answerId": "bike",
+          "conclusion": {
+            "en": "It is the bike. The bike goes ring, ring.",
+            "vi": "Đó là xe đạp. Xe đạp kêu kính coong."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-5",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many cars? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc ô tô nào?"
+          },
+          "object": "car",
+          "count": 5,
+          "options": [
+            5,
+            4,
+            3
+          ],
+          "conclusion": {
+            "en": "Five cars! Beep, beep!",
+            "vi": "Năm chiếc ô tô! Bíp bíp!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many bikes? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc xe đạp nào?"
+          },
+          "object": "bike",
+          "count": 4,
+          "options": [
+            3,
+            4,
+            5
+          ],
+          "conclusion": {
+            "en": "Four bikes! Ring, ring!",
+            "vi": "Bốn chiếc xe đạp! Kính coong!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern",
+      "instruction": {
+        "en": "What comes next? Find it and put it in the box.",
+        "vi": "Tiếp theo là gì? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "red-light"
+            },
+            {
+              "id": "r2",
+              "icon": "green-light"
+            },
+            {
+              "id": "r3",
+              "icon": "red-light"
+            },
+            {
+              "id": "r4",
+              "icon": "green-light"
+            },
+            {
+              "id": "r5",
+              "icon": "red-light"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "green-light"
+            },
+            {
+              "id": "b",
+              "icon": "red-light"
+            },
+            {
+              "id": "c",
+              "icon": "yellow-light"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Red, green, red, green, red, green!",
+            "vi": "Đỏ, xanh, đỏ, xanh, đỏ, xanh!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "car"
+            },
+            {
+              "id": "r2",
+              "icon": "ball"
+            },
+            {
+              "id": "r3",
+              "icon": "car"
+            },
+            {
+              "id": "r4",
+              "icon": "ball"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "ball"
+            },
+            {
+              "id": "b",
+              "icon": "car"
+            },
+            {
+              "id": "c",
+              "icon": "teddy"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Car, ball, car, ball, car!",
+            "vi": "Ô tô, bóng, ô tô, bóng, ô tô!"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -26,6 +26,7 @@ const STICKERS: Record<string, { pic: Pic; bg: string; name: Say }> = {
   'mid-autumn': { pic: 'carry-lantern', bg: '#e6e9f8', name: { en: 'At Mid-Autumn Festival, we carry lanterns.', vi: 'Tết Trung thu, chúng mình rước đèn.' } },
   'clean-hands': { pic: 'wash-hands', bg: '#e3f1fb', name: { en: 'I wash my hands before I eat.', vi: 'Tớ rửa tay trước khi ăn.' } },
   'hungry-rice': { pic: 'eat-rice', bg: '#fff0d6', name: { en: 'I am hungry, so I eat some rice.', vi: 'Tớ đói, nên tớ ăn cơm.' } },
+  'beep-beep': { pic: 'plane', bg: '#dff1ff', name: { en: 'The plane goes zoom!', vi: 'Máy bay bay vèo vèo!' } },
   'my-toys': { pic: 'hug-teddy', bg: '#fdeedd', name: { en: 'I hug my teddy.', vi: 'Tớ ôm gấu bông.' } },
   'feed-animals': { pic: 'feed-dog', bg: '#fff0d6', name: { en: 'The dog eats a bone.', vi: 'Chú chó ăn xương.' } },
   'shapes': { pic: 'shape-star', bg: '#fff6e8', name: { en: 'It is a star.', vi: 'Đây là ngôi sao.' } },

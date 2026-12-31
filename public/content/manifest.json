@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-7",
+  "contentVersion": "2026.12.31-8",
   "units": [
     {
       "id": "L1-body-u01",
@@ -198,6 +198,17 @@
       },
       "path": "content/L1/my-home/u02/unit.json",
       "sticker": "my-toys"
+    },
+    {
+      "id": "L1-vehicles-u02",
+      "level": 1,
+      "world": "things-that-go",
+      "title": {
+        "en": "Beep, Beep!",
+        "vi": "Bíp bíp!"
+      },
+      "path": "content/L1/things-that-go/u02/unit.json",
+      "sticker": "beep-beep"
     },
     {
       "id": "L2-home-u03",
