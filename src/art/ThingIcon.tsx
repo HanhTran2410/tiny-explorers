@@ -1,4 +1,4 @@
-import type { ShareThing, ClothesThing, FoodKind, HabitatThing, HouseThing, MealThing, PaintThing, TrafficThing, ThingIconKind, WeatherThing } from '../content';
+import type { DayThing, ShareThing, ClothesThing, FoodKind, HabitatThing, HouseThing, MealThing, PaintThing, TrafficThing, ThingIconKind, WeatherThing } from '../content';
 import { RoomIcon } from './Bedroom';
 import { BinIcon, FoodIcon } from './Food';
 import { HabitatIcon } from './Habitat';
@@ -7,6 +7,7 @@ import { PaintIcon } from './Colors';
 import { HouseIcon } from './House';
 import { ClothesIcon } from './Clothes';
 import { ShareIcon } from './Share';
+import { DayIcon } from './DayNight';
 import { TrafficIcon } from './Traffic';
 import { WeatherThingIcon } from './Weather';
 
@@ -18,6 +19,7 @@ const PAINTS: readonly string[] = ['paint-red', 'paint-yellow', 'paint-green'] s
 const HOUSE: readonly string[] = ['pot', 'tub', 'bed-icon', 'sofa', 'toothbrush', 'rubber-duck'] satisfies HouseThing[];
 const CLOTHES: readonly string[] = ['shirt', 'pants', 'sock', 'shoe'] satisfies ClothesThing[];
 const CRAYONS: readonly string[] = ['crayon-red', 'crayon-yellow', 'crayon-blue'] satisfies ShareThing[];
+const DAY: readonly string[] = ['moon', 'star', 'owl'] satisfies DayThing[];
 const FOODS: readonly string[] = ['apple', 'banana', 'orange', 'watermelon', 'milk', 'carrot', 'broccoli', 'corn'] satisfies FoodKind[];
 
 /** The small picture on a word card, a thing to sort, or a sort group. */
@@ -31,6 +33,7 @@ export function ThingIcon({ kind, color }: { kind: ThingIconKind; color?: string
   if (HOUSE.includes(kind)) return <HouseIcon kind={kind as HouseThing} />;
   if (CLOTHES.includes(kind)) return <ClothesIcon kind={kind as ClothesThing} />;
   if (CRAYONS.includes(kind)) return <ShareIcon kind={kind as ShareThing} />;
+  if (DAY.includes(kind)) return <DayIcon kind={kind as DayThing} />;
   if (FOODS.includes(kind)) return <FoodIcon kind={kind as FoodKind} className="thing-icon" />;
-  return <RoomIcon kind={kind as Exclude<ThingIconKind, FoodKind | 'bowl' | 'basket' | WeatherThing | HabitatThing | MealThing | TrafficThing | PaintThing | HouseThing | ClothesThing | ShareThing>} color={color} />;
+  return <RoomIcon kind={kind as Exclude<ThingIconKind, FoodKind | 'bowl' | 'basket' | WeatherThing | HabitatThing | MealThing | TrafficThing | PaintThing | HouseThing | ClothesThing | ShareThing | DayThing>} color={color} />;
 }

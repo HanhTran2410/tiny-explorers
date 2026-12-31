@@ -1,0 +1,587 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-garden-u02",
+  "level": 2,
+  "world": "nature-garden",
+  "title": {
+    "en": "Day and Night",
+    "vi": "Ngày và đêm"
+  },
+  "patterns": [
+    "In the morning, the sun comes up.",
+    "In the evening, the sun goes down.",
+    "At night, I see the moon and the stars."
+  ],
+  "vocab": [
+    "morning",
+    "day",
+    "evening",
+    "night",
+    "sun",
+    "moon",
+    "stars",
+    "owl",
+    "comes up",
+    "goes down"
+  ],
+  "sticker": "day-night",
+  "outro": {
+    "en": "Good night, moon. Good night, stars. Bye-bye!",
+    "vi": "Chúc trăng ngủ ngon. Chúc sao ngủ ngon. Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Let us watch my garden from morning to night.",
+            "vi": "Chào bạn! Tớ là Momo. Mình cùng ngắm khu vườn của tớ từ sáng đến tối nhé."
+          }
+        },
+        {
+          "pose": "morning-sun",
+          "text": {
+            "en": "Good morning, Momo! What do you see? In the morning, the sun comes up. Wake up, garden!",
+            "vi": "Chào buổi sáng Momo! Cậu thấy gì thế? Buổi sáng, mặt trời mọc. Dậy thôi khu vườn ơi!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Good morning, Momo! What do you see?",
+                "vi": "Chào buổi sáng Momo! Cậu thấy gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In the morning, the sun comes up. Wake up, garden!",
+                "vi": "Buổi sáng, mặt trời mọc. Dậy thôi khu vườn ơi!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "play-day",
+          "text": {
+            "en": "What do you do in the day? In the day, I play in the garden with the butterflies and the bees.",
+            "vi": "Ban ngày Momo làm gì? Ban ngày, tớ chơi trong vườn với bướm và ong."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do in the day?",
+                "vi": "Ban ngày Momo làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In the day, I play in the garden with the butterflies and the bees.",
+                "vi": "Ban ngày, tớ chơi trong vườn với bướm và ong."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "evening-sun",
+          "text": {
+            "en": "Look! The sky is orange. In the evening, the sun goes down. Bye-bye, sun!",
+            "vi": "Nhìn kìa! Bầu trời màu cam. Buổi chiều tối, mặt trời lặn. Tạm biệt mặt trời!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Look! The sky is orange.",
+                "vi": "Nhìn kìa! Bầu trời màu cam."
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In the evening, the sun goes down. Bye-bye, sun!",
+                "vi": "Buổi chiều tối, mặt trời lặn. Tạm biệt mặt trời!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "night-sky",
+          "text": {
+            "en": "It is dark now. What do you see? At night, I see the moon and the stars. The owl is awake!",
+            "vi": "Trời tối rồi. Momo thấy gì? Buổi tối, tớ thấy trăng và sao. Bác cú mèo thức dậy rồi!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "It is dark now. What do you see?",
+                "vi": "Trời tối rồi. Momo thấy gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "At night, I see the moon and the stars. The owl is awake!",
+                "vi": "Buổi tối, tớ thấy trăng và sao. Bác cú mèo thức dậy rồi!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "sleepy",
+          "text": {
+            "en": "Now it is time to sleep. Good night!",
+            "vi": "Giờ đến giờ đi ngủ rồi. Chúc ngủ ngon!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:day-night",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What do you see? In the morning, the sun comes up."
+          },
+          "options": [
+            "morning-sun",
+            "night-sky"
+          ],
+          "answerId": "morning-sun",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you see?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In the morning, the sun comes up."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you see? At night, I see the moon and the stars."
+          },
+          "options": [
+            "play-day",
+            "night-sky",
+            "evening-sun"
+          ],
+          "answerId": "night-sky",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you see?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "At night, I see the moon and the stars."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you see? In the evening, the sun goes down."
+          },
+          "options": [
+            "evening-sun",
+            "morning-sun",
+            "play-day"
+          ],
+          "answerId": "evening-sun",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you see?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In the evening, the sun goes down."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you do in the day? In the day, I play in the garden."
+          },
+          "options": [
+            "night-sky",
+            "play-day"
+          ],
+          "answerId": "play-day",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do in the day?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In the day, I play in the garden."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "skill": "logic:day-night",
+      "instruction": {
+        "en": "Day or night? Put each one in the right place.",
+        "vi": "Ban ngày hay ban đêm? Bé đặt mỗi thứ vào đúng chỗ nhé!"
+      },
+      "groups": [
+        {
+          "id": "day",
+          "icon": "sun",
+          "label": {
+            "en": "day",
+            "vi": "ban ngày"
+          }
+        },
+        {
+          "id": "night",
+          "icon": "moon",
+          "label": {
+            "en": "night",
+            "vi": "ban đêm"
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "d1",
+          "icon": "butterfly",
+          "group": "day"
+        },
+        {
+          "id": "d2",
+          "icon": "bee",
+          "group": "day"
+        },
+        {
+          "id": "d3",
+          "icon": "sunglasses",
+          "group": "day"
+        },
+        {
+          "id": "n1",
+          "icon": "owl",
+          "group": "night"
+        },
+        {
+          "id": "n2",
+          "icon": "star",
+          "group": "night"
+        },
+        {
+          "id": "n3",
+          "icon": "bed-icon",
+          "group": "night"
+        }
+      ],
+      "conclusion": {
+        "en": "Butterflies, bees and sunglasses in the day. Owls, stars and bed at night.",
+        "vi": "Bướm, ong và kính râm là ban ngày. Cú mèo, ngôi sao và giường ngủ là ban đêm."
+      }
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "logic:day-order",
+      "instruction": {
+        "en": "What comes first? Tap the pictures in order.",
+        "vi": "Cái gì đến trước? Bé chạm các tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "morning",
+              "pic": "morning-sun"
+            },
+            {
+              "id": "p1",
+              "text": "day",
+              "pic": "play-day"
+            },
+            {
+              "id": "p2",
+              "text": "night",
+              "pic": "night-sky"
+            }
+          ],
+          "sentence": {
+            "en": "Morning, day, and then night.",
+            "vi": "Buổi sáng, ban ngày, rồi đến ban đêm."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "evening",
+              "pic": "evening-sun"
+            },
+            {
+              "id": "p1",
+              "text": "night",
+              "pic": "night-sky"
+            }
+          ],
+          "sentence": {
+            "en": "The sun goes down, and then I see the moon.",
+            "vi": "Mặt trời lặn, rồi tớ thấy mặt trăng."
+          }
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-missing",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "sun"
+            },
+            {
+              "id": "r2",
+              "icon": "moon"
+            },
+            {
+              "id": "r3",
+              "icon": "sun"
+            },
+            {
+              "id": "r4",
+              "icon": "moon"
+            },
+            {
+              "id": "r5",
+              "icon": "sun"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "star"
+            },
+            {
+              "id": "b",
+              "icon": "moon"
+            },
+            {
+              "id": "c",
+              "icon": "sun"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Sun, moon, sun, moon! Day, night, day, night!",
+            "vi": "Mặt trời, mặt trăng! Ngày, đêm, ngày, đêm!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "moon"
+            },
+            {
+              "id": "r2",
+              "icon": "star"
+            },
+            {
+              "id": "r3",
+              "icon": "star"
+            },
+            {
+              "id": "r4",
+              "icon": "moon"
+            },
+            {
+              "id": "r5",
+              "icon": "star"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "moon"
+            },
+            {
+              "id": "b",
+              "icon": "owl"
+            },
+            {
+              "id": "c",
+              "icon": "star"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "Moon, star, star! Moon, star, star!",
+            "vi": "Trăng, sao, sao! Trăng, sao, sao!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "At night,"
+            },
+            {
+              "id": "w1",
+              "text": "I see"
+            },
+            {
+              "id": "w2",
+              "text": "the moon.",
+              "icon": "moon"
+            }
+          ],
+          "sentence": {
+            "en": "At night, I see the moon.",
+            "vi": "Buổi tối, tớ thấy mặt trăng."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "In the morning,"
+            },
+            {
+              "id": "w1",
+              "text": "the sun"
+            },
+            {
+              "id": "w2",
+              "text": "comes up.",
+              "icon": "sun"
+            }
+          ],
+          "sentence": {
+            "en": "In the morning, the sun comes up.",
+            "vi": "Buổi sáng, mặt trời mọc."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "In the morning, the sun comes up.",
+          "vi": "Buổi sáng, mặt trời mọc."
+        },
+        {
+          "en": "In the evening, the sun goes down.",
+          "vi": "Buổi chiều tối, mặt trời lặn."
+        },
+        {
+          "en": "At night, I see the moon and the stars.",
+          "vi": "Buổi tối, tớ thấy trăng và sao."
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many stars? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy ngôi sao nào?"
+          },
+          "object": "star",
+          "count": 10,
+          "options": [
+            10,
+            9,
+            7
+          ],
+          "conclusion": {
+            "en": "Ten stars in the night sky!",
+            "vi": "Mười ngôi sao trên bầu trời đêm!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many butterflies? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con bướm nào?"
+          },
+          "object": "butterfly",
+          "count": 6,
+          "options": [
+            5,
+            6,
+            7
+          ],
+          "conclusion": {
+            "en": "Six butterflies in the day!",
+            "vi": "Sáu con bướm ban ngày!"
+          }
+        }
+      ]
+    }
+  ]
+}

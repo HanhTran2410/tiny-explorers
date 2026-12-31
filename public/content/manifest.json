@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-16",
+  "contentVersion": "2026.12.31-17",
   "units": [
     {
       "id": "L1-body-u01",
@@ -462,6 +462,17 @@
       },
       "path": "content/L2/playground/u02/unit.json",
       "sticker": "hide-seek"
+    },
+    {
+      "id": "L2-garden-u02",
+      "level": 2,
+      "world": "nature-garden",
+      "title": {
+        "en": "Day and Night",
+        "vi": "Ngày và đêm"
+      },
+      "path": "content/L2/nature-garden/u02/unit.json",
+      "sticker": "day-night"
     }
   ],
   "comingSoon": []

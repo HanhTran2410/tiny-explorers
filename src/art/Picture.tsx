@@ -1,4 +1,4 @@
-import type { HidePicId, SharePicId, ClothesPicId, HousePicId, ChorePicId, TetPicId, SeePicId, ToyPicId, FeedPicId, ShapePicId, ColorPicId, TrafficPicId, MealPicId, HabitatPicId, CarePicId, MoonPicId, PlayWithPicId, GoPicId, AnimalPicId, BodyPart, FamilyMember, DoingPicId, FoodPicId, GardenPicId, GroupPicId, LikePicId, SizePicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
+import type { DayPicId, HidePicId, SharePicId, ClothesPicId, HousePicId, ChorePicId, TetPicId, SeePicId, ToyPicId, FeedPicId, ShapePicId, ColorPicId, TrafficPicId, MealPicId, HabitatPicId, CarePicId, MoonPicId, PlayWithPicId, GoPicId, AnimalPicId, BodyPart, FamilyMember, DoingPicId, FoodPicId, GardenPicId, GroupPicId, LikePicId, SizePicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
 import { AnimalPic, GroupPic } from './Animals';
 import { RoomPic } from './Bedroom';
 import { DoingPic } from './Doing';
@@ -19,6 +19,7 @@ import { HousePic } from './House';
 import { ClothesPic } from './Clothes';
 import { SharePic } from './Share';
 import { HidePic } from './HideSeek';
+import { DayPic } from './DayNight';
 import { TrafficPic } from './Traffic';
 import { JobPic } from './Jobs';
 import { LikePic } from './Likes';
@@ -74,6 +75,7 @@ export function Picture({ pic, highlight = null, className = '' }: { pic: Pic; h
   if (HABITAT.includes(pic)) return <HabitatPic id={pic as HabitatPicId} className={className} />;
   if (MEALS.includes(pic)) return <MealPic id={pic as MealPicId} className={className} />;
   if (TRAFFIC.includes(pic)) return <TrafficPic id={pic as TrafficPicId} className={className} />;
+  if (pic === 'morning-sun' || pic === 'play-day' || pic === 'evening-sun' || pic === 'night-sky') return <DayPic id={pic as DayPicId} className={className} />;
   if (pic === 'count-ten' || pic === 'behind-tree' || pic === 'next-to-tree' || pic === 'in-front-tree' || pic === 'found-you') return <HidePic id={pic as HidePicId} className={className} />;
   if (pic === 'give-crayon' || pic === 'say-thanks' || pic === 'draw-sun' || pic === 'pictures-wall') return <SharePic id={pic as SharePicId} className={className} />;
   if (pic === 'put-shirt' || pic === 'put-pants' || pic === 'put-socks' || pic === 'put-shoes') return <ClothesPic id={pic as ClothesPicId} className={className} />;
