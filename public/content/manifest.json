@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-20",
+  "contentVersion": "2026.12.31-21",
   "units": [
     {
       "id": "L1-body-u01",
@@ -506,6 +506,17 @@
       },
       "path": "content/L2/me-and-my-body/u02/unit.json",
       "sticker": "strong"
+    },
+    {
+      "id": "L2-animals-u03",
+      "level": 2,
+      "world": "animals",
+      "title": {
+        "en": "A Fish Can Swim, but It Can't Fly",
+        "vi": "Cá bơi được, nhưng không bay được"
+      },
+      "path": "content/L2/animals/u03/unit.json",
+      "sticker": "can-fly"
     }
   ],
   "comingSoon": []

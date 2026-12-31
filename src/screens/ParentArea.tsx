@@ -74,6 +74,8 @@ const SKILL_NAMES: Record<string, string> = {
   'vocab:tet': 'Từ vựng: Tết',
   'math:count-5': 'Đếm đến 5',
   'listening:help': 'Nghe câu I help … (giúp việc nhà)',
+  'listening:can-cant': 'Nghe câu A … can …, but it can\'t …',
+  'logic:can-fly': 'Con nào bay được, con nào không',
   'listening:healthy': 'Nghe câu I eat … / I drink … / I sleep …',
   'logic:healthy': 'Đồ ăn mỗi ngày hay chỉ một chút',
   'listening:xmas': 'Nghe câu I hang … / I put … on the tree',
