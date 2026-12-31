@@ -1,0 +1,526 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-home-u02",
+  "level": 2,
+  "world": "my-home",
+  "title": {
+    "en": "There Are Three Cups",
+    "vi": "Có ba cái cốc"
+  },
+  "patterns": [
+    "There is one {thing} on the table.",
+    "There are {number} {things} on the table.",
+    "How many {things} are there?"
+  ],
+  "vocab": [
+    "there is",
+    "there are",
+    "how many",
+    "cup",
+    "cups",
+    "plate",
+    "plates",
+    "apple",
+    "apples",
+    "table",
+    "more"
+  ],
+  "sticker": "there-are",
+  "outro": {
+    "en": "Dinner is ready. There are five cups for five people! Bye-bye!",
+    "vi": "Bữa tối xong rồi. Có năm cái cốc cho năm người! Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Let's look at our kitchen table!",
+            "vi": "Chào bạn! Tớ là Momo. Mình cùng nhìn bàn ăn nhà tớ nhé!"
+          }
+        },
+        {
+          "pose": "table-cup-1",
+          "text": {
+            "en": "What is on the table? There is one cup on the table.",
+            "vi": "Trên bàn có gì? Có một cái cốc trên bàn."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is on the table?",
+                "vi": "Trên bàn có gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "There is one cup on the table.",
+                "vi": "Có một cái cốc trên bàn."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "table-plate-2",
+          "text": {
+            "en": "How many plates are there? There are two plates on the table.",
+            "vi": "Có bao nhiêu cái đĩa? Có hai cái đĩa trên bàn."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How many plates are there?",
+                "vi": "Có bao nhiêu cái đĩa?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "There are two plates on the table.",
+                "vi": "Có hai cái đĩa trên bàn."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "table-apple-3",
+          "text": {
+            "en": "How many apples are there? There are three red apples. Yummy!",
+            "vi": "Có bao nhiêu quả táo? Có ba quả táo đỏ. Ngon quá!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How many apples are there?",
+                "vi": "Có bao nhiêu quả táo?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "There are three red apples. Yummy!",
+                "vi": "Có ba quả táo đỏ. Ngon quá!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "table-cup-5",
+          "text": {
+            "en": "Now there are five cups! Why? Grandma and Grandpa are coming for dinner!",
+            "vi": "Giờ có năm cái cốc! Sao thế? Ông bà sắp đến ăn tối đấy!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Now there are five cups! Why?",
+                "vi": "Giờ có năm cái cốc! Sao thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Grandma and Grandpa are coming for dinner!",
+                "vi": "Ông bà sắp đến ăn tối đấy!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "Dinner is ready!",
+            "vi": "Bữa tối xong rồi!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:there-is",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "How many cups are there? There are three cups."
+          },
+          "options": [
+            "table-cup-2",
+            "table-cup-3",
+            "table-cup-4"
+          ],
+          "answerId": "table-cup-3",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How many cups are there?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "There are three cups."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How many apples are there? There is one apple."
+          },
+          "options": [
+            "table-apple-2",
+            "table-apple-1"
+          ],
+          "answerId": "table-apple-1",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How many apples are there?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "There is one apple."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How many plates are there? There are four plates."
+          },
+          "options": [
+            "table-plate-5",
+            "table-plate-3",
+            "table-plate-4"
+          ],
+          "answerId": "table-plate-4",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How many plates are there?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "There are four plates."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How many apples are there? There are five apples."
+          },
+          "options": [
+            "table-apple-5",
+            "table-apple-4"
+          ],
+          "answerId": "table-apple-5",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How many apples are there?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "There are five apples."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "type": "listen_pick",
+      "skill": "math:more",
+      "instruction": {
+        "en": "Which table has more? Tap it.",
+        "vi": "Bàn nào có nhiều hơn? Bé chạm vào nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Which table has more apples?"
+          },
+          "options": [
+            "table-apple-2",
+            "table-apple-4"
+          ],
+          "answerId": "table-apple-4",
+          "conclusion": {
+            "en": "Four apples is more than two apples.",
+            "vi": "Bốn quả táo nhiều hơn hai quả táo."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Which table has more cups?"
+          },
+          "options": [
+            "table-cup-5",
+            "table-cup-3"
+          ],
+          "answerId": "table-cup-5",
+          "conclusion": {
+            "en": "Five cups is more than three cups.",
+            "vi": "Năm cái cốc nhiều hơn ba cái cốc."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Which table has more plates?"
+          },
+          "options": [
+            "table-plate-1",
+            "table-plate-3"
+          ],
+          "answerId": "table-plate-3",
+          "conclusion": {
+            "en": "Three plates is more than one plate.",
+            "vi": "Ba cái đĩa nhiều hơn một cái đĩa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "There are"
+            },
+            {
+              "id": "w1",
+              "text": "three cups",
+              "icon": "cup"
+            },
+            {
+              "id": "w2",
+              "text": "on the table."
+            }
+          ],
+          "sentence": {
+            "en": "There are three cups on the table.",
+            "vi": "Có ba cái cốc trên bàn."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "There is"
+            },
+            {
+              "id": "w1",
+              "text": "one apple",
+              "icon": "apple"
+            },
+            {
+              "id": "w2",
+              "text": "on the table."
+            }
+          ],
+          "sentence": {
+            "en": "There is one apple on the table.",
+            "vi": "Có một quả táo trên bàn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-missing",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "cup"
+            },
+            {
+              "id": "r2",
+              "icon": "plate"
+            },
+            {
+              "id": "r3",
+              "icon": "cup"
+            },
+            {
+              "id": "r4",
+              "icon": "plate"
+            },
+            {
+              "id": "r5",
+              "icon": "plate"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "apple"
+            },
+            {
+              "id": "b",
+              "icon": "cup"
+            },
+            {
+              "id": "c",
+              "icon": "plate"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Cup, plate, cup, plate!",
+            "vi": "Cốc, đĩa, cốc, đĩa!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "plate"
+            },
+            {
+              "id": "r2",
+              "icon": "plate"
+            },
+            {
+              "id": "r3",
+              "icon": "apple"
+            },
+            {
+              "id": "r4",
+              "icon": "plate"
+            },
+            {
+              "id": "r5",
+              "icon": "plate"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "apple"
+            },
+            {
+              "id": "b",
+              "icon": "plate"
+            },
+            {
+              "id": "c",
+              "icon": "cup"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Plate, plate, apple! Plate, plate, apple!",
+            "vi": "Đĩa, đĩa, táo! Đĩa, đĩa, táo!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "There is one cup on the table.",
+          "vi": "Có một cái cốc trên bàn."
+        },
+        {
+          "en": "There are three apples on the table.",
+          "vi": "Có ba quả táo trên bàn."
+        },
+        {
+          "en": "How many plates are there?",
+          "vi": "Có bao nhiêu cái đĩa?"
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many cups are there? Tap and count.",
+            "vi": "Có bao nhiêu cái cốc? Bé chạm và đếm nhé!"
+          },
+          "object": "cup",
+          "count": 8,
+          "options": [
+            8,
+            7,
+            9
+          ],
+          "conclusion": {
+            "en": "There are eight cups!",
+            "vi": "Có tám cái cốc!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many apples are there? Tap and count.",
+            "vi": "Có bao nhiêu quả táo? Bé chạm và đếm nhé!"
+          },
+          "object": "apple",
+          "count": 10,
+          "options": [
+            9,
+            10,
+            8
+          ],
+          "conclusion": {
+            "en": "There are ten apples!",
+            "vi": "Có mười quả táo!"
+          }
+        }
+      ]
+    }
+  ]
+}

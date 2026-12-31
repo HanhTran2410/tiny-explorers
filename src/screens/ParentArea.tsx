@@ -74,6 +74,7 @@ const SKILL_NAMES: Record<string, string> = {
   'vocab:tet': 'Từ vựng: Tết',
   'math:count-5': 'Đếm đến 5',
   'listening:help': 'Nghe câu I help … (giúp việc nhà)',
+  'listening:there-is': 'Nghe câu There is one … / There are three …',
   'listening:whose': 'Nghe câu Whose … is this? It is Mom\'s …',
   'listening:where-go': 'Nghe câu A … goes on the road / on the water / flies in the sky',
   'logic:road-water-sky': 'Xếp xe vào đường bộ, dưới nước, trên trời',

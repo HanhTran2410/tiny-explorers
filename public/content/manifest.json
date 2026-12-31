@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2027.01.01-1",
+  "contentVersion": "2027.01.01-2",
   "units": [
     {
       "id": "L1-body-u01",
@@ -550,6 +550,17 @@
       },
       "path": "content/L2/my-family/u03/unit.json",
       "sticker": "whose"
+    },
+    {
+      "id": "L2-home-u02",
+      "level": 2,
+      "world": "my-home",
+      "title": {
+        "en": "There Are Three Cups",
+        "vi": "Có ba cái cốc"
+      },
+      "path": "content/L2/my-home/u02/unit.json",
+      "sticker": "there-are"
     }
   ],
   "comingSoon": []
