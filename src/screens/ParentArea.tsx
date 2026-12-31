@@ -67,6 +67,7 @@ const SKILL_NAMES: Record<string, string> = {
   'vocab:shapes': 'Từ vựng: hình khối',
   'math:shape-sort': 'Tìm hình khác loại',
   'logic:what-eat': 'Con vật ăn gì?',
+  'vocab:toys': 'Từ vựng: đồ chơi và hành động',
   'math:count-5': 'Đếm đến 5',
   'listening:before': 'Nghe câu before / after (trước / sau khi)',
   'listening:so': 'Nghe câu It is …, so I wear …',

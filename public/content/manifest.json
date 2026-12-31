@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-6",
+  "contentVersion": "2026.12.31-7",
   "units": [
     {
       "id": "L1-body-u01",
@@ -187,6 +187,17 @@
       },
       "path": "content/L1/animals/u02/unit.json",
       "sticker": "feed-animals"
+    },
+    {
+      "id": "L1-home-u02",
+      "level": 1,
+      "world": "my-home",
+      "title": {
+        "en": "I Play with My Toys",
+        "vi": "Tớ chơi đồ chơi"
+      },
+      "path": "content/L1/my-home/u02/unit.json",
+      "sticker": "my-toys"
     },
     {
       "id": "L2-home-u03",
