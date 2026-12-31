@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.30-5",
+  "contentVersion": "2026.12.31-1",
   "units": [
     {
       "id": "L1-body-u01",
@@ -286,6 +286,17 @@
       },
       "path": "content/L2/me-and-my-body/u01/unit.json",
       "sticker": "clean-hands"
+    },
+    {
+      "id": "L2-animals-u02",
+      "level": 2,
+      "world": "animals",
+      "title": {
+        "en": "Where Do Animals Live?",
+        "vi": "Con vật sống ở đâu?"
+      },
+      "path": "content/L2/animals/u02/unit.json",
+      "sticker": "animal-homes"
     }
   ],
   "comingSoon": []

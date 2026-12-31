@@ -13,7 +13,7 @@ function Eye({ x, y, r = 6 }: { x: number; y: number; r?: number }) {
   );
 }
 
-function Dog() {
+export function Dog() {
   const fur = '#c98b52';
   const light = '#f1d3a8';
   const dark = '#8a5a34';
@@ -72,7 +72,7 @@ function Cat() {
   );
 }
 
-function Cow() {
+export function Cow() {
   return (
     <g>
       <ellipse cx="100" cy="214" rx="58" ry="44" fill="#fff" stroke="#d9d2cb" strokeWidth="3" />
@@ -136,7 +136,7 @@ function Fish() {
   );
 }
 
-function FishBody() {
+export function FishBody() {
   return (
     <g>
       <path d="M50 150 L14 120 L14 180 Z" fill="#f59a2e" />
@@ -165,7 +165,7 @@ function Bird() {
   );
 }
 
-function BirdBody() {
+export function BirdBody() {
   return (
     <g>
       <path d="M58 150 L22 132 L30 160 Z" fill="#3a78c4" />
@@ -230,21 +230,27 @@ export function AnimalPic({ id, className = '' }: { id: AnimalPicId; className?:
 }
 
 /** For counting: one duck or one fish, cropped tight and without a background. */
-export function AnimalIcon({ kind }: { kind: 'duck' | 'fish' | 'cat' | 'dog' | 'bird' }) {
+export function AnimalIcon({ kind, className }: { kind: 'duck' | 'fish' | 'cat' | 'dog' | 'bird' | 'cow'; className?: string }) {
+  if (kind === 'cow')
+    return (
+      <svg viewBox="22 48 156 218" className={className} aria-label="cow">
+        <Cow />
+      </svg>
+    );
   if (kind === 'cat' || kind === 'dog' || kind === 'bird') {
     const { body: Body, box } = PET[kind];
     return (
-      <svg viewBox={box.join(' ')} aria-label={kind}>
+      <svg viewBox={box.join(' ')} className={className} aria-label={kind}>
         <Body />
       </svg>
     );
   }
   return kind === 'duck' ? (
-    <svg viewBox="16 104 180 160" aria-label="duck">
+    <svg viewBox="16 104 180 160" className={className} aria-label="duck">
       <DuckBody />
     </svg>
   ) : (
-    <svg viewBox="8 82 156 120" aria-label="fish">
+    <svg viewBox="8 82 156 120" className={className} aria-label="fish">
       <FishBody />
     </svg>
   );

@@ -48,6 +48,8 @@ export type PlayPicId = 'slide' | 'swing' | 'seesaw' | 'soccer' | 'kite';
 /** Level 2 "I want to …": Momo playing. */
 export type MoonPicId = 'full-moon' | 'carry-lantern' | 'eat-mooncake' | 'play-drum' | 'mooncake';
 export type CarePicId = 'wash-hands' | 'brush-teeth' | 'take-bath';
+export type HabitatPicId = 'live-sea' | 'live-farm' | 'live-nest' | 'live-doghouse';
+export type HabitatThing = 'land' | 'water' | 'sky' | 'crab' | 'cow' | 'dog' | 'cat' | 'fish' | 'bird' | 'butterfly' | 'bee';
 export type PlayWithPicId = 'on-slide' | 'on-swing' | 'on-seesaw' | 'kick-ball';
 export type VehiclePicId = 'bus' | 'car' | 'bike' | 'train' | 'plane' | 'boat';
 /** Level 2 "by bus": Momo riding in a vehicle ("go-bus"), or Momo walking on the road ("go-walk"). */
@@ -65,11 +67,11 @@ export type SchoolPicId = 'school' | 'bag' | 'book' | 'pencil' | 'crayons';
 export type WeatherPicId = 'sunny' | 'rainy' | 'snowy' | 'windy' | 'hat' | 'umbrella' | 'boots' | 'coat' | 'scarf' | 'sunglasses';
 /** Level 2 sort: clothes, and the sun / rain / snow signs on the groups. */
 export type WeatherThing = 'hat' | 'umbrella' | 'boots' | 'coat' | 'scarf' | 'sunglasses' | 'sun' | 'rain' | 'snow';
-export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId | DoingPicId | SizePicId | GoPicId | PlayWithPicId | MoonPicId | CarePicId;
+export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId | DoingPicId | SizePicId | GoPicId | PlayWithPicId | MoonPicId | CarePicId | HabitatPicId;
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
 export type ShapeItem = { id: string; shape: ShapeKind; color: string; size?: 'big' | 'small' };
-export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy' | 'orange' | 'banana' | 'umbrella' | 'boot' | 'pencil' | 'book' | 'duck' | 'fish' | 'cat' | 'dog' | 'bird' | 'car' | 'bike' | 'kite' | 'soccer' | 'butterfly' | 'bee' | 'carrot' | 'helmet' | 'candle' | 'gift' | 'lantern' | 'mooncake' | 'toothbrush' | 'rubber-duck' | 'toy';
+export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy' | 'orange' | 'banana' | 'umbrella' | 'boot' | 'pencil' | 'book' | 'duck' | 'fish' | 'cat' | 'dog' | 'bird' | 'car' | 'bike' | 'kite' | 'soccer' | 'butterfly' | 'bee' | 'carrot' | 'helmet' | 'candle' | 'gift' | 'lantern' | 'mooncake' | 'toothbrush' | 'rubber-duck' | 'crab' | 'toy';
 
 type Base = { id: string; skill: string };
 export type DialogueLine = { who: 'momo' | 'pip'; text: Say };
@@ -126,7 +128,7 @@ export type FindItActivity = Base & {
 };
 /** A word card: the words, and a small picture for nouns. */
 /** A small picture on a word card, a thing to sort, or a sort group: a toy, furniture, a food, or a fruit bowl / vegetable basket. */
-export type ThingIconKind = RoomThing | RoomFurniture | 'shelf' | FoodKind | 'bowl' | 'basket' | WeatherThing;
+export type ThingIconKind = RoomThing | RoomFurniture | 'shelf' | FoodKind | 'bowl' | 'basket' | WeatherThing | HabitatThing;
 /** pic: a picture card, for putting pictures in order (seed, sprout, flower); its text is read when it is placed. */
 export type WordCard = { id: string; text: string; icon?: ThingIconKind; pic?: Pic };
 /** Level 2: tap (or drag) the cards in order to build the sentence. Cards are listed in the right order. */

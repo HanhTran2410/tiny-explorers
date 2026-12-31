@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-animals-u02",
+  "level": 2,
+  "world": "animals",
+  "title": {
+    "en": "Where Do Animals Live?",
+    "vi": "Con vật sống ở đâu?"
+  },
+  "patterns": [
+    "Where does the {animal} live?",
+    "The {animal} lives in the {place}.",
+    "The {animal} lives on a {place}."
+  ],
+  "vocab": [
+    "live",
+    "lives",
+    "water",
+    "farm",
+    "nest",
+    "tree",
+    "doghouse",
+    "land",
+    "sky",
+    "crab",
+    "swim",
+    "fly"
+  ],
+  "sticker": "animal-homes",
+  "outro": {
+    "en": "Every animal has a home. Bye-bye!",
+    "vi": "Con vật nào cũng có một ngôi nhà. Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Let us find where the animals live!",
+            "vi": "Chào bạn! Tớ là Momo. Cùng tìm xem các con vật sống ở đâu nhé!"
+          }
+        },
+        {
+          "pose": "live-sea",
+          "text": {
+            "en": "Where does the fish live? The fish lives in the water. It can swim.",
+            "vi": "Cá sống ở đâu nhỉ? Cá sống dưới nước. Cá biết bơi."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where does the fish live?",
+                "vi": "Cá sống ở đâu nhỉ?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The fish lives in the water. It can swim.",
+                "vi": "Cá sống dưới nước. Cá biết bơi."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "live-farm",
+          "text": {
+            "en": "Where does the cow live? The cow lives on a farm. It eats green grass.",
+            "vi": "Bò sống ở đâu nhỉ? Bò sống ở trang trại. Bò ăn cỏ xanh."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where does the cow live?",
+                "vi": "Bò sống ở đâu nhỉ?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The cow lives on a farm. It eats green grass.",
+                "vi": "Bò sống ở trang trại. Bò ăn cỏ xanh."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "live-nest",
+          "text": {
+            "en": "Where does the bird live? The bird lives in a nest in the tree.",
+            "vi": "Chim sống ở đâu nhỉ? Chim sống trong tổ trên cây."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where does the bird live?",
+                "vi": "Chim sống ở đâu nhỉ?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The bird lives in a nest in the tree.",
+                "vi": "Chim sống trong tổ trên cây."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "live-doghouse",
+          "text": {
+            "en": "Where does the dog live? The dog lives in a doghouse. Woof, woof!",
+            "vi": "Chó sống ở đâu nhỉ? Chó sống trong chuồng chó. Gâu gâu!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where does the dog live?",
+                "vi": "Chó sống ở đâu nhỉ?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The dog lives in a doghouse. Woof, woof!",
+                "vi": "Chó sống trong chuồng chó. Gâu gâu!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "Every animal has a home, and I have a home too!",
+            "vi": "Con vật nào cũng có nhà, và tớ cũng có nhà nữa!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:live",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Where does the fish live? The fish lives in the water."
+          },
+          "options": [
+            "live-farm",
+            "live-sea"
+          ],
+          "answerId": "live-sea",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where does the fish live?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The fish lives in the water."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where does the bird live? The bird lives in a nest in the tree."
+          },
+          "options": [
+            "live-nest",
+            "live-doghouse"
+          ],
+          "answerId": "live-nest",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where does the bird live?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The bird lives in a nest in the tree."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where does the cow live? The cow lives on a farm."
+          },
+          "options": [
+            "live-farm",
+            "live-nest"
+          ],
+          "answerId": "live-farm",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where does the cow live?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The cow lives on a farm."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where does the dog live? The dog lives in a doghouse."
+          },
+          "options": [
+            "live-sea",
+            "live-doghouse"
+          ],
+          "answerId": "live-doghouse",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where does the dog live?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The dog lives in a doghouse."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "skill": "math:sort",
+      "instruction": {
+        "en": "Where do they live? Put each animal in the right place.",
+        "vi": "Con vật sống ở đâu? Bé đặt mỗi con vào đúng chỗ nhé!"
+      },
+      "groups": [
+        {
+          "id": "land",
+          "icon": "land",
+          "label": {
+            "en": "on the land",
+            "vi": "trên mặt đất"
+          }
+        },
+        {
+          "id": "water",
+          "icon": "water",
+          "label": {
+            "en": "in the water",
+            "vi": "dưới nước"
+          }
+        },
+        {
+          "id": "sky",
+          "icon": "sky",
+          "label": {
+            "en": "in the sky",
+            "vi": "trên trời"
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "l1",
+          "icon": "cow",
+          "group": "land"
+        },
+        {
+          "id": "l2",
+          "icon": "dog",
+          "group": "land"
+        },
+        {
+          "id": "w1",
+          "icon": "fish",
+          "group": "water"
+        },
+        {
+          "id": "w2",
+          "icon": "crab",
+          "group": "water"
+        },
+        {
+          "id": "s1",
+          "icon": "bird",
+          "group": "sky"
+        },
+        {
+          "id": "s2",
+          "icon": "butterfly",
+          "group": "sky"
+        }
+      ],
+      "conclusion": {
+        "en": "The cow and the dog walk on the land. The fish and the crab swim in the water. The bird and the butterfly fly in the sky.",
+        "vi": "Bò và chó đi trên mặt đất. Cá và cua bơi dưới nước. Chim và bướm bay trên trời."
+      }
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "The fish",
+              "icon": "fish"
+            },
+            {
+              "id": "w1",
+              "text": "lives"
+            },
+            {
+              "id": "w2",
+              "text": "in the water.",
+              "icon": "water"
+            }
+          ],
+          "sentence": {
+            "en": "The fish lives in the water.",
+            "vi": "Cá sống dưới nước."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "The cow",
+              "icon": "cow"
+            },
+            {
+              "id": "w1",
+              "text": "lives"
+            },
+            {
+              "id": "w2",
+              "text": "on a farm.",
+              "icon": "land"
+            }
+          ],
+          "sentence": {
+            "en": "The cow lives on a farm.",
+            "vi": "Bò sống ở trang trại."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "The fish lives in the water.",
+          "vi": "Cá sống dưới nước."
+        },
+        {
+          "en": "The bird lives in a nest in the tree.",
+          "vi": "Chim sống trong tổ trên cây."
+        },
+        {
+          "en": "The cow lives on a farm.",
+          "vi": "Bò sống ở trang trại."
+        }
+      ]
+    },
+    {
+      "id": "puzzle",
+      "type": "puzzle",
+      "skill": "math:puzzle",
+      "instruction": {
+        "en": "Put the picture back together.",
+        "vi": "Bé ghép lại bức tranh nhé!"
+      },
+      "items": [
+        {
+          "pic": "live-doghouse",
+          "pieces": 3,
+          "conclusion": {
+            "en": "The dog lives in a doghouse.",
+            "vi": "Chó sống trong chuồng chó."
+          }
+        },
+        {
+          "pic": "live-sea",
+          "pieces": 4,
+          "conclusion": {
+            "en": "The fish and the crab live in the water.",
+            "vi": "Cá và cua sống dưới nước."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many crabs? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con cua nào?"
+          },
+          "object": "crab",
+          "count": 6,
+          "options": [
+            6,
+            5,
+            7
+          ],
+          "conclusion": {
+            "en": "Six crabs live in the sea!",
+            "vi": "Sáu con cua sống ở biển!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many fish? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con cá nào?"
+          },
+          "object": "fish",
+          "count": 9,
+          "options": [
+            9,
+            8,
+            10
+          ],
+          "conclusion": {
+            "en": "Nine fish! One, two, three, four, five, six, seven, eight, nine.",
+            "vi": "Chín con cá! Một, hai, ba, bốn, năm, sáu, bảy, tám, chín."
+          }
+        }
+      ]
+    }
+  ]
+}

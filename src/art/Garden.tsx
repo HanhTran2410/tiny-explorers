@@ -207,9 +207,9 @@ export function GardenPic({ id, className = '' }: { id: GardenPicId; className?:
 }
 
 /** For counting: one butterfly or one leaf in its own SVG. */
-export function GardenIcon({ kind }: { kind: 'butterfly' | 'leaf' | 'bee' }) {
+export function GardenIcon({ kind, className }: { kind: 'butterfly' | 'leaf' | 'bee'; className?: string }) {
   return (
-    <svg viewBox="-70 -70 140 140" aria-label={kind}>
+    <svg viewBox="-70 -70 140 140" className={className} aria-label={kind}>
       {kind === 'butterfly' ? <ButterflyShape /> : kind === 'bee' ? <BeeShape /> : <LeafShape />}
     </svg>
   );

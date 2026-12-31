@@ -1,3 +1,4 @@
+import { CrabIcon } from '../art/Habitat';
 import { CareIcon } from '../art/Care';
 import { MooncakeIcon } from '../art/Moon';
 import { useCallback, useEffect, useRef, useState } from 'react';
@@ -68,6 +69,8 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
     case 'kite':
     case 'soccer':
       return <PlayIcon kind={kind} />;
+    case 'crab':
+      return <CrabIcon />;
     case 'butterfly':
     case 'bee':
       return <GardenIcon kind={kind} />;
