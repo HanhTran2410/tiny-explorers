@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2027.01.01-7",
+  "contentVersion": "2027.01.01-8",
   "units": [
     {
       "id": "L1-body-u01",
@@ -616,6 +616,17 @@
       },
       "path": "content/L2/jobs-helpers/u03/unit.json",
       "sticker": "grow-up"
+    },
+    {
+      "id": "L2-party-u03",
+      "level": 2,
+      "world": "festivals-fun",
+      "title": {
+        "en": "Happy Birthday, Momo!",
+        "vi": "Chúc mừng sinh nhật Momo!"
+      },
+      "path": "content/L2/festivals-fun/u03/unit.json",
+      "sticker": "birthday"
     }
   ],
   "comingSoon": []

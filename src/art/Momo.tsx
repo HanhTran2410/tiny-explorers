@@ -36,6 +36,10 @@ const POSES: Record<Pose, PoseDef> = {
   sad: { left: [60, 214], right: [140, 214], ctrlL: [50, 190], ctrlR: [150, 190], mouth: 'frown', brows: 'sad' },
   angry: { left: [60, 196], right: [140, 196], ctrlL: [8, 168], ctrlR: [192, 168], mouth: 'frown', brows: 'angry' },
   sleepy: { left: [52, 206], right: [148, 206], eyes: 'sleepy', mouth: 'yawn' },
+  // paws together under the chin, eyes closed: making a wish
+  wish: { left: [92, 168], right: [108, 168], eyes: 'closed', mouth: 'smile' },
+  // blowing out candles: round open mouth, hands down
+  blow: { left: [52, 206], right: [148, 206], mouth: 'yawn' },
 };
 
 const SHOULDER_L: Pt = [62, 158];
@@ -115,7 +119,7 @@ export function Momo({ pose = 'stand', highlight = null, onPartTap, className = 
 
   const hand = ([x, y]: Pt, side: 'l' | 'r') => {
     let shape;
-    if (pose === 'clap') shape = <ellipse cx={x} cy={y} rx="12" ry="20" fill={C.paw} />;
+    if (pose === 'clap' || pose === 'wish') shape = <ellipse cx={x} cy={y} rx="12" ry="20" fill={C.paw} />;
     else if (pose === 'see') shape = <circle cx={x} cy={y - 15} r="15" fill="none" stroke={C.paw} strokeWidth="8" />;
     else if (pose === 'hear' && side === 'r') shape = <ellipse cx={x} cy={y} rx="11" ry="16" fill={C.paw} />;
     else shape = <circle cx={x} cy={y} r="12" fill={C.paw} />;

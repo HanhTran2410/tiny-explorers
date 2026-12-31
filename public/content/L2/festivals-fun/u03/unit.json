@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-party-u03",
+  "level": 2,
+  "world": "festivals-fun",
+  "title": {
+    "en": "Happy Birthday, Momo!",
+    "vi": "Chúc mừng sinh nhật Momo!"
+  },
+  "patterns": [
+    "How old are you? I am four years old.",
+    "I close my eyes and make a wish.",
+    "I blow out the candles."
+  ],
+  "vocab": [
+    "birthday",
+    "how old",
+    "years old",
+    "cake",
+    "candle",
+    "wish",
+    "blow out",
+    "present",
+    "open",
+    "sing"
+  ],
+  "sticker": "birthday",
+  "outro": {
+    "en": "Thank you for coming to my birthday party! Bye-bye!",
+    "vi": "Cảm ơn bạn đã đến dự sinh nhật tớ! Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Today is my birthday!",
+            "vi": "Chào bạn! Tớ là Momo. Hôm nay là sinh nhật tớ!"
+          }
+        },
+        {
+          "pose": "birthday-four",
+          "text": {
+            "en": "Happy birthday, Momo! How old are you? Thank you! I am four years old today.",
+            "vi": "Chúc mừng sinh nhật Momo! Momo mấy tuổi rồi? Cảm ơn cậu! Hôm nay tớ bốn tuổi."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Happy birthday, Momo! How old are you?",
+                "vi": "Chúc mừng sinh nhật Momo! Momo mấy tuổi rồi?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Thank you! I am four years old today.",
+                "vi": "Cảm ơn cậu! Hôm nay tớ bốn tuổi."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "make-wish",
+          "text": {
+            "en": "Look at the cake! What do you do now? I close my eyes and make a wish.",
+            "vi": "Nhìn cái bánh kìa! Giờ Momo làm gì? Tớ nhắm mắt lại và ước một điều."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Look at the cake! What do you do now?",
+                "vi": "Nhìn cái bánh kìa! Giờ Momo làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I close my eyes and make a wish.",
+                "vi": "Tớ nhắm mắt lại và ước một điều."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "blow-candles",
+          "text": {
+            "en": "Blow, Momo, blow! I blow out the candles. Whoosh! One, two, three, four!",
+            "vi": "Thổi đi Momo, thổi đi! Tớ thổi tắt nến. Phù! Một, hai, ba, bốn!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Blow, Momo, blow!",
+                "vi": "Thổi đi Momo, thổi đi!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I blow out the candles. Whoosh! One, two, three, four!",
+                "vi": "Tớ thổi tắt nến. Phù! Một, hai, ba, bốn!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "give-present",
+          "text": {
+            "en": "This present is for you, Momo! Thank you, Pip! Can I open it now?",
+            "vi": "Món quà này tặng Momo đấy! Cảm ơn Pip! Tớ mở bây giờ được không?"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "This present is for you, Momo!",
+                "vi": "Món quà này tặng Momo đấy!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Thank you, Pip! Can I open it now?",
+                "vi": "Cảm ơn Pip! Tớ mở bây giờ được không?"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "party",
+          "text": {
+            "en": "We sing Happy Birthday together!",
+            "vi": "Mọi người cùng hát Chúc mừng sinh nhật!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:birthday",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "How old are you? I am four years old."
+          },
+          "options": [
+            "make-wish",
+            "birthday-four",
+            "give-present"
+          ],
+          "answerId": "birthday-four",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How old are you?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am four years old."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you do now? I blow out the candles. Whoosh!"
+          },
+          "options": [
+            "blow-candles",
+            "make-wish"
+          ],
+          "answerId": "blow-candles",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do now?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I blow out the candles. Whoosh!"
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you do with your eyes closed? I close my eyes and make a wish."
+          },
+          "options": [
+            "blow-candles",
+            "make-wish"
+          ],
+          "answerId": "make-wish",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do with your eyes closed?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I close my eyes and make a wish."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What does Pip give you? Pip gives me a present."
+          },
+          "options": [
+            "birthday-four",
+            "give-present",
+            "blow-candles"
+          ],
+          "answerId": "give-present",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What does Pip give you?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Pip gives me a present."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "logic:birthday-order",
+      "instruction": {
+        "en": "What happens first? Tap the pictures in order.",
+        "vi": "Chuyện gì xảy ra trước? Bé chạm các tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "wish",
+              "pic": "make-wish"
+            },
+            {
+              "id": "p1",
+              "text": "blow",
+              "pic": "blow-candles"
+            },
+            {
+              "id": "p2",
+              "text": "present",
+              "pic": "give-present"
+            }
+          ],
+          "sentence": {
+            "en": "I make a wish, I blow out the candles, and then I open my present.",
+            "vi": "Tớ ước, tớ thổi nến, rồi tớ mở quà."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "wish",
+              "pic": "make-wish"
+            },
+            {
+              "id": "p1",
+              "text": "blow",
+              "pic": "blow-candles"
+            }
+          ],
+          "sentence": {
+            "en": "First I make a wish, and then I blow out the candles.",
+            "vi": "Tớ ước trước, rồi tớ thổi nến."
+          }
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-abc",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "balloon-red"
+            },
+            {
+              "id": "r2",
+              "icon": "balloon-blue"
+            },
+            {
+              "id": "r3",
+              "icon": "balloon-red"
+            },
+            {
+              "id": "r4",
+              "icon": "balloon-blue"
+            },
+            {
+              "id": "r5",
+              "icon": "balloon-blue"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "balloon-blue"
+            },
+            {
+              "id": "b",
+              "icon": "balloon-red"
+            },
+            {
+              "id": "c",
+              "icon": "present"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Red, blue, red, blue!",
+            "vi": "Đỏ, xanh, đỏ, xanh!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "balloon-red"
+            },
+            {
+              "id": "r2",
+              "icon": "balloon-blue"
+            },
+            {
+              "id": "r3",
+              "icon": "present"
+            },
+            {
+              "id": "r4",
+              "icon": "balloon-red"
+            },
+            {
+              "id": "r5",
+              "icon": "present"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "present"
+            },
+            {
+              "id": "b",
+              "icon": "balloon-red"
+            },
+            {
+              "id": "c",
+              "icon": "balloon-blue"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "Red balloon, blue balloon, present!",
+            "vi": "Bóng đỏ, bóng xanh, hộp quà!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I am"
+            },
+            {
+              "id": "w1",
+              "text": "four"
+            },
+            {
+              "id": "w2",
+              "text": "years old."
+            }
+          ],
+          "sentence": {
+            "en": "I am four years old.",
+            "vi": "Tớ bốn tuổi."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I blow out"
+            },
+            {
+              "id": "w1",
+              "text": "the candles"
+            },
+            {
+              "id": "w2",
+              "text": "on my cake."
+            }
+          ],
+          "sentence": {
+            "en": "I blow out the candles on my cake.",
+            "vi": "Tớ thổi tắt nến trên bánh của tớ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "Happy birthday!",
+          "vi": "Chúc mừng sinh nhật!"
+        },
+        {
+          "en": "I am four years old.",
+          "vi": "Tớ bốn tuổi."
+        },
+        {
+          "en": "I close my eyes and make a wish.",
+          "vi": "Tớ nhắm mắt lại và ước một điều."
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many balloons? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả bóng bay nào?"
+          },
+          "object": "balloon",
+          "count": 8,
+          "options": [
+            8,
+            9,
+            7
+          ],
+          "conclusion": {
+            "en": "Eight balloons for the party!",
+            "vi": "Tám quả bóng bay cho bữa tiệc!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many presents? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy hộp quà nào?"
+          },
+          "object": "gift",
+          "count": 7,
+          "options": [
+            7,
+            6,
+            8
+          ],
+          "conclusion": {
+            "en": "Seven presents for Momo!",
+            "vi": "Bảy hộp quà cho Momo!"
+          }
+        }
+      ]
+    }
+  ]
+}

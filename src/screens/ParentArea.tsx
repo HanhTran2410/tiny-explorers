@@ -78,6 +78,8 @@ const SKILL_NAMES: Record<string, string> = {
   'logic:life-cycle': 'Xếp thứ tự trứng – sâu – kén – bướm',
   'listening:want-to-be': 'Nghe câu I want to be a … because …',
   'logic:helper-sort': 'Xếp đồ vào nhóm chữa bệnh / làm ra đồ ăn',
+  'listening:birthday': 'Nghe câu How old are you? I am … years old',
+  'logic:birthday-order': 'Xếp thứ tự ước – thổi nến – mở quà',
   'listening:turns': 'Nghe câu It is my turn / your turn',
   'logic:turn-order': 'Xếp thứ tự hỏi – chờ lượt – đến lượt',
   'listening:school-day': 'Nghe câu In the morning … / After lunch …',

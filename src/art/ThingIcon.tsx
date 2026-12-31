@@ -1,4 +1,4 @@
-import type { BugThing, OwnThing, TransportThing, HealthThing, XmasThing, ToolThing, DayThing, ShareThing, ClothesThing, FoodKind, HabitatThing, HouseThing, MealThing, PaintThing, TrafficThing, ThingIconKind, WeatherThing } from '../content';
+import type { BirthdayThing, BugThing, OwnThing, TransportThing, HealthThing, XmasThing, ToolThing, DayThing, ShareThing, ClothesThing, FoodKind, HabitatThing, HouseThing, MealThing, PaintThing, TrafficThing, ThingIconKind, WeatherThing } from '../content';
 import { RoomIcon } from './Bedroom';
 import { BinIcon, FoodIcon } from './Food';
 import { HabitatIcon } from './Habitat';
@@ -14,6 +14,7 @@ import { HealthIcon } from './Health';
 import { TransportIcon } from './Transport';
 import { OwnIcon } from './Whose';
 import { BugIcon } from './Bugs';
+import { BirthdayIcon } from './Birthday';
 import { TrafficIcon } from './Traffic';
 import { WeatherThingIcon } from './Weather';
 
@@ -32,6 +33,7 @@ const HEALTH: readonly string[] = ['candy', 'chips', 'ice-cream', 'every-day', '
 const TRANSPORT: readonly string[] = ['sailboat', 'canoe', 'plane-mini', 'air-balloon', 'car-mini', 'bike-mini'] satisfies TransportThing[];
 const OWN: readonly string[] = ['handbag', 'dad-hat', 'glasses', 'cane', 'baby-bottle'] satisfies OwnThing[];
 const BUGS: readonly string[] = ['caterpillar', 'ladybug', 'cocoon'] satisfies BugThing[];
+const BIRTHDAY: readonly string[] = ['balloon-red', 'balloon-blue', 'present'] satisfies BirthdayThing[];
 const FOODS: readonly string[] = ['apple', 'banana', 'orange', 'watermelon', 'milk', 'carrot', 'broccoli', 'corn'] satisfies FoodKind[];
 
 /** The small picture on a word card, a thing to sort, or a sort group. */
@@ -52,6 +54,7 @@ export function ThingIcon({ kind, color }: { kind: ThingIconKind; color?: string
   if (TRANSPORT.includes(kind)) return <TransportIcon kind={kind as TransportThing} />;
   if (OWN.includes(kind)) return <OwnIcon kind={kind as OwnThing} />;
   if (BUGS.includes(kind)) return <BugIcon kind={kind as BugThing} />;
+  if (BIRTHDAY.includes(kind)) return <BirthdayIcon kind={kind as BirthdayThing} />;
   if (FOODS.includes(kind)) return <FoodIcon kind={kind as FoodKind} className="thing-icon" />;
-  return <RoomIcon kind={kind as Exclude<ThingIconKind, FoodKind | 'bowl' | 'basket' | WeatherThing | HabitatThing | MealThing | TrafficThing | PaintThing | HouseThing | ClothesThing | ShareThing | DayThing | ToolThing | XmasThing | HealthThing | TransportThing | OwnThing | BugThing>} color={color} />;
+  return <RoomIcon kind={kind as Exclude<ThingIconKind, FoodKind | 'bowl' | 'basket' | WeatherThing | HabitatThing | MealThing | TrafficThing | PaintThing | HouseThing | ClothesThing | ShareThing | DayThing | ToolThing | XmasThing | HealthThing | TransportThing | OwnThing | BugThing | BirthdayThing>} color={color} />;
 }
