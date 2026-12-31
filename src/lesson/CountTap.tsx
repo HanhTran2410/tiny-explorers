@@ -5,6 +5,7 @@ import { DayIcon } from '../art/DayNight';
 import { ToolIcon } from '../art/Tools';
 import { XmasIcon } from '../art/Xmas';
 import { HealthIcon } from '../art/Health';
+import { TransportIcon } from '../art/Transport';
 import { BoneIcon } from '../art/Feed';
 import { MealIcon } from '../art/Meals';
 import { CrabIcon } from '../art/Habitat';
@@ -106,6 +107,8 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
     case 'sock':
     case 'shoe':
       return <ClothesIcon kind={kind} className="" />;
+    case 'sailboat':
+      return <TransportIcon kind="sailboat" className="" />;
     case 'candy':
       return <HealthIcon kind="candy" className="" />;
     case 'bauble':

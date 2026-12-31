@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-vehicles-u03",
+  "level": 2,
+  "world": "things-that-go",
+  "title": {
+    "en": "On the Road, on the Water, in the Sky",
+    "vi": "Trên đường, dưới nước, trên trời"
+  },
+  "patterns": [
+    "Where does a {vehicle} go?",
+    "A {vehicle} goes on the {road / water / tracks}.",
+    "A plane flies in the sky."
+  ],
+  "vocab": [
+    "road",
+    "water",
+    "sky",
+    "tracks",
+    "goes",
+    "flies",
+    "car",
+    "train",
+    "boat",
+    "plane",
+    "balloon"
+  ],
+  "sticker": "road-water-sky",
+  "outro": {
+    "en": "On the road, on the water, in the sky. Let's go! Bye-bye!",
+    "vi": "Trên đường, dưới nước, trên trời. Mình đi thôi! Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Things go on the road, on the water and in the sky!",
+            "vi": "Chào bạn! Tớ là Momo. Xe cộ đi trên đường, dưới nước và trên trời!"
+          }
+        },
+        {
+          "pose": "car",
+          "text": {
+            "en": "Where does a car go? A car goes on the road. Beep, beep!",
+            "vi": "Ô tô đi ở đâu? Ô tô đi trên đường. Bíp, bíp!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where does a car go?",
+                "vi": "Ô tô đi ở đâu?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A car goes on the road. Beep, beep!",
+                "vi": "Ô tô đi trên đường. Bíp, bíp!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "train",
+          "text": {
+            "en": "Where does a train go? A train goes on the tracks. Choo-choo!",
+            "vi": "Tàu hoả đi ở đâu? Tàu hoả chạy trên đường ray. Xình xịch!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where does a train go?",
+                "vi": "Tàu hoả đi ở đâu?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A train goes on the tracks. Choo-choo!",
+                "vi": "Tàu hoả chạy trên đường ray. Xình xịch!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "boat",
+          "text": {
+            "en": "Can a boat go on the road? No! A boat goes on the water. It can't go on the road.",
+            "vi": "Thuyền đi trên đường được không? Không! Thuyền đi trên nước. Thuyền không đi trên đường được."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Can a boat go on the road?",
+                "vi": "Thuyền đi trên đường được không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "No! A boat goes on the water. It can't go on the road.",
+                "vi": "Không! Thuyền đi trên nước. Thuyền không đi trên đường được."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "plane",
+          "text": {
+            "en": "What flies in the sky? A plane flies in the sky, high above the clouds.",
+            "vi": "Cái gì bay trên trời? Máy bay bay trên trời, cao trên những đám mây."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What flies in the sky?",
+                "vi": "Cái gì bay trên trời?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A plane flies in the sky, high above the clouds.",
+                "vi": "Máy bay bay trên trời, cao trên những đám mây."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "Road, water, sky. Let's go!",
+            "vi": "Đường bộ, dưới nước, trên trời. Mình đi thôi!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:where-go",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Which one goes on the water? A boat goes on the water."
+          },
+          "options": [
+            "car",
+            "boat",
+            "train"
+          ],
+          "answerId": "boat",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Which one goes on the water?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A boat goes on the water."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Which one flies in the sky? A plane flies in the sky."
+          },
+          "options": [
+            "plane",
+            "bus",
+            "boat"
+          ],
+          "answerId": "plane",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Which one flies in the sky?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A plane flies in the sky."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Which one goes on the tracks? A train goes on the tracks."
+          },
+          "options": [
+            "car",
+            "train"
+          ],
+          "answerId": "train",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Which one goes on the tracks?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A train goes on the tracks."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Which one can't go on the water? A bike can't go on the water. It goes on the road."
+          },
+          "options": [
+            "boat",
+            "bike"
+          ],
+          "answerId": "bike",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Which one can't go on the water?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A bike can't go on the water. It goes on the road."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "skill": "logic:road-water-sky",
+      "instruction": {
+        "en": "Where does it go? Put each one in the right place.",
+        "vi": "Xe này đi ở đâu? Bé đặt mỗi thứ vào đúng chỗ nhé!"
+      },
+      "groups": [
+        {
+          "id": "land",
+          "icon": "land",
+          "label": {
+            "en": "on the road",
+            "vi": "trên đường"
+          }
+        },
+        {
+          "id": "water",
+          "icon": "water",
+          "label": {
+            "en": "on the water",
+            "vi": "dưới nước"
+          }
+        },
+        {
+          "id": "sky",
+          "icon": "sky",
+          "label": {
+            "en": "in the sky",
+            "vi": "trên trời"
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "l1",
+          "icon": "car-mini",
+          "group": "land"
+        },
+        {
+          "id": "l2",
+          "icon": "bike-mini",
+          "group": "land"
+        },
+        {
+          "id": "w1",
+          "icon": "sailboat",
+          "group": "water"
+        },
+        {
+          "id": "w2",
+          "icon": "canoe",
+          "group": "water"
+        },
+        {
+          "id": "s1",
+          "icon": "plane-mini",
+          "group": "sky"
+        },
+        {
+          "id": "s2",
+          "icon": "air-balloon",
+          "group": "sky"
+        }
+      ],
+      "conclusion": {
+        "en": "A car and a bike go on the road. A sailboat and a canoe go on the water. A plane and a balloon fly in the sky.",
+        "vi": "Ô tô và xe đạp đi trên đường. Thuyền buồm và ca nô đi dưới nước. Máy bay và khinh khí cầu bay trên trời."
+      }
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-abc",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "car-mini"
+            },
+            {
+              "id": "r2",
+              "icon": "sailboat"
+            },
+            {
+              "id": "r3",
+              "icon": "plane-mini"
+            },
+            {
+              "id": "r4",
+              "icon": "car-mini"
+            },
+            {
+              "id": "r5",
+              "icon": "sailboat"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "plane-mini"
+            },
+            {
+              "id": "b",
+              "icon": "car-mini"
+            },
+            {
+              "id": "c",
+              "icon": "sailboat"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Road, water, sky! Road, water, sky!",
+            "vi": "Đường, nước, trời! Đường, nước, trời!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "air-balloon"
+            },
+            {
+              "id": "r2",
+              "icon": "air-balloon"
+            },
+            {
+              "id": "r3",
+              "icon": "canoe"
+            },
+            {
+              "id": "r4",
+              "icon": "air-balloon"
+            },
+            {
+              "id": "r5",
+              "icon": "canoe"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "canoe"
+            },
+            {
+              "id": "b",
+              "icon": "air-balloon"
+            },
+            {
+              "id": "c",
+              "icon": "bike-mini"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Balloon, balloon, canoe!",
+            "vi": "Khinh khí cầu, khinh khí cầu, ca nô!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "A boat"
+            },
+            {
+              "id": "w1",
+              "text": "goes"
+            },
+            {
+              "id": "w2",
+              "text": "on the water.",
+              "icon": "sailboat"
+            }
+          ],
+          "sentence": {
+            "en": "A boat goes on the water.",
+            "vi": "Thuyền đi trên nước."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "A plane"
+            },
+            {
+              "id": "w1",
+              "text": "flies"
+            },
+            {
+              "id": "w2",
+              "text": "in the sky.",
+              "icon": "plane-mini"
+            }
+          ],
+          "sentence": {
+            "en": "A plane flies in the sky.",
+            "vi": "Máy bay bay trên trời."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "A car goes on the road.",
+          "vi": "Ô tô đi trên đường."
+        },
+        {
+          "en": "A boat goes on the water.",
+          "vi": "Thuyền đi trên nước."
+        },
+        {
+          "en": "A plane flies in the sky.",
+          "vi": "Máy bay bay trên trời."
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many boats? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc thuyền nào?"
+          },
+          "object": "sailboat",
+          "count": 7,
+          "options": [
+            7,
+            6,
+            8
+          ],
+          "conclusion": {
+            "en": "Seven boats on the water!",
+            "vi": "Bảy chiếc thuyền trên mặt nước!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many cars? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc ô tô nào?"
+          },
+          "object": "car",
+          "count": 10,
+          "options": [
+            10,
+            9,
+            8
+          ],
+          "conclusion": {
+            "en": "Ten cars on the road! Beep, beep!",
+            "vi": "Mười chiếc ô tô trên đường! Bíp, bíp!"
+          }
+        }
+      ]
+    }
+  ]
+}

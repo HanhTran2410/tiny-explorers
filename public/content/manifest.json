@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-22",
+  "contentVersion": "2026.12.31-23",
   "units": [
     {
       "id": "L1-body-u01",
@@ -528,6 +528,17 @@
       },
       "path": "content/L2/yummy-food/u03/unit.json",
       "sticker": "fruit-salad"
+    },
+    {
+      "id": "L2-vehicles-u03",
+      "level": 2,
+      "world": "things-that-go",
+      "title": {
+        "en": "On the Road, on the Water, in the Sky",
+        "vi": "Trên đường, dưới nước, trên trời"
+      },
+      "path": "content/L2/things-that-go/u03/unit.json",
+      "sticker": "road-water-sky"
     }
   ],
   "comingSoon": []

@@ -77,7 +77,7 @@ function Bike() {
   );
 }
 
-function BikeBody() {
+export function BikeBody() {
   const frame = '#4f9be8';
   return (
     <g>
