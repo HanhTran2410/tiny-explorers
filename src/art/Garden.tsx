@@ -86,7 +86,7 @@ function Leaf() {
 }
 
 /** A butterfly centred on (0, 0), about 120 wide. */
-function ButterflyShape() {
+export function ButterflyShape() {
   return (
     <g>
       <g fill="#b07ce8">
@@ -122,7 +122,7 @@ function Butterfly() {
 }
 
 /** A bee centred on (0, 0), about 110 wide. */
-function BeeShape() {
+export function BeeShape() {
   return (
     <g>
       <g fill="#dff1ff" stroke="#9fc8ea" strokeWidth="3">

@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-9",
+  "contentVersion": "2026.12.31-10",
   "units": [
     {
       "id": "L1-body-u01",
@@ -220,6 +220,17 @@
       },
       "path": "content/L1/my-family/u02/unit.json",
       "sticker": "good-morning"
+    },
+    {
+      "id": "L1-garden-u02",
+      "level": 1,
+      "world": "nature-garden",
+      "title": {
+        "en": "One, Two, Three Flowers",
+        "vi": "Một, hai, ba bông hoa"
+      },
+      "path": "content/L1/nature-garden/u02/unit.json",
+      "sticker": "garden-count"
     },
     {
       "id": "L2-home-u03",
