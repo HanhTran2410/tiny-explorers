@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-17",
+  "contentVersion": "2026.12.31-18",
   "units": [
     {
       "id": "L1-body-u01",
@@ -473,6 +473,17 @@
       },
       "path": "content/L2/nature-garden/u02/unit.json",
       "sticker": "day-night"
+    },
+    {
+      "id": "L2-jobs-u02",
+      "level": 2,
+      "world": "jobs-helpers",
+      "title": {
+        "en": "What Do Helpers Use?",
+        "vi": "Người giúp đỡ dùng gì?"
+      },
+      "path": "content/L2/jobs-helpers/u02/unit.json",
+      "sticker": "helper-tools"
     }
   ],
   "comingSoon": []

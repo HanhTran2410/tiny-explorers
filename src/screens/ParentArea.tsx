@@ -74,6 +74,8 @@ const SKILL_NAMES: Record<string, string> = {
   'vocab:tet': 'Từ vựng: Tết',
   'math:count-5': 'Đếm đến 5',
   'listening:help': 'Nghe câu I help … (giúp việc nhà)',
+  'listening:tools': 'Nghe câu A doctor uses a … to …',
+  'logic:tools': 'Xếp dụng cụ vào đúng nghề',
   'listening:day-night': 'Nghe câu In the morning … / At night …',
   'logic:day-night': 'Xếp đồ vào ban ngày hay ban đêm',
   'logic:day-order': 'Xếp thứ tự sáng – trưa – chiều – tối',
