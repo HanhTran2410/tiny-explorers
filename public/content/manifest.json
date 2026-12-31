@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2027.01.01-6",
+  "contentVersion": "2027.01.01-7",
   "units": [
     {
       "id": "L1-body-u01",
@@ -605,6 +605,17 @@
       },
       "path": "content/L2/nature-garden/u03/unit.json",
       "sticker": "caterpillar"
+    },
+    {
+      "id": "L2-jobs-u03",
+      "level": 2,
+      "world": "jobs-helpers",
+      "title": {
+        "en": "When I Grow Up",
+        "vi": "Khi tớ lớn lên"
+      },
+      "path": "content/L2/jobs-helpers/u03/unit.json",
+      "sticker": "grow-up"
     }
   ],
   "comingSoon": []

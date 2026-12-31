@@ -1,0 +1,530 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-jobs-u03",
+  "level": 2,
+  "world": "jobs-helpers",
+  "title": {
+    "en": "When I Grow Up",
+    "vi": "Khi tớ lớn lên"
+  },
+  "patterns": [
+    "What do you want to be when you grow up?",
+    "I want to be a {job}.",
+    "I want to be a {job} because I want to {verb}."
+  ],
+  "vocab": [
+    "grow up",
+    "want to be",
+    "because",
+    "farmer",
+    "doctor",
+    "firefighter",
+    "chef",
+    "teacher",
+    "grow",
+    "help",
+    "cook",
+    "teach"
+  ],
+  "sticker": "grow-up",
+  "outro": {
+    "en": "When I grow up, I want to help people. Bye-bye!",
+    "vi": "Khi lớn lên, tớ muốn giúp đỡ mọi người. Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Today I dress up. Guess what I want to be!",
+            "vi": "Chào bạn! Tớ là Momo. Hôm nay tớ hóa trang. Bạn đoán xem tớ muốn làm nghề gì nhé!"
+          }
+        },
+        {
+          "pose": "farmer",
+          "text": {
+            "en": "What do you want to be when you grow up? I want to be a farmer because I want to grow carrots.",
+            "vi": "Khi lớn lên, Momo muốn làm nghề gì? Tớ muốn làm nông dân vì tớ muốn trồng cà rốt."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you want to be when you grow up?",
+                "vi": "Khi lớn lên, Momo muốn làm nghề gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I want to be a farmer because I want to grow carrots.",
+                "vi": "Tớ muốn làm nông dân vì tớ muốn trồng cà rốt."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "doctor",
+          "text": {
+            "en": "Do you want to be a doctor too? Yes! I want to be a doctor because I want to help sick people.",
+            "vi": "Momo cũng muốn làm bác sĩ à? Đúng! Tớ muốn làm bác sĩ vì tớ muốn giúp người bị ốm."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Do you want to be a doctor too?",
+                "vi": "Momo cũng muốn làm bác sĩ à?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes! I want to be a doctor because I want to help sick people.",
+                "vi": "Đúng! Tớ muốn làm bác sĩ vì tớ muốn giúp người bị ốm."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "chef",
+          "text": {
+            "en": "What about a chef? I want to be a chef because I want to cook yummy food.",
+            "vi": "Còn đầu bếp thì sao? Tớ muốn làm đầu bếp vì tớ muốn nấu món ăn ngon."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What about a chef?",
+                "vi": "Còn đầu bếp thì sao?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I want to be a chef because I want to cook yummy food.",
+                "vi": "Tớ muốn làm đầu bếp vì tớ muốn nấu món ăn ngon."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "teacher",
+          "text": {
+            "en": "And a teacher? I want to be a teacher because I want to read stories to children.",
+            "vi": "Còn cô giáo? Tớ muốn làm cô giáo vì tớ muốn đọc truyện cho các bạn nhỏ."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "And a teacher?",
+                "vi": "Còn cô giáo?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I want to be a teacher because I want to read stories to children.",
+                "vi": "Tớ muốn làm cô giáo vì tớ muốn đọc truyện cho các bạn nhỏ."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "So many jobs! What do you want to be when you grow up?",
+            "vi": "Nhiều nghề quá! Còn bạn, lớn lên bạn muốn làm gì?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:want-to-be",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What do you want to be when you grow up? I want to be a farmer because I want to grow carrots."
+          },
+          "options": [
+            "chef",
+            "farmer",
+            "doctor"
+          ],
+          "answerId": "farmer",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you want to be when you grow up?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I want to be a farmer because I want to grow carrots."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you want to be when you grow up? I want to be a firefighter because I want to put out fires."
+          },
+          "options": [
+            "firefighter",
+            "teacher"
+          ],
+          "answerId": "firefighter",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you want to be when you grow up?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I want to be a firefighter because I want to put out fires."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you want to be when you grow up? I want to be a chef because I want to cook yummy food."
+          },
+          "options": [
+            "farmer",
+            "chef"
+          ],
+          "answerId": "chef",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you want to be when you grow up?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I want to be a chef because I want to cook yummy food."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you want to be when you grow up? I want to be a doctor because I want to help sick people."
+          },
+          "options": [
+            "teacher",
+            "firefighter",
+            "doctor"
+          ],
+          "answerId": "doctor",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you want to be when you grow up?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I want to be a doctor because I want to help sick people."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "skill": "logic:helper-sort",
+      "instruction": {
+        "en": "Who uses it? Put each thing with the right helper.",
+        "vi": "Ai dùng đồ này? Bé đặt mỗi đồ vào đúng người nhé!"
+      },
+      "groups": [
+        {
+          "id": "doc",
+          "icon": "doctor-bag",
+          "label": {
+            "en": "doctor",
+            "vi": "bác sĩ"
+          }
+        },
+        {
+          "id": "cook",
+          "icon": "chef-hat",
+          "label": {
+            "en": "chef",
+            "vi": "đầu bếp"
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "d1",
+          "icon": "stethoscope",
+          "group": "doc"
+        },
+        {
+          "id": "d2",
+          "icon": "bandage",
+          "group": "doc"
+        },
+        {
+          "id": "c1",
+          "icon": "pan",
+          "group": "cook"
+        },
+        {
+          "id": "c2",
+          "icon": "pot",
+          "group": "cook"
+        },
+        {
+          "id": "c3",
+          "icon": "carrot",
+          "group": "cook"
+        }
+      ],
+      "conclusion": {
+        "en": "A doctor uses a stethoscope and a bandage. A chef cooks carrots in a pan and a pot.",
+        "vi": "Bác sĩ dùng ống nghe và băng dán. Đầu bếp nấu cà rốt bằng chảo và nồi."
+      }
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-missing",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "doctor-bag"
+            },
+            {
+              "id": "r2",
+              "icon": "fire-helmet"
+            },
+            {
+              "id": "r3",
+              "icon": "chef-hat"
+            },
+            {
+              "id": "r4",
+              "icon": "doctor-bag"
+            },
+            {
+              "id": "r5",
+              "icon": "chef-hat"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "chef-hat"
+            },
+            {
+              "id": "b",
+              "icon": "fire-helmet"
+            },
+            {
+              "id": "c",
+              "icon": "doctor-bag"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Doctor, firefighter, chef!",
+            "vi": "Bác sĩ, lính cứu hỏa, đầu bếp!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "carrot"
+            },
+            {
+              "id": "r2",
+              "icon": "carrot"
+            },
+            {
+              "id": "r3",
+              "icon": "corn"
+            },
+            {
+              "id": "r4",
+              "icon": "carrot"
+            },
+            {
+              "id": "r5",
+              "icon": "carrot"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "carrot"
+            },
+            {
+              "id": "b",
+              "icon": "corn"
+            },
+            {
+              "id": "c",
+              "icon": "broccoli"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Carrot, carrot, corn! A farmer grows them.",
+            "vi": "Cà rốt, cà rốt, ngô! Nông dân trồng chúng đấy."
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I want"
+            },
+            {
+              "id": "w1",
+              "text": "to be"
+            },
+            {
+              "id": "w2",
+              "text": "a farmer."
+            }
+          ],
+          "sentence": {
+            "en": "I want to be a farmer.",
+            "vi": "Tớ muốn làm nông dân."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I want to be a chef"
+            },
+            {
+              "id": "w1",
+              "text": "because I want"
+            },
+            {
+              "id": "w2",
+              "text": "to cook."
+            }
+          ],
+          "sentence": {
+            "en": "I want to be a chef because I want to cook.",
+            "vi": "Tớ muốn làm đầu bếp vì tớ muốn nấu ăn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "What do you want to be when you grow up?",
+          "vi": "Khi lớn lên bạn muốn làm nghề gì?"
+        },
+        {
+          "en": "I want to be a doctor.",
+          "vi": "Tớ muốn làm bác sĩ."
+        },
+        {
+          "en": "I want to be a doctor because I want to help people.",
+          "vi": "Tớ muốn làm bác sĩ vì tớ muốn giúp mọi người."
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "The farmer grows carrots. How many carrots? Tap and count.",
+            "vi": "Bác nông dân trồng cà rốt. Bé chạm và đếm xem có mấy củ nào?"
+          },
+          "object": "carrot",
+          "count": 9,
+          "options": [
+            9,
+            8,
+            10
+          ],
+          "conclusion": {
+            "en": "Nine carrots from the farm!",
+            "vi": "Chín củ cà rốt từ nông trại!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many helmets? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc mũ cứu hỏa nào?"
+          },
+          "object": "helmet",
+          "count": 6,
+          "options": [
+            6,
+            7,
+            5
+          ],
+          "conclusion": {
+            "en": "Six helmets for six firefighters!",
+            "vi": "Sáu chiếc mũ cho sáu chú lính cứu hỏa!"
+          }
+        }
+      ]
+    }
+  ]
+}
