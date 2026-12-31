@@ -74,6 +74,8 @@ const SKILL_NAMES: Record<string, string> = {
   'vocab:tet': 'Từ vựng: Tết',
   'math:count-5': 'Đếm đến 5',
   'listening:help': 'Nghe câu I help … (giúp việc nhà)',
+  'listening:position': 'Nghe câu I am behind / next to / in front of the tree',
+  'logic:hide-order': 'Xếp thứ tự trò trốn tìm: đếm, trốn, tìm thấy',
   'listening:please': 'Nghe câu Can I have …, please? / Here you are. / Thank you!',
   'math:pattern-abc': 'Quy luật ABC, tìm phần còn thiếu',
   'listening:dressed': 'Nghe câu First / Next / Then / Last, I put on my …',

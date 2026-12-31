@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-play-u02",
+  "level": 2,
+  "world": "playground",
+  "title": {
+    "en": "Hide and Seek",
+    "vi": "Trốn tìm"
+  },
+  "patterns": [
+    "Where are you?",
+    "I am {behind / next to / in front of} the tree.",
+    "One, two, three ... ten! Ready or not, here I come!"
+  ],
+  "vocab": [
+    "hide",
+    "seek",
+    "find",
+    "behind",
+    "next to",
+    "in front of",
+    "tree",
+    "ready",
+    "here I come",
+    "count"
+  ],
+  "sticker": "hide-seek",
+  "outro": {
+    "en": "Hide and seek is so much fun. Let us play again tomorrow! Bye-bye!",
+    "vi": "Trốn tìm vui quá. Mai mình lại chơi nhé! Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Let's play hide and seek with Pip!",
+            "vi": "Chào bạn! Tớ là Momo. Mình chơi trốn tìm với Pip nào!"
+          }
+        },
+        {
+          "pose": "count-ten",
+          "text": {
+            "en": "One, two, three, four, five, six, seven, eight, nine, ten! Ready or not, here I come! Shh! I am hiding.",
+            "vi": "Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Tớ đi tìm đây! Suỵt! Tớ đang trốn."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "One, two, three, four, five, six, seven, eight, nine, ten! Ready or not, here I come!",
+                "vi": "Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Tớ đi tìm đây!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Shh! I am hiding.",
+                "vi": "Suỵt! Tớ đang trốn."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "behind-tree",
+          "text": {
+            "en": "Where are you, Momo? I am behind the tree. Can you see my tail?",
+            "vi": "Momo ở đâu rồi? Tớ ở sau cái cây. Cậu có thấy đuôi tớ không?"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where are you, Momo?",
+                "vi": "Momo ở đâu rồi?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am behind the tree. Can you see my tail?",
+                "vi": "Tớ ở sau cái cây. Cậu có thấy đuôi tớ không?"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "next-to-tree",
+          "text": {
+            "en": "Now where are you? I am next to the tree.",
+            "vi": "Giờ Momo ở đâu? Tớ ở cạnh cái cây."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Now where are you?",
+                "vi": "Giờ Momo ở đâu?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am next to the tree.",
+                "vi": "Tớ ở cạnh cái cây."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "in-front-tree",
+          "text": {
+            "en": "And where are you now? I am in front of the tree. You can see me!",
+            "vi": "Còn bây giờ Momo ở đâu? Tớ ở trước cái cây. Cậu thấy tớ rồi!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "And where are you now?",
+                "vi": "Còn bây giờ Momo ở đâu?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am in front of the tree. You can see me!",
+                "vi": "Tớ ở trước cái cây. Cậu thấy tớ rồi!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "found-you",
+          "text": {
+            "en": "I found you, Momo! Yay! Hide and seek is so much fun!",
+            "vi": "Tớ tìm thấy Momo rồi! Yeah! Trốn tìm vui quá!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "I found you, Momo!",
+                "vi": "Tớ tìm thấy Momo rồi!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yay! Hide and seek is so much fun!",
+                "vi": "Yeah! Trốn tìm vui quá!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:position",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Where are you, Momo? I am behind the tree."
+          },
+          "options": [
+            "next-to-tree",
+            "behind-tree",
+            "in-front-tree"
+          ],
+          "answerId": "behind-tree",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where are you, Momo?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am behind the tree."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where are you, Momo? I am in front of the tree."
+          },
+          "options": [
+            "in-front-tree",
+            "next-to-tree",
+            "behind-tree"
+          ],
+          "answerId": "in-front-tree",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where are you, Momo?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am in front of the tree."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where are you, Momo? I am next to the tree."
+          },
+          "options": [
+            "behind-tree",
+            "in-front-tree",
+            "next-to-tree"
+          ],
+          "answerId": "next-to-tree",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where are you, Momo?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am next to the tree."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What is Pip doing? Pip is counting to ten."
+          },
+          "options": [
+            "found-you",
+            "count-ten"
+          ],
+          "answerId": "count-ten",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is Pip doing?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Pip is counting to ten."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "logic:hide-order",
+      "instruction": {
+        "en": "What happens first? Tap the pictures in order.",
+        "vi": "Chuyện gì xảy ra trước? Bé chạm các tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "count",
+              "pic": "count-ten"
+            },
+            {
+              "id": "p1",
+              "text": "hide",
+              "pic": "behind-tree"
+            },
+            {
+              "id": "p2",
+              "text": "find",
+              "pic": "found-you"
+            }
+          ],
+          "sentence": {
+            "en": "Pip counts to ten. Momo hides. Then Pip finds Momo!",
+            "vi": "Pip đếm đến mười. Momo trốn. Rồi Pip tìm thấy Momo!"
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "count",
+              "pic": "count-ten"
+            },
+            {
+              "id": "p1",
+              "text": "find",
+              "pic": "found-you"
+            }
+          ],
+          "sentence": {
+            "en": "First Pip counts, and then Pip finds Momo.",
+            "vi": "Pip đếm trước, rồi Pip tìm thấy Momo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I am"
+            },
+            {
+              "id": "w1",
+              "text": "behind"
+            },
+            {
+              "id": "w2",
+              "text": "the tree."
+            }
+          ],
+          "sentence": {
+            "en": "I am behind the tree.",
+            "vi": "Tớ ở sau cái cây."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I am"
+            },
+            {
+              "id": "w1",
+              "text": "in front of"
+            },
+            {
+              "id": "w2",
+              "text": "the tree."
+            }
+          ],
+          "sentence": {
+            "en": "I am in front of the tree.",
+            "vi": "Tớ ở trước cái cây."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I am behind the tree.",
+          "vi": "Tớ ở sau cái cây."
+        },
+        {
+          "en": "I am next to the tree.",
+          "vi": "Tớ ở cạnh cái cây."
+        },
+        {
+          "en": "Ready or not, here I come!",
+          "vi": "Tớ đi tìm đây!"
+        }
+      ]
+    },
+    {
+      "id": "maze",
+      "type": "maze",
+      "skill": "math:maze",
+      "instruction": {
+        "en": "Help Momo find a place to hide. Move Momo along the path.",
+        "vi": "Bé giúp Momo tìm chỗ trốn nhé. Bé di Momo theo con đường!"
+      },
+      "items": [
+        {
+          "grid": [
+            "S.#..",
+            "..#.#",
+            "#...#",
+            "#.#.G"
+          ],
+          "goal": "behind-tree",
+          "conclusion": {
+            "en": "I am behind the tree. Shh! Pip cannot see me.",
+            "vi": "Tớ ở sau cái cây. Suỵt! Pip không thấy tớ đâu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "Count with Pip! How many birds? Tap and count.",
+            "vi": "Bé đếm cùng Pip nhé! Có mấy chú chim nào?"
+          },
+          "object": "bird",
+          "count": 10,
+          "options": [
+            10,
+            9,
+            8
+          ],
+          "conclusion": {
+            "en": "One, two, three, four, five, six, seven, eight, nine, ten! Ready or not, here I come!",
+            "vi": "Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười! Tớ đi tìm đây!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many butterflies are hiding? Tap and count.",
+            "vi": "Có mấy con bướm đang trốn? Bé chạm và đếm nhé!"
+          },
+          "object": "butterfly",
+          "count": 7,
+          "options": [
+            6,
+            7,
+            8
+          ],
+          "conclusion": {
+            "en": "Seven butterflies! I found them all.",
+            "vi": "Bảy con bướm! Tớ tìm thấy hết rồi."
+          }
+        }
+      ]
+    }
+  ]
+}

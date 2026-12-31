@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.31-15",
+  "contentVersion": "2026.12.31-16",
   "units": [
     {
       "id": "L1-body-u01",
@@ -451,6 +451,17 @@
       },
       "path": "content/L2/at-school/u02/unit.json",
       "sticker": "sharing"
+    },
+    {
+      "id": "L2-play-u02",
+      "level": 2,
+      "world": "playground",
+      "title": {
+        "en": "Hide and Seek",
+        "vi": "Trốn tìm"
+      },
+      "path": "content/L2/playground/u02/unit.json",
+      "sticker": "hide-seek"
     }
   ],
   "comingSoon": []
