@@ -1,4 +1,4 @@
-import type { SaladPicId, HealthPicId, XmasPicId, DayPicId, HidePicId, SharePicId, ClothesPicId, HousePicId, ChorePicId, TetPicId, SeePicId, ToyPicId, FeedPicId, ShapePicId, ColorPicId, TrafficPicId, MealPicId, HabitatPicId, CarePicId, MoonPicId, PlayWithPicId, GoPicId, AnimalPicId, BodyPart, FamilyMember, DoingPicId, FoodPicId, GardenPicId, GroupPicId, LikePicId, SizePicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
+import type { WhosePicId, SaladPicId, HealthPicId, XmasPicId, DayPicId, HidePicId, SharePicId, ClothesPicId, HousePicId, ChorePicId, TetPicId, SeePicId, ToyPicId, FeedPicId, ShapePicId, ColorPicId, TrafficPicId, MealPicId, HabitatPicId, CarePicId, MoonPicId, PlayWithPicId, GoPicId, AnimalPicId, BodyPart, FamilyMember, DoingPicId, FoodPicId, GardenPicId, GroupPicId, LikePicId, SizePicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
 import { AnimalPic, GroupPic } from './Animals';
 import { RoomPic } from './Bedroom';
 import { DoingPic } from './Doing';
@@ -23,6 +23,7 @@ import { DayPic } from './DayNight';
 import { XmasPic } from './Xmas';
 import { HealthPic } from './Health';
 import { SaladPic } from './Salad';
+import { WhosePic } from './Whose';
 import { TrafficPic } from './Traffic';
 import { JobPic } from './Jobs';
 import { LikePic } from './Likes';
@@ -78,6 +79,7 @@ export function Picture({ pic, highlight = null, className = '' }: { pic: Pic; h
   if (HABITAT.includes(pic)) return <HabitatPic id={pic as HabitatPicId} className={className} />;
   if (MEALS.includes(pic)) return <MealPic id={pic as MealPicId} className={className} />;
   if (TRAFFIC.includes(pic)) return <TrafficPic id={pic as TrafficPicId} className={className} />;
+  if (/^whose-/.test(pic)) return <WhosePic id={pic as WhosePicId} className={className} />;
   if (pic === 'wash-fruit' || pic === 'cut-fruit' || pic === 'mix-salad' || pic === 'eat-salad') return <SaladPic id={pic as SaladPicId} className={className} />;
   if (pic === 'eat-veggies' || pic === 'grow-strong') return <HealthPic id={pic as HealthPicId} className={className} />;
   if (pic === 'plain-tree' || pic === 'hang-balls' || pic === 'put-star' || pic === 'merry-xmas') return <XmasPic id={pic as XmasPicId} className={className} />;

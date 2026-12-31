@@ -1,0 +1,516 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-family-u03",
+  "level": 2,
+  "world": "my-family",
+  "title": {
+    "en": "Whose Hat Is This?",
+    "vi": "Mũ này của ai?"
+  },
+  "patterns": [
+    "Whose {thing} is this?",
+    "It is {person}'s {thing}."
+  ],
+  "vocab": [
+    "whose",
+    "this",
+    "hat",
+    "bag",
+    "glasses",
+    "bottle",
+    "walking stick",
+    "Mom's",
+    "Dad's",
+    "Grandma's",
+    "Grandpa's",
+    "the baby's"
+  ],
+  "sticker": "whose",
+  "outro": {
+    "en": "Everyone has their own things. Bye-bye!",
+    "vi": "Ai cũng có đồ của riêng mình. Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Look at all these things! Whose are they?",
+            "vi": "Chào bạn! Tớ là Momo. Nhìn bao nhiêu đồ này! Của ai nhỉ?"
+          }
+        },
+        {
+          "pose": "whose-dad",
+          "text": {
+            "en": "Whose hat is this? It is Dad's hat. Dad wears it every day.",
+            "vi": "Mũ này của ai? Mũ của bố. Ngày nào bố cũng đội."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Whose hat is this?",
+                "vi": "Mũ này của ai?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is Dad's hat. Dad wears it every day.",
+                "vi": "Mũ của bố. Ngày nào bố cũng đội."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "whose-mom",
+          "text": {
+            "en": "Whose bag is this? It is Mom's bag. It is pink.",
+            "vi": "Túi này của ai? Túi của mẹ. Túi màu hồng."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Whose bag is this?",
+                "vi": "Túi này của ai?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is Mom's bag. It is pink.",
+                "vi": "Túi của mẹ. Túi màu hồng."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "whose-grandma",
+          "text": {
+            "en": "Whose glasses are these? They are Grandma's glasses. She reads with them.",
+            "vi": "Kính này của ai? Kính của bà. Bà đeo kính để đọc sách."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Whose glasses are these?",
+                "vi": "Kính này của ai?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "They are Grandma's glasses. She reads with them.",
+                "vi": "Kính của bà. Bà đeo kính để đọc sách."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "whose-grandpa",
+          "text": {
+            "en": "Whose walking stick is this? It is Grandpa's walking stick.",
+            "vi": "Cây gậy này của ai? Gậy của ông."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Whose walking stick is this?",
+                "vi": "Cây gậy này của ai?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is Grandpa's walking stick.",
+                "vi": "Gậy của ông."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "whose-baby",
+          "text": {
+            "en": "Whose bottle is this? It is the baby's bottle. The baby drinks milk.",
+            "vi": "Bình sữa này của ai? Bình sữa của em bé. Em bé uống sữa."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Whose bottle is this?",
+                "vi": "Bình sữa này của ai?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is the baby's bottle. The baby drinks milk.",
+                "vi": "Bình sữa của em bé. Em bé uống sữa."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:whose",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Whose bottle is this? It is the baby's bottle."
+          },
+          "options": [
+            "whose-dad",
+            "whose-baby",
+            "whose-mom"
+          ],
+          "answerId": "whose-baby",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Whose bottle is this?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is the baby's bottle."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Whose hat is this? It is Dad's hat."
+          },
+          "options": [
+            "whose-dad",
+            "whose-grandma",
+            "whose-baby"
+          ],
+          "answerId": "whose-dad",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Whose hat is this?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is Dad's hat."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Whose glasses are these? They are Grandma's glasses."
+          },
+          "options": [
+            "whose-grandpa",
+            "whose-grandma"
+          ],
+          "answerId": "whose-grandma",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Whose glasses are these?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "They are Grandma's glasses."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Whose bag is this? It is Mom's bag."
+          },
+          "options": [
+            "whose-mom",
+            "whose-grandpa"
+          ],
+          "answerId": "whose-mom",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Whose bag is this?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is Mom's bag."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-missing",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "dad-hat"
+            },
+            {
+              "id": "r2",
+              "icon": "handbag"
+            },
+            {
+              "id": "r3",
+              "icon": "dad-hat"
+            },
+            {
+              "id": "r4",
+              "icon": "handbag"
+            },
+            {
+              "id": "r5",
+              "icon": "handbag"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "glasses"
+            },
+            {
+              "id": "b",
+              "icon": "dad-hat"
+            },
+            {
+              "id": "c",
+              "icon": "handbag"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Hat, bag, hat, bag!",
+            "vi": "Mũ, túi, mũ, túi!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "glasses"
+            },
+            {
+              "id": "r2",
+              "icon": "cane"
+            },
+            {
+              "id": "r3",
+              "icon": "baby-bottle"
+            },
+            {
+              "id": "r4",
+              "icon": "glasses"
+            },
+            {
+              "id": "r5",
+              "icon": "cane"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "baby-bottle"
+            },
+            {
+              "id": "b",
+              "icon": "glasses"
+            },
+            {
+              "id": "c",
+              "icon": "cane"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Glasses, stick, bottle! Glasses, stick, bottle!",
+            "vi": "Kính, gậy, bình sữa! Kính, gậy, bình sữa!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "It is"
+            },
+            {
+              "id": "w1",
+              "text": "Dad's"
+            },
+            {
+              "id": "w2",
+              "text": "hat.",
+              "icon": "dad-hat"
+            }
+          ],
+          "sentence": {
+            "en": "It is Dad's hat.",
+            "vi": "Mũ của bố."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "It is"
+            },
+            {
+              "id": "w1",
+              "text": "the baby's"
+            },
+            {
+              "id": "w2",
+              "text": "bottle.",
+              "icon": "baby-bottle"
+            }
+          ],
+          "sentence": {
+            "en": "It is the baby's bottle.",
+            "vi": "Bình sữa của em bé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "Whose hat is this?",
+          "vi": "Mũ này của ai?"
+        },
+        {
+          "en": "It is Dad's hat.",
+          "vi": "Mũ của bố."
+        },
+        {
+          "en": "It is the baby's bottle.",
+          "vi": "Bình sữa của em bé."
+        }
+      ]
+    },
+    {
+      "id": "puzzle",
+      "type": "puzzle",
+      "skill": "math:puzzle",
+      "instruction": {
+        "en": "Put the picture back together.",
+        "vi": "Bé ghép lại bức tranh nhé!"
+      },
+      "items": [
+        {
+          "pic": "whose-grandma",
+          "pieces": 3,
+          "conclusion": {
+            "en": "They are Grandma's glasses.",
+            "vi": "Kính của bà."
+          }
+        },
+        {
+          "pic": "whose-dad",
+          "pieces": 4,
+          "conclusion": {
+            "en": "It is Dad's hat.",
+            "vi": "Mũ của bố."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many bottles? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy bình sữa nào?"
+          },
+          "object": "baby-bottle",
+          "count": 6,
+          "options": [
+            6,
+            5,
+            7
+          ],
+          "conclusion": {
+            "en": "Six bottles for the baby!",
+            "vi": "Sáu bình sữa cho em bé!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many people in the family? Tap and count.",
+            "vi": "Nhà Momo có mấy người? Bé chạm và đếm nhé!"
+          },
+          "object": "family",
+          "count": 5,
+          "options": [
+            4,
+            5,
+            6
+          ],
+          "conclusion": {
+            "en": "Five people in my family. I love them!",
+            "vi": "Nhà tớ có năm người. Tớ yêu cả nhà!"
+          }
+        }
+      ]
+    }
+  ]
+}

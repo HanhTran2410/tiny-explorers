@@ -6,6 +6,7 @@ import { ToolIcon } from '../art/Tools';
 import { XmasIcon } from '../art/Xmas';
 import { HealthIcon } from '../art/Health';
 import { TransportIcon } from '../art/Transport';
+import { OwnIcon } from '../art/Whose';
 import { BoneIcon } from '../art/Feed';
 import { MealIcon } from '../art/Meals';
 import { CrabIcon } from '../art/Habitat';
@@ -30,7 +31,7 @@ import { numberWord, say, sfx, sleep, stopSpeech } from '../speech';
 import { useLesson, useReplay, useShake, useTries, type ActivityProps } from './kit';
 
 const BALLOON_COLORS = ['#ef6b5b', '#4f9be8', '#f5c02e', '#5cbf6e', '#b07ce8'];
-const FAMILY_COUNT = ['dad', 'mom', 'baby', 'grandma'] as const;
+const FAMILY_COUNT = ['dad', 'mom', 'baby', 'grandma', 'grandpa'] as const;
 const TOYS = ['teddy', 'ball', 'car'] as const;
 const FLOWER_COLORS = ['#ff8fb8', '#b07ce8', '#4f9be8', '#ef6b5b'];
 
@@ -107,6 +108,8 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
     case 'sock':
     case 'shoe':
       return <ClothesIcon kind={kind} className="" />;
+    case 'baby-bottle':
+      return <OwnIcon kind="baby-bottle" className="" />;
     case 'sailboat':
       return <TransportIcon kind="sailboat" className="" />;
     case 'candy':

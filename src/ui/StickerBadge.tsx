@@ -27,6 +27,7 @@ const STICKERS: Record<string, { pic: Pic; bg: string; name: Say }> = {
   'clean-hands': { pic: 'wash-hands', bg: '#e3f1fb', name: { en: 'I wash my hands before I eat.', vi: 'Tớ rửa tay trước khi ăn.' } },
   'hungry-rice': { pic: 'eat-rice', bg: '#fff0d6', name: { en: 'I am hungry, so I eat some rice.', vi: 'Tớ đói, nên tớ ăn cơm.' } },
   'my-rooms': { pic: 'in-living', bg: '#fff3dc', name: { en: 'I watch TV in the living room.', vi: 'Tớ xem ti vi ở phòng khách.' } },
+  'whose': { pic: 'whose-dad', bg: '#e6effd', name: { en: 'Whose hat is this? It is Dad\'s hat.', vi: 'Mũ này của ai? Mũ của bố.' } },
   'road-water-sky': { pic: 'plane', bg: '#dff1ff', name: { en: 'A plane flies in the sky. A boat goes on the water.', vi: 'Máy bay bay trên trời. Thuyền đi trên nước.' } },
   'fruit-salad': { pic: 'eat-salad', bg: '#fff4e4', name: { en: 'We mix the fruit. Our fruit salad is yummy!', vi: 'Mình trộn trái cây. Món salad trái cây ngon quá!' } },
   'can-fly': { pic: 'bird', bg: '#dff1ff', name: { en: 'A bird can fly, but a fish can swim.', vi: 'Chim bay được, còn cá thì bơi được.' } },
