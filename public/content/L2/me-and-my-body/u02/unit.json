@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-body-u02",
+  "level": 2,
+  "world": "me-and-my-body",
+  "title": {
+    "en": "I Grow Big and Strong",
+    "vi": "Tớ lớn nhanh, khoẻ mạnh"
+  },
+  "patterns": [
+    "I {eat / drink / sleep / play} ..., so I grow big and strong.",
+    "Candy is yummy, but only a little."
+  ],
+  "vocab": [
+    "grow",
+    "big",
+    "strong",
+    "healthy",
+    "vegetables",
+    "water",
+    "sleep early",
+    "play outside",
+    "candy",
+    "only a little",
+    "every day"
+  ],
+  "sticker": "strong",
+  "outro": {
+    "en": "Eat well, sleep well, play well. Bye-bye!",
+    "vi": "Ăn ngon, ngủ ngon, chơi vui. Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. I want to grow big and strong. Do you know how?",
+            "vi": "Chào bạn! Tớ là Momo. Tớ muốn lớn nhanh và khoẻ mạnh. Bạn có biết làm thế nào không?"
+          }
+        },
+        {
+          "pose": "eat-veggies",
+          "text": {
+            "en": "What do you eat, Momo? I eat vegetables every day, like broccoli and carrots.",
+            "vi": "Momo ăn gì thế? Ngày nào tớ cũng ăn rau, như súp lơ và cà rốt."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you eat, Momo?",
+                "vi": "Momo ăn gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I eat vegetables every day, like broccoli and carrots.",
+                "vi": "Ngày nào tớ cũng ăn rau, như súp lơ và cà rốt."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "drink-water",
+          "text": {
+            "en": "What do you drink? I drink lots of water. Candy and juice are yummy, but only a little.",
+            "vi": "Momo uống gì? Tớ uống nhiều nước. Kẹo và nước ngọt ngon, nhưng chỉ một chút thôi."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you drink?",
+                "vi": "Momo uống gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I drink lots of water. Candy and juice are yummy, but only a little.",
+                "vi": "Tớ uống nhiều nước. Kẹo và nước ngọt ngon, nhưng chỉ một chút thôi."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "kick-ball",
+          "text": {
+            "en": "What do you do in the afternoon? I play outside, so my legs are strong.",
+            "vi": "Buổi chiều Momo làm gì? Tớ chơi ngoài trời, nên chân tớ khoẻ."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do in the afternoon?",
+                "vi": "Buổi chiều Momo làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I play outside, so my legs are strong.",
+                "vi": "Tớ chơi ngoài trời, nên chân tớ khoẻ."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "in-bedroom",
+          "text": {
+            "en": "When do you go to bed? I sleep early every night.",
+            "vi": "Momo đi ngủ lúc nào? Tối nào tớ cũng ngủ sớm."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "When do you go to bed?",
+                "vi": "Momo đi ngủ lúc nào?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I sleep early every night.",
+                "vi": "Tối nào tớ cũng ngủ sớm."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "grow-strong",
+          "text": {
+            "en": "Wow! You are so tall now! Yes! I grow big and strong!",
+            "vi": "Oa! Momo cao quá rồi! Đúng thế! Tớ lớn nhanh và khoẻ mạnh!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Wow! You are so tall now!",
+                "vi": "Oa! Momo cao quá rồi!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes! I grow big and strong!",
+                "vi": "Đúng thế! Tớ lớn nhanh và khoẻ mạnh!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:healthy",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What do you eat every day? I eat vegetables every day."
+          },
+          "options": [
+            "eat-veggies",
+            "kick-ball"
+          ],
+          "answerId": "eat-veggies",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you eat every day?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I eat vegetables every day."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "When do you go to bed? I sleep early every night."
+          },
+          "options": [
+            "grow-strong",
+            "in-bedroom",
+            "drink-water"
+          ],
+          "answerId": "in-bedroom",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "When do you go to bed?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I sleep early every night."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you drink? I drink lots of water."
+          },
+          "options": [
+            "drink-water",
+            "eat-veggies",
+            "in-bedroom"
+          ],
+          "answerId": "drink-water",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you drink?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I drink lots of water."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Why are your legs strong? I play outside, so my legs are strong."
+          },
+          "options": [
+            "in-bedroom",
+            "kick-ball"
+          ],
+          "answerId": "kick-ball",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Why are your legs strong?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I play outside, so my legs are strong."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "skill": "logic:healthy",
+      "instruction": {
+        "en": "Every day, or only a little? Put each food in the right place.",
+        "vi": "Ăn mỗi ngày hay chỉ một chút? Bé đặt mỗi món vào đúng chỗ nhé!"
+      },
+      "groups": [
+        {
+          "id": "daily",
+          "icon": "every-day",
+          "label": {
+            "en": "every day",
+            "vi": "mỗi ngày"
+          }
+        },
+        {
+          "id": "little",
+          "icon": "a-little",
+          "label": {
+            "en": "only a little",
+            "vi": "chỉ một chút"
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "e1",
+          "icon": "broccoli",
+          "group": "daily"
+        },
+        {
+          "id": "e2",
+          "icon": "apple",
+          "group": "daily"
+        },
+        {
+          "id": "e3",
+          "icon": "water-glass",
+          "group": "daily"
+        },
+        {
+          "id": "l1",
+          "icon": "candy",
+          "group": "little"
+        },
+        {
+          "id": "l2",
+          "icon": "chips",
+          "group": "little"
+        },
+        {
+          "id": "l3",
+          "icon": "ice-cream",
+          "group": "little"
+        }
+      ],
+      "conclusion": {
+        "en": "Broccoli, apples and water every day. Candy, chips and ice cream only a little.",
+        "vi": "Súp lơ, táo và nước thì mỗi ngày. Kẹo, khoai tây chiên và kem thì chỉ một chút."
+      }
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-missing",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "carrot"
+            },
+            {
+              "id": "r2",
+              "icon": "broccoli"
+            },
+            {
+              "id": "r3",
+              "icon": "carrot"
+            },
+            {
+              "id": "r4",
+              "icon": "broccoli"
+            },
+            {
+              "id": "r5",
+              "icon": "broccoli"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "apple"
+            },
+            {
+              "id": "b",
+              "icon": "carrot"
+            },
+            {
+              "id": "c",
+              "icon": "broccoli"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Carrot, broccoli, carrot, broccoli!",
+            "vi": "Cà rốt, súp lơ, cà rốt, súp lơ!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "apple"
+            },
+            {
+              "id": "r2",
+              "icon": "apple"
+            },
+            {
+              "id": "r3",
+              "icon": "water-glass"
+            },
+            {
+              "id": "r4",
+              "icon": "apple"
+            },
+            {
+              "id": "r5",
+              "icon": "apple"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "water-glass"
+            },
+            {
+              "id": "b",
+              "icon": "apple"
+            },
+            {
+              "id": "c",
+              "icon": "candy"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Apple, apple, water! Apple, apple, water!",
+            "vi": "Táo, táo, nước! Táo, táo, nước!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I eat vegetables,",
+              "icon": "broccoli"
+            },
+            {
+              "id": "w1",
+              "text": "so I grow"
+            },
+            {
+              "id": "w2",
+              "text": "big and strong."
+            }
+          ],
+          "sentence": {
+            "en": "I eat vegetables, so I grow big and strong.",
+            "vi": "Tớ ăn rau, nên tớ lớn nhanh và khoẻ mạnh."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "Candy is yummy,",
+              "icon": "candy"
+            },
+            {
+              "id": "w1",
+              "text": "but only"
+            },
+            {
+              "id": "w2",
+              "text": "a little."
+            }
+          ],
+          "sentence": {
+            "en": "Candy is yummy, but only a little.",
+            "vi": "Kẹo ngon, nhưng chỉ một chút thôi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I eat vegetables every day.",
+          "vi": "Ngày nào tớ cũng ăn rau."
+        },
+        {
+          "en": "I sleep early every night.",
+          "vi": "Tối nào tớ cũng ngủ sớm."
+        },
+        {
+          "en": "I grow big and strong!",
+          "vi": "Tớ lớn nhanh và khoẻ mạnh!"
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many carrots? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy củ cà rốt nào?"
+          },
+          "object": "carrot",
+          "count": 9,
+          "options": [
+            9,
+            10,
+            8
+          ],
+          "conclusion": {
+            "en": "Nine carrots! Crunch, crunch!",
+            "vi": "Chín củ cà rốt! Rộp, rộp!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many candies? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy viên kẹo nào?"
+          },
+          "object": "candy",
+          "count": 3,
+          "options": [
+            3,
+            4,
+            2
+          ],
+          "conclusion": {
+            "en": "Only three candies, just a little!",
+            "vi": "Chỉ ba viên kẹo thôi, một chút thôi nhé!"
+          }
+        }
+      ]
+    }
+  ]
+}

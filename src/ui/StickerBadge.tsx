@@ -27,6 +27,7 @@ const STICKERS: Record<string, { pic: Pic; bg: string; name: Say }> = {
   'clean-hands': { pic: 'wash-hands', bg: '#e3f1fb', name: { en: 'I wash my hands before I eat.', vi: 'Tớ rửa tay trước khi ăn.' } },
   'hungry-rice': { pic: 'eat-rice', bg: '#fff0d6', name: { en: 'I am hungry, so I eat some rice.', vi: 'Tớ đói, nên tớ ăn cơm.' } },
   'my-rooms': { pic: 'in-living', bg: '#fff3dc', name: { en: 'I watch TV in the living room.', vi: 'Tớ xem ti vi ở phòng khách.' } },
+  'strong': { pic: 'grow-strong', bg: '#fff3dc', name: { en: 'I eat vegetables, so I grow big and strong!', vi: 'Tớ ăn rau, nên tớ lớn nhanh và khoẻ mạnh!' } },
   'xmas': { pic: 'merry-xmas', bg: '#fdeee6', name: { en: 'Merry Christmas! I put a big star on top of the tree.', vi: 'Giáng sinh vui vẻ! Tớ gắn ngôi sao to lên ngọn cây.' } },
   'helper-tools': { pic: 'firefighter', bg: '#ffe9e0', name: { en: 'A firefighter uses a hose to put out fires.', vi: 'Lính cứu hỏa dùng vòi nước để dập lửa.' } },
   'day-night': { pic: 'night-sky', bg: '#3d4c86', name: { en: 'At night, I see the moon and the stars.', vi: 'Buổi tối, tớ thấy trăng và sao.' } },
