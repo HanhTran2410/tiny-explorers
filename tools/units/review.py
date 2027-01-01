@@ -23,8 +23,9 @@ def review_unit(level, n, no, lessons):
     units = [load(e) for e in lessons]
     names = ', '.join(u['title']['en'] for u in units)
     # Story: a hello page, then the first real page of each lesson.
-    pages = [{'pose': 'wave', 'text': t("Let's remember! We learned five lessons. Can you say them with me?",
-                                         'Mình cùng ôn lại nhé! Bọn mình đã học năm bài. Bạn nói cùng tớ nhé!')}]
+    en_n, vi_n = {5: ('five', 'năm'), 4: ('four', 'bốn'), 3: ('three', 'ba'), 2: ('two', 'hai')}[len(units)]
+    pages = [{'pose': 'wave', 'text': t(f"Let's remember! We learned {en_n} lessons. Can you say them with me?",
+                                         f'Mình cùng ôn lại nhé! Bọn mình đã học {vi_n} bài. Bạn nói cùng tớ nhé!')}]
     for u in units:
         st = act(u, 'story')
         if st and len(st['pages']) > 1:
@@ -89,6 +90,7 @@ def review_unit(level, n, no, lessons):
             'sticker': unit['sticker'], 'review': True}
 
 
+TAIL = {3}  # the end of Level 3 gets a review of its last two lessons
 mp = f'{ROOT}/content/manifest.json'
 m = json.load(open(mp))
 lessons = [e for e in m['units'] if not e.get('review')]
@@ -101,6 +103,11 @@ for level in sorted({e['level'] for e in lessons}):
         if i % EVERY == 0:
             no += 1
             out.append(review_unit(level, i // EVERY, no, group[i - EVERY:i]))
+    # Levels listed in TAIL also get a review of the last lessons that did not make a full five.
+    left = len(group) % EVERY
+    if level in TAIL and left >= 2:
+        no += 1
+        out.append(review_unit(level, len(group) // EVERY + 1, no, group[-left:]))
 m['units'] = out
 # The content version stays whatever the last lesson script set.
 json.dump(m, open(mp, 'w'), ensure_ascii=False, indent=2)
