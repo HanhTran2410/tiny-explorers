@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2027.01.01-10",
+  "contentVersion": "2027.01.01-11",
   "units": [
     {
       "id": "L1-body-u01",
@@ -770,6 +770,17 @@
       },
       "path": "content/L2/me-and-my-body/u03/unit.json",
       "sticker": "feel-better"
+    },
+    {
+      "id": "L3-body-u01",
+      "level": 3,
+      "world": "me-and-my-body",
+      "title": {
+        "en": "I Am Happy Because ...",
+        "vi": "Tớ vui vì ..."
+      },
+      "path": "content/L3/me-and-my-body/u01/unit.json",
+      "sticker": "because"
     }
   ],
   "comingSoon": []

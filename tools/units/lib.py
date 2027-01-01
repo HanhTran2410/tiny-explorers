@@ -20,8 +20,15 @@ def pick(id,skill,instr,items):
         out.append(d)
     return {'id':id,'type':'listen_pick','skill':skill,'instruction':t(*instr),'items':out}
 def say(lines): return {'id':'say','type':'say_it','skill':'speaking','instruction':t('Listen and say it with Momo.','Bé nghe rồi nói theo Momo nhé!'),'lines':[t(e,v) for e,v in lines]}
-def count(skill,items):
-    return {'id':'count','type':'count_tap','skill':skill,'items':[{'instruction':t(*i),'object':o,'count':n,'options':opts,'conclusion':t(*c)} for i,o,n,opts,c in items]}
+def count(skill,items,id='count'):
+    """items: (instruction, object, answer, options, conclusion[, {'plus': n} or {'minus': n}])."""
+    out=[]
+    for it in items:
+        i,o,n,opts,c=it[:5]; d={'instruction':t(*i),'object':o,'count':n,'options':opts,'conclusion':t(*c)}
+        if len(it)>5: d.update(it[5])
+        assert n in opts and n+d.get('minus',0)<=20, it
+        out.append(d)
+    return {'id':id,'type':'count_tap','skill':skill,'items':out}
 def sh(id,shape,color,size=None):
     d={'id':id,'shape':shape,'color':COL.get(color,color)}
     if size: d['size']=size

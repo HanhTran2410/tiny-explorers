@@ -9,7 +9,6 @@ import copy, json, os
 from lib import ROOT, t
 
 EVERY = 5
-CVER = '2027.01.01-10'
 
 
 def load(entry):
@@ -92,6 +91,6 @@ for level in sorted({e['level'] for e in lessons}):
             no += 1
             out.append(review_unit(level, i // EVERY, no, group[i - EVERY:i]))
 m['units'] = out
-m['contentVersion'] = CVER
+# The content version stays whatever the last lesson script set.
 json.dump(m, open(mp, 'w'), ensure_ascii=False, indent=2)
 print(len(out), 'units,', sum(1 for e in out if e.get('review')), 'reviews')

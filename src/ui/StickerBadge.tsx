@@ -30,6 +30,7 @@ const STICKERS: Record<string, { pic: Pic; bg: string; name: Say }> = {
   'caterpillar': { pic: 'butterfly-out', bg: '#eef8ff', name: { en: 'Now it is a beautiful butterfly!', vi: 'Giờ nó là một chú bướm thật đẹp!' } },
   'grow-up': { pic: 'farmer', bg: '#eaf7e0', name: { en: 'When I grow up, I want to be a farmer.', vi: 'Khi lớn lên, tớ muốn làm nông dân.' } },
   'birthday': { pic: 'birthday-four', bg: '#fff4f8', name: { en: 'Happy birthday! I am four years old.', vi: 'Chúc mừng sinh nhật! Tớ bốn tuổi rồi.' } },
+  'because': { pic: 'feel-hug', bg: '#fdeefe', name: { en: 'I am happy because you are my friend!', vi: 'Tớ vui vì bạn là bạn của tớ!' } },
   'feel-better': { pic: 'take-medicine', bg: '#f3fbea', name: { en: 'I take my medicine, and now I feel better!', vi: 'Tớ uống thuốc, và giờ tớ khỏe hơn rồi!' } },
   'take-turns': { pic: 'my-turn', bg: '#e3f3ff', name: { en: 'It is my turn. Whee!', vi: 'Đến lượt tớ rồi. Vèo!' } },
   'school-day': { pic: 'class-sing', bg: '#fff3dc', name: { en: 'At school, we sing songs together.', vi: 'Ở trường, bọn tớ cùng hát.' } },

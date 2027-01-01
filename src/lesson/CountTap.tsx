@@ -9,6 +9,7 @@ import { TransportIcon } from '../art/Transport';
 import { OwnIcon } from '../art/Whose';
 import { SnailIcon } from '../art/Rainbow';
 import { BugIcon } from '../art/Bugs';
+import { FeelIcon } from '../art/Feelings';
 import { BoneIcon } from '../art/Feed';
 import { MealIcon } from '../art/Meals';
 import { CrabIcon } from '../art/Habitat';
@@ -36,6 +37,9 @@ const BALLOON_COLORS = ['#ef6b5b', '#4f9be8', '#f5c02e', '#5cbf6e', '#b07ce8'];
 const FAMILY_COUNT = ['dad', 'mom', 'baby', 'grandma', 'grandpa'] as const;
 const TOYS = ['teddy', 'ball', 'car'] as const;
 const FLOWER_COLORS = ['#ff8fb8', '#b07ce8', '#4f9be8', '#ef6b5b'];
+const GONE = -1;
+/** Things on screen: the answer, plus the ones that go away in a take-away sum. */
+const total = (item: CountTapActivity['items'][number]) => item.count + (item.minus ?? 0);
 
 function Thing({ kind, n }: { kind: CountObject; n: number }) {
   switch (kind) {
@@ -119,8 +123,11 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
       return <OwnIcon kind="baby-bottle" className="" />;
     case 'sailboat':
       return <TransportIcon kind="sailboat" className="" />;
+    case 'block':
+      return <FeelIcon kind="block" n={n} className="" />;
+    case 'ice-cream':
     case 'candy':
-      return <HealthIcon kind="candy" className="" />;
+      return <HealthIcon kind={kind} className="" />;
     case 'bauble':
       return <XmasIcon kind="bauble" n={n} className="" />;
     case 'bandage':
@@ -143,8 +150,8 @@ export function CountTap({ act, onDone }: ActivityProps<CountTapActivity>) {
   const { log } = useLesson();
   const [index, setIndex] = useState(0);
   const item = act.items[index];
-  // counted[k] = the number said when object k was tapped (0 = not counted yet)
-  const [counted, setCounted] = useState<number[]>(() => Array(item.count).fill(0));
+  // counted[k] = the number said when object k was tapped (0 = not counted yet, GONE = taken away)
+  const [counted, setCounted] = useState<number[]>(() => Array(total(item)).fill(0));
   const countedRef = useRef<number[]>(counted);
   const tries = useTries();
   const { shaking, shake } = useShake();
@@ -167,6 +174,15 @@ export function CountTap({ act, onDone }: ActivityProps<CountTapActivity>) {
 
   const tapThing = (k: number) => {
     if (busy.current || countedRef.current[k]) return;
+    if (k >= item.count && item.minus) {
+      // One of the things that go away: it leaves and is not counted.
+      const next = [...countedRef.current];
+      next[k] = GONE;
+      setCount(next);
+      sfx('tap');
+      void say({ en: 'Bye-bye!', vi: 'Tạm biệt!' }, 'word');
+      return;
+    }
     const n = Math.max(0, ...countedRef.current) + 1;
     const next = [...countedRef.current];
     next[k] = n;
@@ -177,7 +193,12 @@ export function CountTap({ act, onDone }: ActivityProps<CountTapActivity>) {
 
   /** Momo counts every object aloud, then picks the number. */
   const demoCount = async () => {
-    setCount(Array(item.count).fill(0));
+    setCount(Array(total(item)).fill(0));
+    if (item.minus) {
+      await sleep(250);
+      setCount([...Array(item.count).fill(0), ...Array(item.minus).fill(GONE)]);
+      await say({ en: `${numberWord(item.minus)} go away.`, vi: `Bớt đi ${item.minus}.` }, 'word');
+    }
     for (let k = 0; k < item.count; k++) {
       await sleep(250);
       const next = [...countedRef.current];
@@ -202,7 +223,7 @@ export function CountTap({ act, onDone }: ActivityProps<CountTapActivity>) {
     const nextItem = act.items[index + 1];
     tries.reset();
     setSolved(false);
-    setCount(Array(nextItem.count).fill(0));
+    setCount(Array(total(nextItem)).fill(0));
     busy.current = false;
     setIndex(index + 1);
   };
@@ -218,20 +239,46 @@ export function CountTap({ act, onDone }: ActivityProps<CountTapActivity>) {
     const step = tries.wrong();
     if (step === 'demo') void finishItem(true);
     else if (step === 'hint') {
-      setCount(Array(item.count).fill(0));
+      setCount(Array(total(item)).fill(0));
       void say({ en: "Let's count together.", vi: 'Mình cùng đếm lại nhé!' }, 'instruction');
     } else ask();
   };
 
+  const all = total(item);
+  // The "+" goes in front of the second group.
+  const plusAt = item.plus ? item.count - item.plus : -1;
+  const sum = !!(item.plus || item.minus);
+  // A sum stays on one line, so the two groups (or what goes away) are easy to see.
+  const size = sum ? ` sum-row${all > 7 ? ' tight' : ''}` : all > 10 ? ' lots' : all > 5 ? ' many' : '';
   return (
     <div className="count">
-      <div className={`things things-${item.object}${item.count > 5 ? ' many' : ''}`}>
-        {counted.map((c, k) => (
-          <button key={`${index}-${k}`} className={`thing${c ? ' counted' : ''}${tries.hint && !c ? ' hint' : ''}`} onClick={() => tapThing(k)}>
+      {sum && (
+        <div className="sum" aria-label="sum">
+          {item.plus ? `${item.count - item.plus} + ${item.plus}` : `${all} − ${item.minus}`} = <b>{solved ? item.count : '?'}</b>
+        </div>
+      )}
+      <div className={`things things-${item.object}${size}`}>
+        {counted.map((c, k) => [
+          k === plusAt && (
+            <span key={`plus-${index}`} className="plus-sign">
+              +
+            </span>
+          ),
+          <button
+            key={`${index}-${k}`}
+            className={[
+              'thing',
+              c > 0 ? 'counted' : '',
+              c === GONE ? 'gone' : '',
+              k >= item.count && c !== GONE ? 'going' : '',
+              tries.hint && !c ? 'hint' : '',
+            ].join(' ')}
+            onClick={() => tapThing(k)}
+          >
             <Thing kind={item.object} n={k} />
             {c > 0 && <span className="badge">{c}</span>}
-          </button>
-        ))}
+          </button>,
+        ])}
       </div>
       <div className="numbers">
         {item.options.map((n) => (
@@ -242,7 +289,7 @@ export function CountTap({ act, onDone }: ActivityProps<CountTapActivity>) {
           >
             <span className="digit">{n}</span>
             <span className="dots">
-              {Array.from({ length: n }, (_, i) => (
+              {Array.from({ length: n > 10 ? 0 : n }, (_, i) => (
                 <i key={i} />
               ))}
             </span>

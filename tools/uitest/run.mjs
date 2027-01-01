@@ -167,11 +167,12 @@ for (const [ai, act] of unit.activities.entries()) {
         for (const item of act.items) {
           await sleep(400);
           const things = await page.$$('.thing');
-          if (things.length !== item.count) throw new Error(`expected ${item.count} objects, got ${things.length}`);
+          if (things.length !== item.count + (item.minus ?? 0)) throw new Error(`expected ${item.count + (item.minus ?? 0)} objects, got ${things.length}`);
           for (const t of things) {
             await t.click();
             await sleep(150);
           }
+          if (item.minus && (await page.$$('.thing.gone')).length !== item.minus) throw new Error('the things taken away are not marked');
           await shot(`count-${item.object}`);
           for (const b of await page.$$('.num')) {
             if ((await b.$eval('.digit', (d) => d.textContent)) === String(item.count)) await b.click();

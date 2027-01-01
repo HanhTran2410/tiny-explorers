@@ -1,0 +1,498 @@
+{
+  "schemaVersion": 1,
+  "id": "L3-body-u01",
+  "level": 3,
+  "world": "me-and-my-body",
+  "title": {
+    "en": "I Am Happy Because ...",
+    "vi": "Tớ vui vì ..."
+  },
+  "patterns": [
+    "Why are you happy / sad / angry / tired?",
+    "I am happy because I have a new ball.",
+    "I am sad because my ice cream fell down."
+  ],
+  "vocab": [
+    "happy",
+    "sad",
+    "angry",
+    "tired",
+    "because",
+    "new ball",
+    "ice cream",
+    "tower",
+    "fell down",
+    "ran",
+    "hug"
+  ],
+  "sticker": "because",
+  "outro": {
+    "en": "I am happy because you played with me. Bye-bye!",
+    "vi": "Tớ vui vì bạn đã chơi cùng tớ. Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Today I feel a lot of things. Let me tell you why!",
+            "vi": "Hôm nay tớ có nhiều cảm xúc lắm. Để tớ kể bạn nghe vì sao nhé!"
+          }
+        },
+        {
+          "pose": "happy-ball",
+          "text": {
+            "en": "Why are you happy, Momo? I am happy because I have a new ball.",
+            "vi": "Sao Momo vui thế? Tớ vui vì tớ có quả bóng mới."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Why are you happy, Momo?",
+                "vi": "Sao Momo vui thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am happy because I have a new ball.",
+                "vi": "Tớ vui vì tớ có quả bóng mới."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "sad-icecream",
+          "text": {
+            "en": "Why are you sad, Momo? I am sad because my ice cream fell down.",
+            "vi": "Sao Momo buồn thế? Tớ buồn vì cây kem của tớ rơi mất rồi."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Why are you sad, Momo?",
+                "vi": "Sao Momo buồn thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am sad because my ice cream fell down.",
+                "vi": "Tớ buồn vì cây kem của tớ rơi mất rồi."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "angry-tower",
+          "text": {
+            "en": "Why are you angry, Momo? I am angry because my tower fell down.",
+            "vi": "Sao Momo giận thế? Tớ giận vì tháp của tớ đổ mất rồi."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Why are you angry, Momo?",
+                "vi": "Sao Momo giận thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am angry because my tower fell down.",
+                "vi": "Tớ giận vì tháp của tớ đổ mất rồi."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "tired-run",
+          "text": {
+            "en": "Why are you tired, Momo? I am tired because I ran and ran.",
+            "vi": "Sao Momo mệt thế? Tớ mệt vì tớ chạy mãi, chạy mãi."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Why are you tired, Momo?",
+                "vi": "Sao Momo mệt thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am tired because I ran and ran.",
+                "vi": "Tớ mệt vì tớ chạy mãi, chạy mãi."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "feel-hug",
+          "text": {
+            "en": "Here is a big hug for you! Now I am happy because you are my friend.",
+            "vi": "Tớ ôm Momo thật chặt nè! Giờ tớ vui vì bạn là bạn của tớ."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Here is a big hug for you!",
+                "vi": "Tớ ôm Momo thật chặt nè!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Now I am happy because you are my friend.",
+                "vi": "Giờ tớ vui vì bạn là bạn của tớ."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:because",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Why are you sad? I am sad because my ice cream fell down."
+          },
+          "options": [
+            "happy-ball",
+            "sad-icecream",
+            "tired-run"
+          ],
+          "answerId": "sad-icecream",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Why are you sad?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am sad because my ice cream fell down."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Why are you happy? I am happy because I have a new ball."
+          },
+          "options": [
+            "angry-tower",
+            "happy-ball"
+          ],
+          "answerId": "happy-ball",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Why are you happy?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am happy because I have a new ball."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Why are you tired? I am tired because I ran and ran."
+          },
+          "options": [
+            "tired-run",
+            "sad-icecream",
+            "feel-hug"
+          ],
+          "answerId": "tired-run",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Why are you tired?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am tired because I ran and ran."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Why are you angry? I am angry because my tower fell down."
+          },
+          "options": [
+            "feel-hug",
+            "angry-tower"
+          ],
+          "answerId": "angry-tower",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Why are you angry?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am angry because my tower fell down."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:because",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I am happy"
+            },
+            {
+              "id": "w1",
+              "text": "because"
+            },
+            {
+              "id": "w2",
+              "text": "I have a new ball."
+            }
+          ],
+          "sentence": {
+            "en": "I am happy because I have a new ball.",
+            "vi": "Tớ vui vì tớ có quả bóng mới."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I am sad"
+            },
+            {
+              "id": "w1",
+              "text": "because"
+            },
+            {
+              "id": "w2",
+              "text": "my ice cream"
+            },
+            {
+              "id": "w3",
+              "text": "fell down."
+            }
+          ],
+          "sentence": {
+            "en": "I am sad because my ice cream fell down.",
+            "vi": "Tớ buồn vì cây kem của tớ rơi mất rồi."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I am tired"
+            },
+            {
+              "id": "w1",
+              "text": "because"
+            },
+            {
+              "id": "w2",
+              "text": "I ran and ran."
+            }
+          ],
+          "sentence": {
+            "en": "I am tired because I ran and ran.",
+            "vi": "Tớ mệt vì tớ chạy mãi, chạy mãi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "Why are you happy?",
+          "vi": "Sao bạn vui thế?"
+        },
+        {
+          "en": "I am happy because I have a new ball.",
+          "vi": "Tớ vui vì tớ có quả bóng mới."
+        },
+        {
+          "en": "I am sad because my ice cream fell down.",
+          "vi": "Tớ buồn vì cây kem của tớ rơi mất rồi."
+        }
+      ]
+    },
+    {
+      "id": "add",
+      "type": "count_tap",
+      "skill": "math:add-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "Momo has three balls. Dad gives two more. How many balls now?",
+            "vi": "Momo có ba quả bóng. Bố cho thêm hai quả. Giờ có mấy quả bóng nào?"
+          },
+          "object": "ball",
+          "count": 5,
+          "options": [
+            4,
+            5,
+            6
+          ],
+          "conclusion": {
+            "en": "Three and two make five!",
+            "vi": "Ba thêm hai là năm!"
+          },
+          "plus": 2
+        },
+        {
+          "instruction": {
+            "en": "Four blocks and three more blocks. How many blocks in all?",
+            "vi": "Bốn khối gỗ thêm ba khối gỗ. Tất cả có mấy khối gỗ nào?"
+          },
+          "object": "block",
+          "count": 7,
+          "options": [
+            7,
+            6,
+            8
+          ],
+          "conclusion": {
+            "en": "Four and three make seven!",
+            "vi": "Bốn thêm ba là bảy!"
+          },
+          "plus": 3
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "type": "count_tap",
+      "skill": "math:take-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "Momo has six ice creams. Two fall down! Tap them to say bye-bye, then count what is left.",
+            "vi": "Momo có sáu cây kem. Hai cây bị rơi! Bé chạm vào để tạm biệt chúng, rồi đếm xem còn mấy cây nào."
+          },
+          "object": "ice-cream",
+          "count": 4,
+          "options": [
+            3,
+            4,
+            5
+          ],
+          "conclusion": {
+            "en": "Six take away two is four.",
+            "vi": "Sáu bớt hai còn bốn."
+          },
+          "minus": 2
+        },
+        {
+          "instruction": {
+            "en": "There are eight blocks. Three fall down! Tap them, then count what is left.",
+            "vi": "Có tám khối gỗ. Ba khối bị đổ! Bé chạm vào chúng, rồi đếm xem còn mấy khối nào."
+          },
+          "object": "block",
+          "count": 5,
+          "options": [
+            5,
+            4,
+            6
+          ],
+          "conclusion": {
+            "en": "Eight take away three is five.",
+            "vi": "Tám bớt ba còn năm."
+          },
+          "minus": 3
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-20",
+      "items": [
+        {
+          "instruction": {
+            "en": "So many blocks for a big tower! Tap and count.",
+            "vi": "Thật nhiều khối gỗ để xây tháp cao! Bé chạm và đếm nhé."
+          },
+          "object": "block",
+          "count": 12,
+          "options": [
+            11,
+            12,
+            13
+          ],
+          "conclusion": {
+            "en": "Twelve blocks! What a big tower!",
+            "vi": "Mười hai khối gỗ! Tháp cao quá!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many balls? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả bóng nào?"
+          },
+          "object": "ball",
+          "count": 15,
+          "options": [
+            15,
+            14,
+            16
+          ],
+          "conclusion": {
+            "en": "Fifteen balls!",
+            "vi": "Mười lăm quả bóng!"
+          }
+        }
+      ]
+    }
+  ]
+}

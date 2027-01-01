@@ -1,4 +1,4 @@
-import type { BirthdayThing, BugThing, OwnThing, TransportThing, HealthThing, XmasThing, ToolThing, DayThing, ShareThing, ClothesThing, FoodKind, HabitatThing, HouseThing, MealThing, PaintThing, TrafficThing, ThingIconKind, WeatherThing } from '../content';
+import type { FeelThing, BirthdayThing, BugThing, OwnThing, TransportThing, HealthThing, XmasThing, ToolThing, DayThing, ShareThing, ClothesThing, FoodKind, HabitatThing, HouseThing, MealThing, PaintThing, TrafficThing, ThingIconKind, WeatherThing } from '../content';
 import { RoomIcon } from './Bedroom';
 import { BinIcon, FoodIcon } from './Food';
 import { HabitatIcon } from './Habitat';
@@ -14,6 +14,7 @@ import { HealthIcon } from './Health';
 import { TransportIcon } from './Transport';
 import { OwnIcon } from './Whose';
 import { BugIcon } from './Bugs';
+import { FeelIcon } from './Feelings';
 import { BirthdayIcon } from './Birthday';
 import { TrafficIcon } from './Traffic';
 import { WeatherThingIcon } from './Weather';
@@ -53,8 +54,9 @@ export function ThingIcon({ kind, color }: { kind: ThingIconKind; color?: string
   if (HEALTH.includes(kind)) return <HealthIcon kind={kind as HealthThing} />;
   if (TRANSPORT.includes(kind)) return <TransportIcon kind={kind as TransportThing} />;
   if (OWN.includes(kind)) return <OwnIcon kind={kind as OwnThing} />;
+  if (kind === 'block') return <FeelIcon kind="block" />;
   if (BUGS.includes(kind)) return <BugIcon kind={kind as BugThing} />;
   if (BIRTHDAY.includes(kind)) return <BirthdayIcon kind={kind as BirthdayThing} />;
   if (FOODS.includes(kind)) return <FoodIcon kind={kind as FoodKind} className="thing-icon" />;
-  return <RoomIcon kind={kind as Exclude<ThingIconKind, FoodKind | 'bowl' | 'basket' | WeatherThing | HabitatThing | MealThing | TrafficThing | PaintThing | HouseThing | ClothesThing | ShareThing | DayThing | ToolThing | XmasThing | HealthThing | TransportThing | OwnThing | BugThing | BirthdayThing>} color={color} />;
+  return <RoomIcon kind={kind as Exclude<ThingIconKind, FoodKind | 'bowl' | 'basket' | WeatherThing | HabitatThing | MealThing | TrafficThing | PaintThing | HouseThing | ClothesThing | ShareThing | DayThing | ToolThing | XmasThing | HealthThing | TransportThing | OwnThing | BugThing | BirthdayThing | FeelThing>} color={color} />;
 }
