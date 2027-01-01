@@ -8,7 +8,7 @@ import type { DialogueLine, Lang, Say } from './content';
 /** learn: sentence to learn (EN, or EN -> VI -> EN in VI mode) · instruction: EN or VI · test/word: EN only */
 export type SayKind = 'learn' | 'instruction' | 'test' | 'word';
 /** Who speaks a line in a dialogue: Momo keeps the main voice; Pip gets another voice if the device has one, and a higher pitch. */
-export type Speaker = 'momo' | 'pip';
+export type Speaker = 'momo' | 'pip' | 'mom';
 
 const hasSpeech = typeof window !== 'undefined' && 'speechSynthesis' in window;
 const PREFERRED: Record<Lang, string[]> = {
@@ -16,7 +16,7 @@ const PREFERRED: Record<Lang, string[]> = {
   vi: ['Linh'],
 };
 // Pip is a small bird: a higher voice so the child hears two different speakers.
-const PITCH: Record<Speaker, number> = { momo: 1, pip: 1.6 };
+const PITCH: Record<Speaker, number> = { momo: 1, pip: 1.6, mom: 0.9 };
 const VI_RATE = 1;
 const PAUSE_BETWEEN_STEPS_MS = 150;
 const MS_PER_WORD = 420;
@@ -54,8 +54,11 @@ export function pickVoice(lang: Lang, speaker: Speaker = 'momo'): SpeechSynthesi
     null;
   if (speaker === 'momo' || lang !== 'en') return main;
   // Pip: another English voice when there is one (preferred names first), else the same voice at a higher pitch.
+  // Mom: a third voice when there is one, else Pip's voice at a lower pitch.
   const others = pool.filter((v) => v !== main && v.localService);
-  return others.find((v) => PREFERRED.en.some((p) => v.name.includes(p))) ?? others[0] ?? main;
+  const second = others.find((v) => PREFERRED.en.some((p) => v.name.includes(p))) ?? others[0] ?? main;
+  if (speaker === 'mom') return others.find((v) => v !== second) ?? second;
+  return second;
 }
 
 function canSpeak(lang: Lang) {

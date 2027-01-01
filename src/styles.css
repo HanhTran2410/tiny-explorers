@@ -1652,3 +1652,9 @@ button {
   background: #e8564a;
   box-shadow: 0 6px 0 #b83c32;
 }
+.say-line.say-mom .face {
+  background: #ffe9f0;
+}
+.say-mom .say-bubble {
+  color: #c2456e;
+}

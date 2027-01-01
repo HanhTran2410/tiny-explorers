@@ -50,6 +50,7 @@ const SKILL_NAMES: Record<string, string> = {
   'listening:left-right': 'Nghe trái / phải (left / right)',
   'math:left-right': 'Vị trí trái / phải',
   'grammar:left-right': 'Câu on the left / on the right',
+  'grammar:can-i-please': 'Câu Can I have ___, please?',
   'math:count-10': 'Đếm đến 10',
   'math:count-20': 'Đếm đến 20',
   'math:add-10': 'Cộng trong 10 bằng hình',

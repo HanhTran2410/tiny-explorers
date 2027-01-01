@@ -1,16 +1,19 @@
 import { useCallback, useEffect, useState } from 'react';
 import { PipShape } from '../art/Bedroom';
+import { Member } from '../art/Family';
 import { Momo } from '../art/Momo';
 import { Picture } from '../art/Picture';
 import type { DialogueLine, StoryActivity } from '../content';
 import { say, sfx, stopSpeech } from '../speech';
 import { useReplay, type ActivityProps } from './kit';
 
+const VIEW: Record<DialogueLine['who'], string> = { pip: '-4 20 128 96', momo: '36 44 128 128', mom: '40 44 120 120' };
+
 /** A small round face that says who is talking. */
 function Face({ who }: { who: DialogueLine['who'] }) {
   return (
-    <svg viewBox={who === 'pip' ? '-4 20 128 96' : '36 44 128 128'} className={`face face-${who}`} aria-label={who === 'pip' ? 'Pip' : 'Momo'}>
-      {who === 'pip' ? <PipShape /> : <Momo pose="stand" asGroup />}
+    <svg viewBox={VIEW[who]} className={`face face-${who}`} aria-label={who}>
+      {who === 'pip' ? <PipShape /> : who === 'mom' ? <Member who="mom" /> : <Momo pose="stand" asGroup />}
     </svg>
   );
 }

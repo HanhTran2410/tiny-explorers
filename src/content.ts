@@ -110,7 +110,8 @@ export type WeatherPicId = 'sunny' | 'rainy' | 'snowy' | 'windy' | 'hat' | 'umbr
 export type WeatherThing = 'hat' | 'umbrella' | 'boots' | 'coat' | 'scarf' | 'sunglasses' | 'sun' | 'rain' | 'snow';
 export type BedtimePicId = 'put-pajamas' | 'grandma-story' | 'good-night';
 export type LRPicId = 'lr-teddy-ball' | 'lr-ball-teddy' | 'lr-book-car' | 'lr-car-book' | 'lr-tidy';
-export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId | DoingPicId | SizePicId | GoPicId | PlayWithPicId | MoonPicId | CarePicId | HabitatPicId | MealPicId | TrafficPicId | ColorPicId | ShapePicId | FeedPicId | ToyPicId | SeePicId | TetPicId | ChorePicId | HousePicId | ClothesPicId | SharePicId | HidePicId | DayPicId | XmasPicId | HealthPicId | SaladPicId | WhosePicId | TablePicId | RainbowPicId | SchoolDayPicId | TurnPicId | BugPicId | BirthdayPicId | SickPicId | FeelPicId | BedtimePicId | LRPicId;
+export type DinnerPicId = 'ask-rice' | 'ask-water' | 'ask-bread' | 'ask-juice' | 'family-dinner';
+export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId | DoingPicId | SizePicId | GoPicId | PlayWithPicId | MoonPicId | CarePicId | HabitatPicId | MealPicId | TrafficPicId | ColorPicId | ShapePicId | FeedPicId | ToyPicId | SeePicId | TetPicId | ChorePicId | HousePicId | ClothesPicId | SharePicId | HidePicId | DayPicId | XmasPicId | HealthPicId | SaladPicId | WhosePicId | TablePicId | RainbowPicId | SchoolDayPicId | TurnPicId | BugPicId | BirthdayPicId | SickPicId | FeelPicId | BedtimePicId | LRPicId | DinnerPicId;
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
 export type ShapeItem = { id: string; shape: ShapeKind; color: string; size?: 'big' | 'small' };
@@ -119,7 +120,7 @@ export type PatternThing = ShapeItem | IconItem;
 export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy' | 'orange' | 'banana' | 'umbrella' | 'boot' | 'pencil' | 'book' | 'duck' | 'fish' | 'cat' | 'dog' | 'bird' | 'car' | 'bike' | 'kite' | 'soccer' | 'butterfly' | 'bee' | 'carrot' | 'helmet' | 'candle' | 'gift' | 'lantern' | 'mooncake' | 'toothbrush' | 'rubber-duck' | 'crab' | 'rice' | 'juice' | 'bone' | 'envelope' | 'cup' | 'toy' | 'sock' | 'shoe' | 'crayon' | 'star' | 'bandage' | 'pan' | 'bauble' | 'candy' | 'sailboat' | 'baby-bottle' | 'snail' | 'caterpillar' | 'ladybug' | 'block' | 'ice-cream';
 
 type Base = { id: string; skill: string };
-export type DialogueLine = { who: 'momo' | 'pip'; text: Say };
+export type DialogueLine = { who: 'momo' | 'pip' | 'mom'; text: Say };
 
 export type StoryActivity = Base & {
   type: 'story';

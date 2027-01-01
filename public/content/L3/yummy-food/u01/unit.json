@@ -1,0 +1,541 @@
+{
+  "schemaVersion": 1,
+  "id": "L3-food-u01",
+  "level": 3,
+  "world": "yummy-food",
+  "title": {
+    "en": "Can I Have Some More Rice, Please?",
+    "vi": "Cho con thêm cơm được không ạ?"
+  },
+  "patterns": [
+    "Can I have some more rice, please?",
+    "Yes, here you are.",
+    "Thank you, Mom! You are welcome."
+  ],
+  "vocab": [
+    "can I have",
+    "some more",
+    "please",
+    "here you are",
+    "thank you",
+    "rice",
+    "water",
+    "bread",
+    "juice",
+    "dinner"
+  ],
+  "sticker": "please",
+  "outro": {
+    "en": "Please and thank you are magic words! Bye-bye!",
+    "vi": "\"Please\" và \"thank you\" là những từ kỳ diệu! Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "family-dinner",
+          "text": {
+            "en": "It is dinner time. My family eats together at the table.",
+            "vi": "Đến giờ ăn tối rồi. Cả nhà tớ cùng ngồi ăn bên bàn."
+          }
+        },
+        {
+          "pose": "ask-rice",
+          "text": {
+            "en": "Mom, can I have some more rice, please? Yes, here you are, Momo.",
+            "vi": "Mẹ ơi, cho con thêm cơm được không ạ? Được chứ, của con đây, Momo."
+          },
+          "lines": [
+            {
+              "who": "momo",
+              "text": {
+                "en": "Mom, can I have some more rice, please?",
+                "vi": "Mẹ ơi, cho con thêm cơm được không ạ?"
+              }
+            },
+            {
+              "who": "mom",
+              "text": {
+                "en": "Yes, here you are, Momo.",
+                "vi": "Được chứ, của con đây, Momo."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "ask-water",
+          "text": {
+            "en": "I am thirsty. Can I have some water, please? Yes, here is a big glass of water.",
+            "vi": "Con khát nước. Cho con xin ít nước được không ạ? Được chứ, đây là một cốc nước to."
+          },
+          "lines": [
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am thirsty. Can I have some water, please?",
+                "vi": "Con khát nước. Cho con xin ít nước được không ạ?"
+              }
+            },
+            {
+              "who": "mom",
+              "text": {
+                "en": "Yes, here is a big glass of water.",
+                "vi": "Được chứ, đây là một cốc nước to."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "ask-bread",
+          "text": {
+            "en": "Can I have some more bread, please? Yes, you can. Here you are.",
+            "vi": "Cho con thêm bánh mì được không ạ? Được con ạ. Của con đây."
+          },
+          "lines": [
+            {
+              "who": "momo",
+              "text": {
+                "en": "Can I have some more bread, please?",
+                "vi": "Cho con thêm bánh mì được không ạ?"
+              }
+            },
+            {
+              "who": "mom",
+              "text": {
+                "en": "Yes, you can. Here you are.",
+                "vi": "Được con ạ. Của con đây."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "say-thanks",
+          "text": {
+            "en": "Thank you, Mom! You are welcome, Momo.",
+            "vi": "Con cảm ơn mẹ! Không có gì, Momo."
+          },
+          "lines": [
+            {
+              "who": "momo",
+              "text": {
+                "en": "Thank you, Mom!",
+                "vi": "Con cảm ơn mẹ!"
+              }
+            },
+            {
+              "who": "mom",
+              "text": {
+                "en": "You are welcome, Momo.",
+                "vi": "Không có gì, Momo."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "eat-rice",
+          "text": {
+            "en": "Yum! Dinner with my family is the best!",
+            "vi": "Ngon quá! Bữa tối cùng cả nhà là tuyệt nhất!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:please",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Can I have some more rice, please? Yes, here you are."
+          },
+          "options": [
+            "ask-water",
+            "ask-rice",
+            "ask-juice"
+          ],
+          "answerId": "ask-rice",
+          "lines": [
+            {
+              "who": "momo",
+              "text": {
+                "en": "Can I have some more rice, please?"
+              }
+            },
+            {
+              "who": "mom",
+              "text": {
+                "en": "Yes, here you are."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Can I have some juice, please? Yes, here you are."
+          },
+          "options": [
+            "ask-juice",
+            "ask-bread"
+          ],
+          "answerId": "ask-juice",
+          "lines": [
+            {
+              "who": "momo",
+              "text": {
+                "en": "Can I have some juice, please?"
+              }
+            },
+            {
+              "who": "mom",
+              "text": {
+                "en": "Yes, here you are."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Can I have some water, please? Yes, here is a glass of water."
+          },
+          "options": [
+            "ask-rice",
+            "ask-bread",
+            "ask-water"
+          ],
+          "answerId": "ask-water",
+          "lines": [
+            {
+              "who": "momo",
+              "text": {
+                "en": "Can I have some water, please?"
+              }
+            },
+            {
+              "who": "mom",
+              "text": {
+                "en": "Yes, here is a glass of water."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Can I have some more bread, please? Yes, you can."
+          },
+          "options": [
+            "ask-bread",
+            "ask-water"
+          ],
+          "answerId": "ask-bread",
+          "lines": [
+            {
+              "who": "momo",
+              "text": {
+                "en": "Can I have some more bread, please?"
+              }
+            },
+            {
+              "who": "mom",
+              "text": {
+                "en": "Yes, you can."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:can-i-please",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "Can I have"
+            },
+            {
+              "id": "w1",
+              "text": "some more rice,"
+            },
+            {
+              "id": "w2",
+              "text": "please?"
+            }
+          ],
+          "sentence": {
+            "en": "Can I have some more rice, please?",
+            "vi": "Cho con thêm cơm được không ạ?"
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "Can I have"
+            },
+            {
+              "id": "w1",
+              "text": "some water,"
+            },
+            {
+              "id": "w2",
+              "text": "please?"
+            }
+          ],
+          "sentence": {
+            "en": "Can I have some water, please?",
+            "vi": "Cho con xin ít nước được không ạ?"
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "Yes,"
+            },
+            {
+              "id": "w1",
+              "text": "here"
+            },
+            {
+              "id": "w2",
+              "text": "you are."
+            }
+          ],
+          "sentence": {
+            "en": "Yes, here you are.",
+            "vi": "Được chứ, của con đây."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "Can I have some more rice, please?",
+          "vi": "Cho con thêm cơm được không ạ?"
+        },
+        {
+          "en": "Yes, here you are.",
+          "vi": "Được chứ, của con đây."
+        },
+        {
+          "en": "Thank you, Mom!",
+          "vi": "Con cảm ơn mẹ!"
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-abc",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "rice"
+            },
+            {
+              "id": "r2",
+              "icon": "water-glass"
+            },
+            {
+              "id": "r3",
+              "icon": "bread"
+            },
+            {
+              "id": "r4",
+              "icon": "rice"
+            },
+            {
+              "id": "r5",
+              "icon": "bread"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "bread"
+            },
+            {
+              "id": "b",
+              "icon": "water-glass"
+            },
+            {
+              "id": "c",
+              "icon": "juice"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Rice, water, bread! Rice, water, bread!",
+            "vi": "Cơm, nước, bánh mì! Cơm, nước, bánh mì!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "juice"
+            },
+            {
+              "id": "r2",
+              "icon": "juice"
+            },
+            {
+              "id": "r3",
+              "icon": "rice"
+            },
+            {
+              "id": "r4",
+              "icon": "juice"
+            },
+            {
+              "id": "r5",
+              "icon": "juice"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "water-glass"
+            },
+            {
+              "id": "b",
+              "icon": "juice"
+            },
+            {
+              "id": "c",
+              "icon": "rice"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "Juice, juice, rice!",
+            "vi": "Nước cam, nước cam, cơm!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "type": "count_tap",
+      "skill": "math:take-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "There are ten oranges. The family eats four. Tap them, then count what is left.",
+            "vi": "Có mười quả cam. Cả nhà ăn bốn quả. Bé chạm vào chúng, rồi đếm xem còn mấy quả nào."
+          },
+          "object": "orange",
+          "count": 6,
+          "options": [
+            5,
+            6,
+            7
+          ],
+          "conclusion": {
+            "en": "Ten take away four is six.",
+            "vi": "Mười bớt bốn còn sáu."
+          },
+          "minus": 4
+        },
+        {
+          "instruction": {
+            "en": "There are six cups of juice. Momo and Dad drink two. Tap them, then count what is left.",
+            "vi": "Có sáu cốc nước cam. Momo và bố uống hai cốc. Bé chạm vào chúng, rồi đếm xem còn mấy cốc nào."
+          },
+          "object": "juice",
+          "count": 4,
+          "options": [
+            4,
+            3,
+            5
+          ],
+          "conclusion": {
+            "en": "Six take away two is four.",
+            "vi": "Sáu bớt hai còn bốn."
+          },
+          "minus": 2
+        }
+      ]
+    },
+    {
+      "id": "add",
+      "type": "count_tap",
+      "skill": "math:add-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "Mom has five bowls of rice. Grandma brings three more. How many bowls now?",
+            "vi": "Mẹ có năm bát cơm. Bà mang thêm ba bát. Giờ có mấy bát cơm nào?"
+          },
+          "object": "rice",
+          "count": 8,
+          "options": [
+            7,
+            8,
+            9
+          ],
+          "conclusion": {
+            "en": "Five and three make eight!",
+            "vi": "Năm thêm ba là tám!"
+          },
+          "plus": 3
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-20",
+      "items": [
+        {
+          "instruction": {
+            "en": "So many apples at the market! Tap and count.",
+            "vi": "Ở chợ có thật nhiều táo! Bé chạm và đếm nhé."
+          },
+          "object": "apple",
+          "count": 18,
+          "options": [
+            17,
+            18,
+            19
+          ],
+          "conclusion": {
+            "en": "Eighteen apples!",
+            "vi": "Mười tám quả táo!"
+          }
+        }
+      ]
+    }
+  ]
+}

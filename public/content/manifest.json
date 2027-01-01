@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2027.01.01-13",
+  "contentVersion": "2027.01.01-14",
   "units": [
     {
       "id": "L1-body-u01",
@@ -803,6 +803,17 @@
       },
       "path": "content/L3/my-home/u01/unit.json",
       "sticker": "left-right"
+    },
+    {
+      "id": "L3-food-u01",
+      "level": 3,
+      "world": "yummy-food",
+      "title": {
+        "en": "Can I Have Some More Rice, Please?",
+        "vi": "Cho con thêm cơm được không ạ?"
+      },
+      "path": "content/L3/yummy-food/u01/unit.json",
+      "sticker": "please"
     }
   ],
   "comingSoon": []

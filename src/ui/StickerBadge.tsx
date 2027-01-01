@@ -33,6 +33,7 @@ const STICKERS: Record<string, { pic: Pic; bg: string; name: Say }> = {
   'because': { pic: 'feel-hug', bg: '#fdeefe', name: { en: 'I am happy because you are my friend!', vi: 'Tớ vui vì bạn là bạn của tớ!' } },
   'bedtime': { pic: 'grandma-story', bg: '#e9e4fb', name: { en: 'My grandma reads me a story every night.', vi: 'Bà đọc truyện cho tớ mỗi tối.' } },
   'left-right': { pic: 'lr-tidy', bg: '#fff4e0', name: { en: 'My teddy is on the left, and my ball is on the right.', vi: 'Gấu bông ở bên trái, quả bóng ở bên phải.' } },
+  'please': { pic: 'ask-rice', bg: '#fff0d6', name: { en: 'Can I have some more rice, please?', vi: 'Cho con thêm cơm được không ạ?' } },
   'feel-better': { pic: 'take-medicine', bg: '#f3fbea', name: { en: 'I take my medicine, and now I feel better!', vi: 'Tớ uống thuốc, và giờ tớ khỏe hơn rồi!' } },
   'take-turns': { pic: 'my-turn', bg: '#e3f3ff', name: { en: 'It is my turn. Whee!', vi: 'Đến lượt tớ rồi. Vèo!' } },
   'school-day': { pic: 'class-sing', bg: '#fff3dc', name: { en: 'At school, we sing songs together.', vi: 'Ở trường, bọn tớ cùng hát.' } },
