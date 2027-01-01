@@ -17,6 +17,7 @@ function Thing({ t }: { t: PatternThing }) {
         {Array.from({ length: t.n }, (_, i) => (
           <ThingIcon key={i} kind={t.icon} />
         ))}
+        <b className="n-badge">{t.n}</b>
       </span>
     );
   return 'icon' in t ? <ThingIcon kind={t.icon} /> : <Shape shape={t.shape} color={t.color} />;

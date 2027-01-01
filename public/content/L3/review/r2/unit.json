@@ -542,8 +542,8 @@
         },
         {
           "instruction": {
-            "en": "So many buckets of water! Tap and count.",
-            "vi": "Thật nhiều xô nước! Bé chạm và đếm nhé."
+            "en": "The firefighters are thirsty. So many cups of water! Tap and count.",
+            "vi": "Các chú lính cứu hỏa khát nước. Thật nhiều cốc nước! Bé chạm và đếm nhé."
           },
           "object": "cup",
           "count": 13,
@@ -553,8 +553,8 @@
             14
           ],
           "conclusion": {
-            "en": "Thirteen!",
-            "vi": "Mười ba!"
+            "en": "Thirteen cups of water!",
+            "vi": "Mười ba cốc nước!"
           }
         }
       ]
