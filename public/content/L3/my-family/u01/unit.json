@@ -1,0 +1,594 @@
+{
+  "schemaVersion": 1,
+  "id": "L3-family-u01",
+  "level": 3,
+  "world": "my-family",
+  "title": {
+    "en": "My Grandma Reads Me a Story",
+    "vi": "Bà đọc truyện cho tớ nghe"
+  },
+  "patterns": [
+    "First, I take a bath.",
+    "Then, I brush my teeth and put on my pajamas.",
+    "Finally, my grandma reads me a story every night."
+  ],
+  "vocab": [
+    "first",
+    "then",
+    "finally",
+    "bath",
+    "brush my teeth",
+    "pajamas",
+    "grandma",
+    "story",
+    "every night",
+    "good night"
+  ],
+  "sticker": "bedtime",
+  "outro": {
+    "en": "Good night! Sleep tight! See you tomorrow!",
+    "vi": "Chúc ngủ ngon! Mai gặp lại nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "sleepy",
+          "text": {
+            "en": "It is eight o'clock. It is time for bed!",
+            "vi": "Tám giờ rồi. Đến giờ đi ngủ rồi!"
+          }
+        },
+        {
+          "pose": "take-bath",
+          "text": {
+            "en": "What do you do first, Momo? First, I take a warm bath with my duck.",
+            "vi": "Momo làm gì trước tiên? Đầu tiên, tớ tắm nước ấm với chú vịt."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do first, Momo?",
+                "vi": "Momo làm gì trước tiên?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "First, I take a warm bath with my duck.",
+                "vi": "Đầu tiên, tớ tắm nước ấm với chú vịt."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "brush-teeth",
+          "text": {
+            "en": "What do you do then? Then, I brush my teeth. They are clean and white!",
+            "vi": "Rồi sau đó Momo làm gì? Sau đó, tớ đánh răng. Răng trắng sạch tinh!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do then?",
+                "vi": "Rồi sau đó Momo làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Then, I brush my teeth. They are clean and white!",
+                "vi": "Sau đó, tớ đánh răng. Răng trắng sạch tinh!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "put-pajamas",
+          "text": {
+            "en": "Oh, what are you wearing? I put on my blue pajamas and my sleeping cap.",
+            "vi": "Ồ, Momo mặc gì thế? Tớ mặc bộ đồ ngủ xanh và đội mũ ngủ."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Oh, what are you wearing?",
+                "vi": "Ồ, Momo mặc gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I put on my blue pajamas and my sleeping cap.",
+                "vi": "Tớ mặc bộ đồ ngủ xanh và đội mũ ngủ."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "grandma-story",
+          "text": {
+            "en": "Who reads you a story? Finally, my grandma reads me a story every night.",
+            "vi": "Ai đọc truyện cho Momo? Cuối cùng, bà đọc truyện cho tớ nghe mỗi tối."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who reads you a story?",
+                "vi": "Ai đọc truyện cho Momo?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Finally, my grandma reads me a story every night.",
+                "vi": "Cuối cùng, bà đọc truyện cho tớ nghe mỗi tối."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "good-night",
+          "text": {
+            "en": "Good night, Grandma. Good night, moon. Good night, Pip!",
+            "vi": "Chúc bà ngủ ngon. Chúc trăng ngủ ngon. Chúc Pip ngủ ngon!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:bedtime",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What do you do first? First, I take a warm bath with my duck."
+          },
+          "options": [
+            "brush-teeth",
+            "take-bath",
+            "good-night"
+          ],
+          "answerId": "take-bath",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do first?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "First, I take a warm bath with my duck."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Who reads you a story? My grandma reads me a story every night."
+          },
+          "options": [
+            "grandma-story",
+            "put-pajamas"
+          ],
+          "answerId": "grandma-story",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who reads you a story?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "My grandma reads me a story every night."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What are you wearing? I put on my blue pajamas and my sleeping cap."
+          },
+          "options": [
+            "take-bath",
+            "put-pajamas",
+            "grandma-story"
+          ],
+          "answerId": "put-pajamas",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What are you wearing?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I put on my blue pajamas and my sleeping cap."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you do then? Then, I brush my teeth."
+          },
+          "options": [
+            "brush-teeth",
+            "good-night"
+          ],
+          "answerId": "brush-teeth",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do then?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Then, I brush my teeth."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "logic:order-4",
+      "instruction": {
+        "en": "What happens first? Tap the pictures in order.",
+        "vi": "Chuyện gì xảy ra trước? Bé chạm các tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "bath",
+              "pic": "take-bath"
+            },
+            {
+              "id": "p1",
+              "text": "teeth",
+              "pic": "brush-teeth"
+            },
+            {
+              "id": "p2",
+              "text": "pajamas",
+              "pic": "put-pajamas"
+            },
+            {
+              "id": "p3",
+              "text": "story",
+              "pic": "grandma-story"
+            }
+          ],
+          "sentence": {
+            "en": "First, I take a bath. Then, I brush my teeth and put on my pajamas. Finally, Grandma reads me a story.",
+            "vi": "Đầu tiên tớ tắm. Sau đó tớ đánh răng và mặc đồ ngủ. Cuối cùng bà đọc truyện cho tớ."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "story",
+              "pic": "grandma-story"
+            },
+            {
+              "id": "p1",
+              "text": "sleep",
+              "pic": "good-night"
+            }
+          ],
+          "sentence": {
+            "en": "Grandma reads me a story, and then I go to sleep.",
+            "vi": "Bà đọc truyện, rồi tớ đi ngủ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:first-then",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "First,"
+            },
+            {
+              "id": "w1",
+              "text": "I take"
+            },
+            {
+              "id": "w2",
+              "text": "a warm bath."
+            }
+          ],
+          "sentence": {
+            "en": "First, I take a warm bath.",
+            "vi": "Đầu tiên, tớ tắm nước ấm."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "Then,"
+            },
+            {
+              "id": "w1",
+              "text": "I brush"
+            },
+            {
+              "id": "w2",
+              "text": "my teeth."
+            }
+          ],
+          "sentence": {
+            "en": "Then, I brush my teeth.",
+            "vi": "Sau đó, tớ đánh răng."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "Finally,"
+            },
+            {
+              "id": "w1",
+              "text": "my grandma"
+            },
+            {
+              "id": "w2",
+              "text": "reads me"
+            },
+            {
+              "id": "w3",
+              "text": "a story."
+            }
+          ],
+          "sentence": {
+            "en": "Finally, my grandma reads me a story.",
+            "vi": "Cuối cùng, bà đọc truyện cho tớ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "First, I take a warm bath.",
+          "vi": "Đầu tiên, tớ tắm nước ấm."
+        },
+        {
+          "en": "Then, I brush my teeth.",
+          "vi": "Sau đó, tớ đánh răng."
+        },
+        {
+          "en": "Finally, my grandma reads me a story.",
+          "vi": "Cuối cùng, bà đọc truyện cho tớ."
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-abc",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "rubber-duck"
+            },
+            {
+              "id": "r2",
+              "icon": "toothbrush"
+            },
+            {
+              "id": "r3",
+              "icon": "bed-icon"
+            },
+            {
+              "id": "r4",
+              "icon": "rubber-duck"
+            },
+            {
+              "id": "r5",
+              "icon": "bed-icon"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "toothbrush"
+            },
+            {
+              "id": "b",
+              "icon": "bed-icon"
+            },
+            {
+              "id": "c",
+              "icon": "rubber-duck"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Duck, toothbrush, bed! Bath, teeth, sleep!",
+            "vi": "Vịt, bàn chải, giường! Tắm, đánh răng, ngủ!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "toothbrush"
+            },
+            {
+              "id": "r2",
+              "icon": "toothbrush"
+            },
+            {
+              "id": "r3",
+              "icon": "rubber-duck"
+            },
+            {
+              "id": "r4",
+              "icon": "toothbrush"
+            },
+            {
+              "id": "r5",
+              "icon": "rubber-duck"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "rubber-duck"
+            },
+            {
+              "id": "b",
+              "icon": "toothbrush"
+            },
+            {
+              "id": "c",
+              "icon": "bed-icon"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Toothbrush, toothbrush, duck!",
+            "vi": "Bàn chải, bàn chải, vịt!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "add",
+      "type": "count_tap",
+      "skill": "math:add-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "Grandma has four books. Grandpa brings three more. How many books now?",
+            "vi": "Bà có bốn quyển sách. Ông mang thêm ba quyển. Giờ có mấy quyển sách nào?"
+          },
+          "object": "book",
+          "count": 7,
+          "options": [
+            6,
+            7,
+            8
+          ],
+          "conclusion": {
+            "en": "Four and three make seven books!",
+            "vi": "Bốn thêm ba là bảy quyển sách!"
+          },
+          "plus": 3
+        },
+        {
+          "instruction": {
+            "en": "Momo has five rubber ducks. Dad gives one more. How many ducks?",
+            "vi": "Momo có năm chú vịt cao su. Bố cho thêm một chú. Có mấy chú vịt nào?"
+          },
+          "object": "rubber-duck",
+          "count": 6,
+          "options": [
+            5,
+            6,
+            7
+          ],
+          "conclusion": {
+            "en": "Five and one make six!",
+            "vi": "Năm thêm một là sáu!"
+          },
+          "plus": 1
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-20",
+      "items": [
+        {
+          "instruction": {
+            "en": "Look at the night sky! How many stars? Tap and count.",
+            "vi": "Bé nhìn bầu trời đêm nè! Có mấy ngôi sao? Bé chạm và đếm nhé."
+          },
+          "object": "star",
+          "count": 16,
+          "options": [
+            15,
+            16,
+            17
+          ],
+          "conclusion": {
+            "en": "Sixteen stars! Good night, stars!",
+            "vi": "Mười sáu ngôi sao! Chúc các ngôi sao ngủ ngon!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many toothbrushes? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy bàn chải nào?"
+          },
+          "object": "toothbrush",
+          "count": 11,
+          "options": [
+            11,
+            12,
+            10
+          ],
+          "conclusion": {
+            "en": "Eleven toothbrushes!",
+            "vi": "Mười một cái bàn chải!"
+          }
+        }
+      ]
+    }
+  ]
+}
