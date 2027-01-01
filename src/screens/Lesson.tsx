@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import type { Activity, Unit } from '../content';
+import type { Activity, Say, Unit } from '../content';
 import { CountTap } from '../lesson/CountTap';
 import { FindIt } from '../lesson/FindIt';
 import { LessonKit } from '../lesson/kit';
@@ -13,11 +13,14 @@ import { SentenceBuild } from '../lesson/SentenceBuild';
 import { Sort } from '../lesson/Sort';
 import { Story } from '../lesson/Story';
 import { TapExplore } from '../lesson/TapExplore';
-import { stopSpeech, sfx } from '../speech';
+import { onSay, say, stopSpeech, sfx } from '../speech';
 import { useApp } from '../state';
 import { LangToggle } from '../ui/LangToggle';
 
 const USAGE_TICK_S = 15;
+// These show their own text on screen; every other game gets a caption when the question is played again.
+const HAS_TEXT: Activity['type'][] = ['story', 'say_it'];
+const RESTART_ASK: Say = { en: 'Do you want to start this lesson again?', vi: 'Bé muốn học lại bài này từ đầu không?' };
 
 function ActivityView({ act, onDone }: { act: Activity; onDone: () => void }) {
   switch (act.type) {
@@ -51,12 +54,21 @@ function ActivityView({ act, onDone }: { act: Activity; onDone: () => void }) {
 type Props = { unit: Unit; onHome: () => void; onFinished: () => void; onTimeUp: () => void };
 
 export function Lesson({ unit, onHome, onFinished, onTimeUp }: Props) {
-  const { progress, updateProgress, addUsage, timeUp } = useApp();
+  const { progress, updateProgress, addUsage, timeUp, lang } = useApp();
   const saved = progress.units[unit.id];
   const [index, setIndex] = useState(() =>
     saved && !saved.completed ? Math.min(saved.activityIndex, unit.activities.length - 1) : 0,
   );
   const replayRef = useRef<(slow: boolean) => void>(() => {});
+  // Bumped when the lesson starts again, so the first activity starts fresh even if it is already on screen.
+  const [run, setRun] = useState(0);
+  const [askRestart, setAskRestart] = useState(false);
+  // What the speaker button just played again, shown under the game (null = no caption).
+  const [caption, setCaption] = useState<Say[] | null>(null);
+  const hideCaption = useCallback(() => {
+    onSay(null);
+    setCaption(null);
+  }, []);
   const timeUpRef = useRef(timeUp);
   timeUpRef.current = timeUp;
 
@@ -68,7 +80,14 @@ export function Lesson({ unit, onHome, onFinished, onTimeUp }: Props) {
     return () => window.clearInterval(id);
   }, [addUsage]);
 
-  useEffect(() => () => stopSpeech(), []);
+  useEffect(
+    () => () => {
+      onSay(null);
+      stopSpeech();
+    },
+    [],
+  );
+  useEffect(hideCaption, [index, run, hideCaption]);
 
   const indexRef = useRef(index);
   const lastDone = useRef(-1);
@@ -107,6 +126,31 @@ export function Lesson({ unit, onHome, onFinished, onTimeUp }: Props) {
 
   const act = unit.activities[index];
 
+  const replay = (slow: boolean) => {
+    if (!HAS_TEXT.includes(act.type)) {
+      setCaption([]);
+      onSay((s, kind) => {
+        if (kind === 'word') return;
+        setCaption((c) => (c === null || c.some((x) => x.en === s.en) ? c : [...c, s].slice(-3)));
+      });
+    }
+    replayRef.current(slow);
+  };
+
+  const restart = () => {
+    stopSpeech();
+    setAskRestart(false);
+    updateProgress((p) => {
+      const prev = p.units[unit.id];
+      // Only this lesson goes back to its start; a finished lesson stays finished and keeps its sticker.
+      return prev ? { ...p, units: { ...p.units, [unit.id]: { ...prev, activityIndex: 0 } } } : p;
+    });
+    indexRef.current = 0;
+    lastDone.current = -1;
+    setIndex(0);
+    setRun((r) => r + 1);
+  };
+
   return (
     <div className="screen lesson">
       <header className="topbar">
@@ -120,24 +164,71 @@ export function Lesson({ unit, onHome, onFinished, onTimeUp }: Props) {
         >
           🏠
         </button>
+        <button
+          className="round-btn restart-btn"
+          onClick={() => {
+            sfx('tap');
+            setAskRestart(true);
+            void say(RESTART_ASK, 'instruction');
+          }}
+          aria-label="Start this lesson again"
+        >
+          🧹
+        </button>
         <div className="steps">
           {unit.activities.map((a, i) => (
             <i key={a.id} className={i < index ? 'done' : i === index ? 'on' : ''} />
           ))}
         </div>
-        <button className="round-btn" onClick={() => replayRef.current(false)} aria-label="Listen again">
+        <button className="round-btn" onClick={() => replay(false)} aria-label="Listen again">
           🔊
         </button>
-        <button className="round-btn" onClick={() => replayRef.current(true)} aria-label="Listen slowly">
+        <button className="round-btn" onClick={() => replay(true)} aria-label="Listen slowly">
           🐢
         </button>
         <LangToggle onChange={() => replayRef.current(false)} />
       </header>
-      <main className="stage">
+      <main className="stage" onPointerDown={caption ? hideCaption : undefined}>
         <LessonKit unit={unit} replayRef={replayRef}>
-          <ActivityView key={act.id} act={act} onDone={next} />
+          <ActivityView key={`${act.id}-${run}`} act={act} onDone={next} />
         </LessonKit>
       </main>
+      {caption && caption.length > 0 && (
+        <div className="caption" onClick={hideCaption}>
+          {caption.map((s) => (
+            <p key={s.en}>
+              <b>{s.en}</b>
+              {lang === 'vi' && s.vi && <small>{s.vi}</small>}
+            </p>
+          ))}
+        </div>
+      )}
+      {askRestart && (
+        <div className="restart-ask" role="dialog">
+          <div className="restart-card">
+            <span className="restart-icon">🧹</span>
+            <p>
+              <b>{RESTART_ASK.en}</b>
+              {lang === 'vi' && <small>{RESTART_ASK.vi}</small>}
+            </p>
+            <div className="restart-choices">
+              <button className="yes" onClick={restart} aria-label="Yes, start again">
+                ✓
+              </button>
+              <button
+                className="no"
+                onClick={() => {
+                  stopSpeech();
+                  setAskRestart(false);
+                }}
+                aria-label="No"
+              >
+                ✕
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

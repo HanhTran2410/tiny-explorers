@@ -1568,3 +1568,87 @@ button {
   top: -12px;
   right: -8px;
 }
+
+/* caption under a game after the speaker button plays the question again */
+.lesson .caption {
+  position: fixed;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: fit-content;
+  bottom: 2.5vh;
+  max-width: 88vw;
+  background: #fff;
+  border-radius: 22px;
+  padding: 1.2vh 3vw;
+  box-shadow: 0 6px 0 #f0cfae;
+  text-align: center;
+  z-index: 20;
+  animation: pop 0.3s ease;
+}
+.lesson .caption p {
+  margin: 0.3vh 0;
+}
+.lesson .caption b {
+  display: block;
+  font-size: 3.6vmin;
+  color: #4a2a18;
+}
+.lesson .caption small {
+  display: block;
+  font-size: 2.6vmin;
+  color: #9a7a62;
+}
+/* "start this lesson again?" */
+.restart-ask {
+  position: fixed;
+  inset: 0;
+  background: #0006;
+  display: grid;
+  place-items: center;
+  z-index: 30;
+}
+.restart-card {
+  background: #fff8ee;
+  border-radius: 32px;
+  padding: 4vh 5vw;
+  text-align: center;
+  box-shadow: 0 10px 0 #f0cfae;
+  animation: pop 0.3s ease;
+}
+.restart-icon {
+  font-size: 12vmin;
+}
+.restart-card b {
+  display: block;
+  font-size: 4.2vmin;
+  color: #4a2a18;
+}
+.restart-card small {
+  display: block;
+  font-size: 3vmin;
+  color: #9a7a62;
+  margin-top: 0.6vh;
+}
+.restart-choices {
+  display: flex;
+  justify-content: center;
+  gap: 5vw;
+  margin-top: 3vh;
+}
+.restart-choices button {
+  width: 16vmin;
+  height: 16vmin;
+  border-radius: 50%;
+  font-size: 8vmin;
+  font-weight: 900;
+  color: #fff;
+}
+.restart-choices .yes {
+  background: #5cbf6e;
+  box-shadow: 0 6px 0 #3e9a50;
+}
+.restart-choices .no {
+  background: #e8564a;
+  box-shadow: 0 6px 0 #b83c32;
+}

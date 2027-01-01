@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2027.01.01-12",
+  "contentVersion": "2027.01.01-13",
   "units": [
     {
       "id": "L1-body-u01",
@@ -792,6 +792,17 @@
       },
       "path": "content/L3/my-family/u01/unit.json",
       "sticker": "bedtime"
+    },
+    {
+      "id": "L3-home-u01",
+      "level": 3,
+      "world": "my-home",
+      "title": {
+        "en": "Left and Right",
+        "vi": "Bên trái và bên phải"
+      },
+      "path": "content/L3/my-home/u01/unit.json",
+      "sticker": "left-right"
     }
   ],
   "comingSoon": []

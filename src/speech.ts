@@ -187,6 +187,12 @@ function plan(s: Say, kind: SayKind): Step[] {
  * Speaks a line by the EN/VI rules of the spec. Any new call cancels the one before.
  * Resolves true when it played to the end, false when something else interrupted it.
  */
+let sayListener: ((s: Say, kind: SayKind) => void) | null = null;
+/** Lets the lesson screen see each line as it starts, to show it as a caption. */
+export function onSay(fn: ((s: Say, kind: SayKind) => void) | null) {
+  sayListener = fn;
+}
+
 export async function say(
   s: Say,
   kind: SayKind = 'learn',
@@ -194,6 +200,7 @@ export async function say(
 ): Promise<boolean> {
   stopSpeech();
   const my = token;
+  sayListener?.(s, kind);
   await sleep(60); // Safari drops an utterance queued in the same tick as cancel().
   for (const step of plan(s, kind)) {
     if (my !== token) return false;

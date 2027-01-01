@@ -368,6 +368,36 @@ for (const [ai, act] of unit.activities.entries()) {
       await click('.node.current');
       await page.waitForSelector(ROOT[unit.activities[1].type], { timeout: 5000 });
     });
+    await step('speaker button shows the question as a caption', async () => {
+      await sleep(600);
+      await click('button[aria-label="Listen again"]');
+      await page.waitForSelector('.lesson .caption b', { timeout: 4000 });
+      const text = await page.$eval('.lesson .caption b', (el) => el.textContent);
+      if (!text) throw new Error('empty caption');
+      console.log('     caption:', text);
+      await sleep(1500);
+      console.log('     caption lines:', await page.$$eval('.lesson .caption p', (ps) => ps.map((p) => p.querySelector('b').textContent).join(' | ')));
+      await shot('caption');
+      await page.$eval('.stage', (el) => el.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true })));
+      await page.waitForFunction(() => !document.querySelector('.lesson .caption'), { timeout: 2000 });
+    });
+    await step('broom starts this lesson again', async () => {
+      await click('.restart-btn');
+      await page.waitForSelector('.restart-ask', { timeout: 2000 });
+      await shot('restart-ask');
+      await click('.restart-choices .no');
+      await page.waitForFunction(() => !document.querySelector('.restart-ask'), { timeout: 2000 });
+      await page.waitForSelector(ROOT[unit.activities[1].type], { timeout: 2000 });
+      await click('.restart-btn');
+      await click('.restart-choices .yes');
+      await page.waitForSelector('.story', { timeout: 4000 });
+      if ((await page.$$eval('.steps i.done', (els) => els.length)) !== 0) throw new Error('steps not reset');
+      for (let i = 0; i < unit.activities[0].pages.length; i++) {
+        await sleep(250);
+        await click('.nav.next');
+      }
+      await page.waitForSelector(ROOT[unit.activities[1].type], { timeout: 8000 });
+    });
   }
 }
 
