@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-party-u02",
+  "level": 1,
+  "world": "festivals-fun",
+  "title": {
+    "en": "Happy New Year!",
+    "vi": "Chúc mừng năm mới!"
+  },
+  "patterns": [
+    "Happy New Year!",
+    "I get a red envelope.",
+    "We eat {food}."
+  ],
+  "vocab": [
+    "Happy New Year",
+    "red envelope",
+    "peach flowers",
+    "rice cake",
+    "new",
+    "red",
+    "pink"
+  ],
+  "sticker": "tet",
+  "outro": {
+    "en": "Happy New Year to you and your family! Bye-bye!",
+    "vi": "Chúc bạn và gia đình năm mới vui vẻ! Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "tet-greet",
+          "text": {
+            "en": "Happy New Year! I am Momo.",
+            "vi": "Chúc mừng năm mới! Tớ là Momo."
+          }
+        },
+        {
+          "pose": "peach-blossom",
+          "text": {
+            "en": "I see pink peach flowers.",
+            "vi": "Tớ thấy hoa đào màu hồng."
+          }
+        },
+        {
+          "pose": "rice-cake",
+          "text": {
+            "en": "We eat a rice cake. Yummy!",
+            "vi": "Cả nhà ăn bánh chưng. Ngon quá!"
+          }
+        },
+        {
+          "pose": "get-envelope",
+          "text": {
+            "en": "I get a red envelope. Thank you!",
+            "vi": "Tớ được lì xì. Con cảm ơn ạ!"
+          }
+        },
+        {
+          "pose": "lantern",
+          "text": {
+            "en": "I see a red lantern.",
+            "vi": "Tớ thấy đèn lồng đỏ."
+          }
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "Happy New Year, everyone!",
+            "vi": "Chúc mừng năm mới cả nhà!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "vocab:tet",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "I get a red envelope."
+          },
+          "options": [
+            "rice-cake",
+            "get-envelope"
+          ],
+          "answerId": "get-envelope"
+        },
+        {
+          "prompt": {
+            "en": "I see pink peach flowers."
+          },
+          "options": [
+            "peach-blossom",
+            "lantern"
+          ],
+          "answerId": "peach-blossom"
+        },
+        {
+          "prompt": {
+            "en": "We eat a rice cake."
+          },
+          "options": [
+            "rice-cake",
+            "red-envelope"
+          ],
+          "answerId": "rice-cake"
+        },
+        {
+          "prompt": {
+            "en": "Happy New Year!"
+          },
+          "options": [
+            "tet-greet",
+            "peach-blossom"
+          ],
+          "answerId": "tet-greet"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "Happy New Year!",
+          "vi": "Chúc mừng năm mới!"
+        },
+        {
+          "en": "I get a red envelope.",
+          "vi": "Tớ được lì xì."
+        },
+        {
+          "en": "I see pink peach flowers.",
+          "vi": "Tớ thấy hoa đào màu hồng."
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:color-sort",
+      "instruction": {
+        "en": "Which one is not red?",
+        "vi": "Hình nào không phải màu đỏ?"
+      },
+      "items": [
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "c",
+              "shape": "heart",
+              "color": "#f5c02e"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "This heart is yellow. It is not red.",
+            "vi": "Trái tim này màu vàng. Không phải màu đỏ."
+          }
+        },
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "star",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "c",
+              "shape": "star",
+              "color": "#e8564a"
+            },
+            {
+              "id": "d",
+              "shape": "star",
+              "color": "#e8564a"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "This star is pink. The others are red.",
+            "vi": "Ngôi sao này màu hồng. Mấy ngôi sao kia màu đỏ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-5",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many red envelopes? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy phong bao lì xì nào?"
+          },
+          "object": "envelope",
+          "count": 5,
+          "options": [
+            5,
+            4,
+            3
+          ],
+          "conclusion": {
+            "en": "Five red envelopes! Happy New Year!",
+            "vi": "Năm phong bao lì xì! Chúc mừng năm mới!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many lanterns? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc đèn lồng nào?"
+          },
+          "object": "lantern",
+          "count": 4,
+          "options": [
+            3,
+            4,
+            5
+          ],
+          "conclusion": {
+            "en": "Four red lanterns!",
+            "vi": "Bốn chiếc đèn lồng đỏ!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "type": "pattern",
+      "skill": "math:pattern",
+      "instruction": {
+        "en": "What comes next? Find it and put it in the box.",
+        "vi": "Tiếp theo là hình gì? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r2",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r3",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r4",
+              "shape": "star",
+              "color": "#f5c02e"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "c",
+              "shape": "heart",
+              "color": "#ff6f91"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Red, yellow, red, yellow, red!",
+            "vi": "Đỏ, vàng, đỏ, vàng, đỏ!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r2",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r3",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r4",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r5",
+              "shape": "heart",
+              "color": "#e8564a"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#4f9be8"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Heart, heart, star! Heart, heart, star!",
+            "vi": "Tim, tim, sao! Tim, tim, sao!"
+          }
+        }
+      ]
+    }
+  ]
+}

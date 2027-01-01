@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-review-r2",
+  "level": 2,
+  "world": "review",
+  "title": {
+    "en": "Review Time 7",
+    "vi": "Ôn tập 7"
+  },
+  "patterns": [
+    "The {noun} is long / short.",
+    "How do you go to {place}?",
+    "What do you want to play?",
+    "What is the weather like?",
+    "Who can help? The {job} can help."
+  ],
+  "vocab": [
+    "block",
+    "boots",
+    "by boat",
+    "by bus",
+    "by car",
+    "by train",
+    "cold",
+    "cook",
+    "doctor",
+    "farmer",
+    "fire",
+    "firefighter",
+    "fly",
+    "go down",
+    "go on",
+    "hat"
+  ],
+  "sticker": "review-2-2",
+  "outro": {
+    "en": "Great job! You remember everything. Bye-bye!",
+    "vi": "Giỏi quá! Bạn nhớ hết rồi. Tạm biệt nhé!"
+  },
+  "review": [
+    "L2-school-u01",
+    "L2-vehicles-u01",
+    "L2-play-u01",
+    "L2-weather-u01",
+    "L2-jobs-u01"
+  ],
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Let's remember! We learned five lessons. Can you say them with me?",
+            "vi": "Mình cùng ôn lại nhé! Bọn mình đã học năm bài. Bạn nói cùng tớ nhé!"
+          }
+        },
+        {
+          "pose": "pencil-3",
+          "text": {
+            "en": "Is this pencil long? Yes! This pencil is long.",
+            "vi": "Cây bút chì này có dài không? Có! Cây bút chì này dài."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Is this pencil long?",
+                "vi": "Cây bút chì này có dài không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes! This pencil is long.",
+                "vi": "Có! Cây bút chì này dài."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "go-bus",
+          "text": {
+            "en": "How do you go to school, Momo? I go to school by bus.",
+            "vi": "Momo đi học bằng gì? Tớ đi học bằng xe buýt."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How do you go to school, Momo?",
+                "vi": "Momo đi học bằng gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I go to school by bus.",
+                "vi": "Tớ đi học bằng xe buýt."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "on-slide",
+          "text": {
+            "en": "What do you want to play, Momo? I want to go down the slide!",
+            "vi": "Momo muốn chơi gì? Tớ muốn chơi cầu trượt!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you want to play, Momo?",
+                "vi": "Momo muốn chơi gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I want to go down the slide!",
+                "vi": "Tớ muốn chơi cầu trượt!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "sunny",
+          "text": {
+            "en": "What is the weather like, Momo? It is sunny, so I wear my hat.",
+            "vi": "Thời tiết thế nào hả Momo? Trời nắng, nên tớ đội mũ."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is the weather like, Momo?",
+                "vi": "Thời tiết thế nào hả Momo?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is sunny, so I wear my hat.",
+                "vi": "Trời nắng, nên tớ đội mũ."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "doctor",
+          "text": {
+            "en": "Look! Who is this? I am a doctor. I help people when they are sick.",
+            "vi": "Nhìn kìa! Ai đây? Tớ là bác sĩ. Tớ giúp mọi người khi họ bị ốm."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Look! Who is this?",
+                "vi": "Nhìn kìa! Ai đây?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am a doctor. I help people when they are sick.",
+                "vi": "Tớ là bác sĩ. Tớ giúp mọi người khi họ bị ốm."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "clap",
+          "text": {
+            "en": "You remember so much! Now let us play.",
+            "vi": "Bạn nhớ nhiều quá! Giờ mình cùng chơi nhé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:review",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "This pencil is long."
+          },
+          "options": [
+            "pencil-1",
+            "pencil-3"
+          ],
+          "answerId": "pencil-3"
+        },
+        {
+          "prompt": {
+            "en": "How do you go to school? I go to school by bus."
+          },
+          "options": [
+            "go-car",
+            "go-bus"
+          ],
+          "answerId": "go-bus",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How do you go to school?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I go to school by bus."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you want to play? I want to go down the slide."
+          },
+          "options": [
+            "on-swing",
+            "on-slide"
+          ],
+          "answerId": "on-slide",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you want to play?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I want to go down the slide."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What is the weather like? It is raining, so I wear my boots."
+          },
+          "options": [
+            "sunny",
+            "rainy"
+          ],
+          "answerId": "rainy",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is the weather like?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is raining, so I wear my boots."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I am sick. Who can help me? The doctor can help you."
+          },
+          "options": [
+            "chef",
+            "doctor"
+          ],
+          "answerId": "doctor",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "I am sick. Who can help me?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The doctor can help you."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "The pencil"
+            },
+            {
+              "id": "w1",
+              "text": "is"
+            },
+            {
+              "id": "w2",
+              "text": "long."
+            }
+          ],
+          "sentence": {
+            "en": "The pencil is long.",
+            "vi": "Cây bút chì dài."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I go"
+            },
+            {
+              "id": "w1",
+              "text": "to school"
+            },
+            {
+              "id": "w2",
+              "text": "by bus."
+            }
+          ],
+          "sentence": {
+            "en": "I go to school by bus.",
+            "vi": "Tớ đi học bằng xe buýt."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I want"
+            },
+            {
+              "id": "w1",
+              "text": "to go"
+            },
+            {
+              "id": "w2",
+              "text": "on the swing."
+            }
+          ],
+          "sentence": {
+            "en": "I want to go on the swing.",
+            "vi": "Tớ muốn chơi xích đu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "This pencil is long.",
+          "vi": "Cây bút chì này dài."
+        },
+        {
+          "en": "I want to go down the slide.",
+          "vi": "Tớ muốn chơi cầu trượt."
+        },
+        {
+          "en": "Who can help? The doctor can help.",
+          "vi": "Ai giúp được nhỉ? Bác sĩ giúp được."
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many cars? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc ô tô nào?"
+          },
+          "object": "car",
+          "count": 8,
+          "options": [
+            7,
+            8,
+            9
+          ],
+          "conclusion": {
+            "en": "Eight cars!",
+            "vi": "Tám chiếc ô tô!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many helmets? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc mũ cứu hoả nào?"
+          },
+          "object": "helmet",
+          "count": 8,
+          "options": [
+            8,
+            6,
+            7
+          ],
+          "conclusion": {
+            "en": "Eight helmets for the firefighters!",
+            "vi": "Tám chiếc mũ cho các chú lính cứu hoả!"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-garden-u02",
+  "level": 1,
+  "world": "nature-garden",
+  "title": {
+    "en": "One, Two, Three Flowers",
+    "vi": "Một, hai, ba bông hoa"
+  },
+  "patterns": [
+    "I see {number} {things}."
+  ],
+  "vocab": [
+    "one",
+    "two",
+    "three",
+    "four",
+    "five",
+    "flower",
+    "flowers",
+    "butterfly",
+    "butterflies",
+    "bee",
+    "bees",
+    "see"
+  ],
+  "sticker": "garden-count",
+  "outro": {
+    "en": "One, two, three, four, five. I can count! Bye-bye!",
+    "vi": "Một, hai, ba, bốn, năm. Tớ biết đếm rồi! Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Let us count in the garden!",
+            "vi": "Chào bạn! Tớ là Momo. Cùng đếm trong vườn nhé!"
+          }
+        },
+        {
+          "pose": "see-bee-1",
+          "text": {
+            "en": "I see one bee. Buzz!",
+            "vi": "Tớ thấy một con ong. Vo ve!"
+          }
+        },
+        {
+          "pose": "see-butterfly-2",
+          "text": {
+            "en": "I see two butterflies.",
+            "vi": "Tớ thấy hai con bướm."
+          }
+        },
+        {
+          "pose": "see-flower-3",
+          "text": {
+            "en": "I see three flowers.",
+            "vi": "Tớ thấy ba bông hoa."
+          }
+        },
+        {
+          "pose": "see-butterfly-4",
+          "text": {
+            "en": "I see four butterflies.",
+            "vi": "Tớ thấy bốn con bướm."
+          }
+        },
+        {
+          "pose": "see-flower-5",
+          "text": {
+            "en": "I see five flowers!",
+            "vi": "Tớ thấy năm bông hoa!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "math:count-listen",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "I see two butterflies."
+          },
+          "options": [
+            "see-butterfly-3",
+            "see-butterfly-2"
+          ],
+          "answerId": "see-butterfly-2"
+        },
+        {
+          "prompt": {
+            "en": "I see three flowers."
+          },
+          "options": [
+            "see-flower-3",
+            "see-flower-1"
+          ],
+          "answerId": "see-flower-3"
+        },
+        {
+          "prompt": {
+            "en": "I see one bee."
+          },
+          "options": [
+            "see-bee-2",
+            "see-bee-1"
+          ],
+          "answerId": "see-bee-1"
+        },
+        {
+          "prompt": {
+            "en": "I see four flowers."
+          },
+          "options": [
+            "see-flower-4",
+            "see-flower-5"
+          ],
+          "answerId": "see-flower-4"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I see one bee.",
+          "vi": "Tớ thấy một con ong."
+        },
+        {
+          "en": "I see two butterflies.",
+          "vi": "Tớ thấy hai con bướm."
+        },
+        {
+          "en": "I see three flowers.",
+          "vi": "Tớ thấy ba bông hoa."
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "type": "listen_pick",
+      "skill": "math:more",
+      "instruction": {
+        "en": "Which picture has more? Listen and tap.",
+        "vi": "Tranh nào nhiều hơn? Bé nghe rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Which one has more flowers?"
+          },
+          "options": [
+            "see-flower-2",
+            "see-flower-4"
+          ],
+          "answerId": "see-flower-4",
+          "conclusion": {
+            "en": "Four flowers. Four is more than two.",
+            "vi": "Bốn bông hoa. Bốn nhiều hơn hai."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Which one has more bees?"
+          },
+          "options": [
+            "see-bee-3",
+            "see-bee-1"
+          ],
+          "answerId": "see-bee-3",
+          "conclusion": {
+            "en": "Three bees. Three is more than one.",
+            "vi": "Ba con ong. Ba nhiều hơn một."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-5",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many flowers? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy bông hoa nào?"
+          },
+          "object": "flower",
+          "count": 5,
+          "options": [
+            4,
+            5,
+            3
+          ],
+          "conclusion": {
+            "en": "Five flowers! One, two, three, four, five.",
+            "vi": "Năm bông hoa! Một, hai, ba, bốn, năm."
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many butterflies? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con bướm nào?"
+          },
+          "object": "butterfly",
+          "count": 3,
+          "options": [
+            3,
+            2,
+            4
+          ],
+          "conclusion": {
+            "en": "Three butterflies!",
+            "vi": "Ba con bướm!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern",
+      "instruction": {
+        "en": "What comes next? Find it and put it in the box.",
+        "vi": "Tiếp theo là gì? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "butterfly"
+            },
+            {
+              "id": "r2",
+              "icon": "bee"
+            },
+            {
+              "id": "r3",
+              "icon": "butterfly"
+            },
+            {
+              "id": "r4",
+              "icon": "bee"
+            },
+            {
+              "id": "r5",
+              "icon": "butterfly"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "bee"
+            },
+            {
+              "id": "b",
+              "icon": "butterfly"
+            },
+            {
+              "id": "c",
+              "icon": "bird"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Butterfly, bee, butterfly, bee, butterfly, bee!",
+            "vi": "Bướm, ong, bướm, ong, bướm, ong!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "bee"
+            },
+            {
+              "id": "r2",
+              "icon": "bee"
+            },
+            {
+              "id": "r3",
+              "icon": "butterfly"
+            },
+            {
+              "id": "r4",
+              "icon": "bee"
+            },
+            {
+              "id": "r5",
+              "icon": "bee"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "bee"
+            },
+            {
+              "id": "b",
+              "icon": "butterfly"
+            },
+            {
+              "id": "c",
+              "icon": "bird"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Bee, bee, butterfly! Bee, bee, butterfly!",
+            "vi": "Ong, ong, bướm! Ong, ong, bướm!"
+          }
+        }
+      ]
+    }
+  ]
+}

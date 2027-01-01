@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-home-u01",
+  "level": 1,
+  "world": "my-home",
+  "title": {
+    "en": "My Home",
+    "vi": "Nhà của tớ"
+  },
+  "patterns": [
+    "This is my {thing}.",
+    "The ball is {color}.",
+    "The {thing} is on / under the {furniture}."
+  ],
+  "vocab": [
+    "house",
+    "bed",
+    "table",
+    "teddy bear",
+    "ball",
+    "red",
+    "blue",
+    "yellow",
+    "on",
+    "under"
+  ],
+  "sticker": "my-home",
+  "outro": {
+    "en": "I love my house! Bye-bye!",
+    "vi": "Tớ yêu ngôi nhà của tớ! Tạm biệt bé nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo.",
+            "vi": "Chào bạn! Tớ là Momo."
+          }
+        },
+        {
+          "pose": "house",
+          "text": {
+            "en": "This is my house. I love my house.",
+            "vi": "Đây là ngôi nhà của tớ. Tớ yêu ngôi nhà của tớ."
+          }
+        },
+        {
+          "pose": "bed",
+          "text": {
+            "en": "This is my bed. I sleep in my bed.",
+            "vi": "Đây là giường của tớ. Tớ ngủ trên giường."
+          }
+        },
+        {
+          "pose": "table",
+          "text": {
+            "en": "This is my table. I eat at my table.",
+            "vi": "Đây là bàn của tớ. Tớ ăn cơm ở bàn."
+          }
+        },
+        {
+          "pose": "teddy",
+          "text": {
+            "en": "This is my teddy bear. I hug my teddy bear.",
+            "vi": "Đây là gấu bông của tớ. Tớ ôm gấu bông."
+          }
+        },
+        {
+          "pose": "ball-red",
+          "text": {
+            "en": "This is my ball. The ball is red.",
+            "vi": "Đây là quả bóng của tớ. Quả bóng màu đỏ."
+          }
+        },
+        {
+          "pose": "ball-under-bed",
+          "text": {
+            "en": "Where is my ball? It is under the bed!",
+            "vi": "Quả bóng của tớ đâu rồi? Nó ở dưới gầm giường!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "vocab:home",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "This is my bed."
+          },
+          "options": [
+            "bed",
+            "table"
+          ],
+          "answerId": "bed"
+        },
+        {
+          "prompt": {
+            "en": "This is my teddy bear."
+          },
+          "options": [
+            "ball-red",
+            "teddy"
+          ],
+          "answerId": "teddy"
+        },
+        {
+          "prompt": {
+            "en": "This is my house."
+          },
+          "options": [
+            "house",
+            "bed"
+          ],
+          "answerId": "house"
+        },
+        {
+          "prompt": {
+            "en": "This is my table."
+          },
+          "options": [
+            "teddy",
+            "table"
+          ],
+          "answerId": "table"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "This is my ball.",
+          "vi": "Đây là quả bóng của tớ."
+        },
+        {
+          "en": "This is my ball. The ball is red.",
+          "vi": "Đây là quả bóng của tớ. Quả bóng màu đỏ."
+        },
+        {
+          "en": "This is my bed.",
+          "vi": "Đây là giường của tớ."
+        },
+        {
+          "en": "This is my bed. I sleep in my bed.",
+          "vi": "Đây là giường của tớ. Tớ ngủ trên giường."
+        }
+      ]
+    },
+    {
+      "id": "color",
+      "type": "listen_pick",
+      "skill": "vocab:colors",
+      "instruction": {
+        "en": "Which ball? Listen and tap.",
+        "vi": "Quả bóng nào? Bé nghe rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "The ball is red."
+          },
+          "options": [
+            "ball-red",
+            "ball-blue"
+          ],
+          "answerId": "ball-red"
+        },
+        {
+          "prompt": {
+            "en": "The ball is blue."
+          },
+          "options": [
+            "ball-yellow",
+            "ball-blue"
+          ],
+          "answerId": "ball-blue"
+        },
+        {
+          "prompt": {
+            "en": "The ball is yellow."
+          },
+          "options": [
+            "ball-yellow",
+            "ball-red"
+          ],
+          "answerId": "ball-yellow"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "type": "listen_pick",
+      "skill": "math:position",
+      "instruction": {
+        "en": "Where is it? Listen and tap.",
+        "vi": "Nó ở đâu? Bé nghe rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "The ball is on the bed."
+          },
+          "options": [
+            "ball-on-bed",
+            "ball-under-bed"
+          ],
+          "answerId": "ball-on-bed"
+        },
+        {
+          "prompt": {
+            "en": "The ball is under the bed."
+          },
+          "options": [
+            "ball-on-bed",
+            "ball-under-bed"
+          ],
+          "answerId": "ball-under-bed"
+        },
+        {
+          "prompt": {
+            "en": "The teddy bear is under the table."
+          },
+          "options": [
+            "teddy-on-table",
+            "teddy-under-table"
+          ],
+          "answerId": "teddy-under-table"
+        },
+        {
+          "prompt": {
+            "en": "The teddy bear is on the table."
+          },
+          "options": [
+            "teddy-under-table",
+            "teddy-on-table"
+          ],
+          "answerId": "teddy-on-table"
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-3",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many balls? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả bóng nào?"
+          },
+          "object": "ball",
+          "count": 3,
+          "options": [
+            3,
+            1,
+            2
+          ],
+          "conclusion": {
+            "en": "Three balls! Red, blue and yellow.",
+            "vi": "Ba quả bóng! Đỏ, xanh và vàng."
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many teddy bears? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con gấu bông nào?"
+          },
+          "object": "teddy",
+          "count": 2,
+          "options": [
+            2,
+            3,
+            1
+          ],
+          "conclusion": {
+            "en": "Two teddy bears. I hug my teddy bears.",
+            "vi": "Hai con gấu bông. Tớ ôm các bạn gấu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:color-sort",
+      "instruction": {
+        "en": "Which one is not red?",
+        "vi": "Hình nào không phải màu đỏ?"
+      },
+      "items": [
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#e8564a"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "This circle is blue. It is not red.",
+            "vi": "Hình tròn này màu xanh. Không phải màu đỏ."
+          }
+        },
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#e8564a"
+            },
+            {
+              "id": "c",
+              "shape": "star",
+              "color": "#e8564a"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "This star is yellow. It is not red.",
+            "vi": "Ngôi sao này màu vàng. Không phải màu đỏ."
+          }
+        }
+      ]
+    }
+  ]
+}

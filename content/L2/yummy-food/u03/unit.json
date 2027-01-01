@@ -1,0 +1,587 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-food-u03",
+  "level": 2,
+  "world": "yummy-food",
+  "title": {
+    "en": "Let's Make a Fruit Salad",
+    "vi": "Mình làm salad trái cây nhé"
+  },
+  "patterns": [
+    "First, we wash the fruit.",
+    "Then Mom cuts the fruit into small pieces.",
+    "We mix the fruit in a big bowl."
+  ],
+  "vocab": [
+    "fruit salad",
+    "wash",
+    "cut",
+    "mix",
+    "bowl",
+    "pieces",
+    "first",
+    "then",
+    "last",
+    "yummy"
+  ],
+  "sticker": "fruit-salad",
+  "outro": {
+    "en": "Fruit salad is yummy and healthy. Bye-bye!",
+    "vi": "Salad trái cây vừa ngon vừa tốt. Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Let's make a fruit salad with apples, bananas and oranges!",
+            "vi": "Chào bạn! Tớ là Momo. Mình làm salad trái cây với táo, chuối và cam nhé!"
+          }
+        },
+        {
+          "pose": "wash-fruit",
+          "text": {
+            "en": "What do we do first? First, we wash the fruit with water.",
+            "vi": "Mình làm gì trước? Đầu tiên, mình rửa trái cây bằng nước."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do we do first?",
+                "vi": "Mình làm gì trước?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "First, we wash the fruit with water.",
+                "vi": "Đầu tiên, mình rửa trái cây bằng nước."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "cut-fruit",
+          "text": {
+            "en": "Can you cut the fruit? No, a knife is sharp. Mom cuts the fruit into small pieces.",
+            "vi": "Momo cắt trái cây được không? Không, dao sắc lắm. Mẹ cắt trái cây thành miếng nhỏ."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Can you cut the fruit?",
+                "vi": "Momo cắt trái cây được không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "No, a knife is sharp. Mom cuts the fruit into small pieces.",
+                "vi": "Không, dao sắc lắm. Mẹ cắt trái cây thành miếng nhỏ."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "mix-salad",
+          "text": {
+            "en": "What do we do next? We put the fruit in a big bowl, and then we mix it.",
+            "vi": "Tiếp theo mình làm gì? Mình cho trái cây vào bát to, rồi trộn đều."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do we do next?",
+                "vi": "Tiếp theo mình làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "We put the fruit in a big bowl, and then we mix it.",
+                "vi": "Mình cho trái cây vào bát to, rồi trộn đều."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "eat-salad",
+          "text": {
+            "en": "Is it ready? Yes! Last, we eat our fruit salad. Yummy!",
+            "vi": "Xong chưa? Xong rồi! Cuối cùng, mình ăn salad trái cây. Ngon quá!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Is it ready?",
+                "vi": "Xong chưa?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes! Last, we eat our fruit salad. Yummy!",
+                "vi": "Xong rồi! Cuối cùng, mình ăn salad trái cây. Ngon quá!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "I can make a fruit salad!",
+            "vi": "Tớ làm được salad trái cây rồi!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:salad",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What do we do first? First, we wash the fruit."
+          },
+          "options": [
+            "mix-salad",
+            "wash-fruit"
+          ],
+          "answerId": "wash-fruit",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do we do first?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "First, we wash the fruit."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Who cuts the fruit? Mom cuts the fruit into small pieces."
+          },
+          "options": [
+            "cut-fruit",
+            "eat-salad",
+            "wash-fruit"
+          ],
+          "answerId": "cut-fruit",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who cuts the fruit?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Mom cuts the fruit into small pieces."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do we do next? We mix the fruit in a big bowl."
+          },
+          "options": [
+            "eat-salad",
+            "mix-salad",
+            "cut-fruit"
+          ],
+          "answerId": "mix-salad",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do we do next?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "We mix the fruit in a big bowl."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do we do last? Last, we eat our fruit salad."
+          },
+          "options": [
+            "wash-fruit",
+            "eat-salad"
+          ],
+          "answerId": "eat-salad",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do we do last?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Last, we eat our fruit salad."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "logic:salad-order",
+      "instruction": {
+        "en": "What comes first? Tap the pictures in order.",
+        "vi": "Cái gì làm trước? Bé chạm các tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "wash",
+              "pic": "wash-fruit"
+            },
+            {
+              "id": "p1",
+              "text": "cut",
+              "pic": "cut-fruit"
+            },
+            {
+              "id": "p2",
+              "text": "mix",
+              "pic": "mix-salad"
+            }
+          ],
+          "sentence": {
+            "en": "Wash, cut, and then mix!",
+            "vi": "Rửa, cắt, rồi trộn!"
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "mix",
+              "pic": "mix-salad"
+            },
+            {
+              "id": "p1",
+              "text": "eat",
+              "pic": "eat-salad"
+            }
+          ],
+          "sentence": {
+            "en": "We mix the fruit, and then we eat it.",
+            "vi": "Mình trộn trái cây, rồi mình ăn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "skill": "logic:fruit-veg",
+      "instruction": {
+        "en": "Only fruit goes in the salad! Put fruit in the bowl and vegetables in the basket.",
+        "vi": "Chỉ trái cây mới cho vào salad! Bé đặt trái cây vào bát, rau củ vào giỏ nhé!"
+      },
+      "groups": [
+        {
+          "id": "fruit",
+          "icon": "bowl",
+          "label": {
+            "en": "fruit",
+            "vi": "trái cây"
+          }
+        },
+        {
+          "id": "veg",
+          "icon": "basket",
+          "label": {
+            "en": "vegetables",
+            "vi": "rau củ"
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "f1",
+          "icon": "apple",
+          "group": "fruit"
+        },
+        {
+          "id": "f2",
+          "icon": "banana",
+          "group": "fruit"
+        },
+        {
+          "id": "f3",
+          "icon": "orange",
+          "group": "fruit"
+        },
+        {
+          "id": "v1",
+          "icon": "carrot",
+          "group": "veg"
+        },
+        {
+          "id": "v2",
+          "icon": "broccoli",
+          "group": "veg"
+        },
+        {
+          "id": "v3",
+          "icon": "corn",
+          "group": "veg"
+        }
+      ],
+      "conclusion": {
+        "en": "Apples, bananas and oranges go in the fruit salad. Carrots, broccoli and corn are vegetables.",
+        "vi": "Táo, chuối và cam cho vào salad trái cây. Cà rốt, súp lơ và ngô là rau củ."
+      }
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-abc",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "apple"
+            },
+            {
+              "id": "r2",
+              "icon": "banana"
+            },
+            {
+              "id": "r3",
+              "icon": "orange"
+            },
+            {
+              "id": "r4",
+              "icon": "apple"
+            },
+            {
+              "id": "r5",
+              "icon": "banana"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "banana"
+            },
+            {
+              "id": "b",
+              "icon": "orange"
+            },
+            {
+              "id": "c",
+              "icon": "apple"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Apple, banana, orange! Apple, banana, orange!",
+            "vi": "Táo, chuối, cam! Táo, chuối, cam!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "banana"
+            },
+            {
+              "id": "r2",
+              "icon": "orange"
+            },
+            {
+              "id": "r3",
+              "icon": "banana"
+            },
+            {
+              "id": "r4",
+              "icon": "apple"
+            },
+            {
+              "id": "r5",
+              "icon": "orange"
+            }
+          ],
+          "gap": 1,
+          "options": [
+            {
+              "id": "a",
+              "icon": "apple"
+            },
+            {
+              "id": "b",
+              "icon": "orange"
+            },
+            {
+              "id": "c",
+              "icon": "carrot"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Banana, apple, orange! Banana, apple, orange!",
+            "vi": "Chuối, táo, cam! Chuối, táo, cam!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "First,"
+            },
+            {
+              "id": "w1",
+              "text": "we wash"
+            },
+            {
+              "id": "w2",
+              "text": "the fruit.",
+              "icon": "apple"
+            }
+          ],
+          "sentence": {
+            "en": "First, we wash the fruit.",
+            "vi": "Đầu tiên, mình rửa trái cây."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "We mix the fruit"
+            },
+            {
+              "id": "w1",
+              "text": "in a"
+            },
+            {
+              "id": "w2",
+              "text": "big bowl.",
+              "icon": "bowl"
+            }
+          ],
+          "sentence": {
+            "en": "We mix the fruit in a big bowl.",
+            "vi": "Mình trộn trái cây trong bát to."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "First, we wash the fruit.",
+          "vi": "Đầu tiên, mình rửa trái cây."
+        },
+        {
+          "en": "Mom cuts the fruit into small pieces.",
+          "vi": "Mẹ cắt trái cây thành miếng nhỏ."
+        },
+        {
+          "en": "We mix the fruit in a big bowl.",
+          "vi": "Mình trộn trái cây trong bát to."
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many bananas? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả chuối nào?"
+          },
+          "object": "banana",
+          "count": 6,
+          "options": [
+            6,
+            5,
+            7
+          ],
+          "conclusion": {
+            "en": "Six bananas for the salad!",
+            "vi": "Sáu quả chuối cho món salad!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many oranges? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả cam nào?"
+          },
+          "object": "orange",
+          "count": 9,
+          "options": [
+            8,
+            9,
+            10
+          ],
+          "conclusion": {
+            "en": "Nine oranges! Wash them first.",
+            "vi": "Chín quả cam! Rửa sạch trước nhé."
+          }
+        }
+      ]
+    }
+  ]
+}

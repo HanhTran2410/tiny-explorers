@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-weather-u01",
+  "level": 2,
+  "world": "clothes-weather",
+  "title": {
+    "en": "It Is Raining",
+    "vi": "Trời mưa rồi"
+  },
+  "patterns": [
+    "What is the weather like?",
+    "It is {weather}, so I wear my {clothes}.",
+    "It is windy, so I fly my kite."
+  ],
+  "vocab": [
+    "weather",
+    "raining",
+    "sunny",
+    "windy",
+    "cold",
+    "so",
+    "wear",
+    "boots",
+    "hat",
+    "scarf",
+    "sunglasses",
+    "umbrella"
+  ],
+  "sticker": "windy-kite",
+  "outro": {
+    "en": "Sunny, rainy, windy or cold, I love every day. Bye-bye!",
+    "vi": "Nắng, mưa, gió hay lạnh, ngày nào tớ cũng thích. Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Let's look outside. What is the weather like today?",
+            "vi": "Chào bạn! Tớ là Momo. Mình nhìn ra ngoài nào. Hôm nay thời tiết thế nào nhỉ?"
+          }
+        },
+        {
+          "pose": "sunny",
+          "text": {
+            "en": "What is the weather like, Momo? It is sunny, so I wear my hat.",
+            "vi": "Thời tiết thế nào hả Momo? Trời nắng, nên tớ đội mũ."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is the weather like, Momo?",
+                "vi": "Thời tiết thế nào hả Momo?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is sunny, so I wear my hat.",
+                "vi": "Trời nắng, nên tớ đội mũ."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "rainy",
+          "text": {
+            "en": "Oh no! What is the weather like now? It is raining, so I wear my boots.",
+            "vi": "Ôi! Giờ thời tiết thế nào rồi? Trời mưa, nên tớ đi ủng."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Oh no! What is the weather like now?",
+                "vi": "Ôi! Giờ thời tiết thế nào rồi?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is raining, so I wear my boots.",
+                "vi": "Trời mưa, nên tớ đi ủng."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "windy",
+          "text": {
+            "en": "Whoosh! What is the weather like now? It is windy, so I fly my kite.",
+            "vi": "Vù vù! Giờ thời tiết thế nào rồi? Trời có gió, nên tớ thả diều."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Whoosh! What is the weather like now?",
+                "vi": "Vù vù! Giờ thời tiết thế nào rồi?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is windy, so I fly my kite.",
+                "vi": "Trời có gió, nên tớ thả diều."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "snowy",
+          "text": {
+            "en": "Brrr! It is so cold! It is cold, so I wear my scarf.",
+            "vi": "Brừ! Lạnh quá! Trời lạnh, nên tớ quàng khăn."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Brrr! It is so cold!",
+                "vi": "Brừ! Lạnh quá!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is cold, so I wear my scarf.",
+                "vi": "Trời lạnh, nên tớ quàng khăn."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "Sunny, rainy, windy or cold, I love every day!",
+            "vi": "Nắng, mưa, gió hay lạnh, ngày nào tớ cũng thích!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:so",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What is the weather like? It is raining, so I wear my boots."
+          },
+          "options": [
+            "sunny",
+            "rainy"
+          ],
+          "answerId": "rainy",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is the weather like?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is raining, so I wear my boots."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What is the weather like? It is cold, so I wear my scarf."
+          },
+          "options": [
+            "snowy",
+            "windy"
+          ],
+          "answerId": "snowy",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is the weather like?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is cold, so I wear my scarf."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What is the weather like? It is windy, so I fly my kite."
+          },
+          "options": [
+            "rainy",
+            "windy"
+          ],
+          "answerId": "windy",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is the weather like?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is windy, so I fly my kite."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What is the weather like? It is sunny, so I wear my hat."
+          },
+          "options": [
+            "sunny",
+            "snowy"
+          ],
+          "answerId": "sunny",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is the weather like?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is sunny, so I wear my hat."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "skill": "math:sort",
+      "instruction": {
+        "en": "What do we wear? Put each thing with the right weather.",
+        "vi": "Mình mặc gì nhỉ? Bé đặt mỗi đồ vào đúng thời tiết nhé!"
+      },
+      "groups": [
+        {
+          "id": "sun",
+          "icon": "sun",
+          "label": {
+            "en": "sunny",
+            "vi": "trời nắng"
+          }
+        },
+        {
+          "id": "rain",
+          "icon": "rain",
+          "label": {
+            "en": "rainy",
+            "vi": "trời mưa"
+          }
+        },
+        {
+          "id": "cold",
+          "icon": "snow",
+          "label": {
+            "en": "cold",
+            "vi": "trời lạnh"
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "s1",
+          "icon": "hat",
+          "group": "sun"
+        },
+        {
+          "id": "s2",
+          "icon": "sunglasses",
+          "group": "sun"
+        },
+        {
+          "id": "r1",
+          "icon": "umbrella",
+          "group": "rain"
+        },
+        {
+          "id": "r2",
+          "icon": "boots",
+          "group": "rain"
+        },
+        {
+          "id": "c1",
+          "icon": "scarf",
+          "group": "cold"
+        },
+        {
+          "id": "c2",
+          "icon": "coat",
+          "group": "cold"
+        }
+      ],
+      "conclusion": {
+        "en": "A hat and sunglasses for a sunny day. An umbrella and boots for a rainy day. A scarf and a coat for a cold day.",
+        "vi": "Mũ và kính râm cho ngày nắng. Ô và ủng cho ngày mưa. Khăn và áo khoác cho ngày lạnh."
+      }
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "It is raining,"
+            },
+            {
+              "id": "w1",
+              "text": "so I wear"
+            },
+            {
+              "id": "w2",
+              "text": "my boots.",
+              "icon": "boots"
+            }
+          ],
+          "sentence": {
+            "en": "It is raining, so I wear my boots.",
+            "vi": "Trời mưa, nên tớ đi ủng."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "It is cold,"
+            },
+            {
+              "id": "w1",
+              "text": "so I wear"
+            },
+            {
+              "id": "w2",
+              "text": "my scarf.",
+              "icon": "scarf"
+            }
+          ],
+          "sentence": {
+            "en": "It is cold, so I wear my scarf.",
+            "vi": "Trời lạnh, nên tớ quàng khăn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "It is raining, so I wear my boots.",
+          "vi": "Trời mưa, nên tớ đi ủng."
+        },
+        {
+          "en": "It is sunny, so I wear my hat.",
+          "vi": "Trời nắng, nên tớ đội mũ."
+        },
+        {
+          "en": "It is windy, so I fly my kite.",
+          "vi": "Trời có gió, nên tớ thả diều."
+        }
+      ]
+    },
+    {
+      "id": "puzzle",
+      "type": "puzzle",
+      "skill": "math:puzzle",
+      "instruction": {
+        "en": "Put the picture back together.",
+        "vi": "Bé ghép lại bức tranh nhé!"
+      },
+      "items": [
+        {
+          "pic": "windy",
+          "pieces": 3,
+          "conclusion": {
+            "en": "It is windy, so I fly my kite.",
+            "vi": "Trời có gió, nên tớ thả diều."
+          }
+        },
+        {
+          "pic": "rainy",
+          "pieces": 4,
+          "conclusion": {
+            "en": "It is raining, so I wear my boots.",
+            "vi": "Trời mưa, nên tớ đi ủng."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many umbrellas? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy cái ô nào?"
+          },
+          "object": "umbrella",
+          "count": 7,
+          "options": [
+            6,
+            7,
+            8
+          ],
+          "conclusion": {
+            "en": "Seven umbrellas! It is raining.",
+            "vi": "Bảy cái ô! Trời đang mưa."
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many boots? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc ủng nào?"
+          },
+          "object": "boot",
+          "count": 10,
+          "options": [
+            10,
+            9,
+            8
+          ],
+          "conclusion": {
+            "en": "Ten boots! One, two, three, four, five, six, seven, eight, nine, ten.",
+            "vi": "Mười chiếc ủng! Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,545 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-food-u01",
+  "level": 2,
+  "world": "yummy-food",
+  "title": {
+    "en": "Do You Like Apples?",
+    "vi": "Bạn có thích táo không?"
+  },
+  "patterns": [
+    "Do you like {noun}s?",
+    "Yes, I do. / No, I don't.",
+    "I like {noun}s."
+  ],
+  "vocab": [
+    "apple",
+    "banana",
+    "orange",
+    "carrot",
+    "broccoli",
+    "corn",
+    "fruit",
+    "vegetables",
+    "more",
+    "fewer"
+  ],
+  "sticker": "veggies",
+  "outro": {
+    "en": "Do you like carrots? Yes, I do! Bye-bye!",
+    "vi": "Bạn có thích cà rốt không? Có, tớ thích! Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "pip-hi",
+          "text": {
+            "en": "Hi! I am Momo. This is Pip. Pip likes to ask.",
+            "vi": "Chào bạn! Tớ là Momo. Đây là Pip. Pip rất thích hỏi."
+          }
+        },
+        {
+          "pose": "like-apple",
+          "text": {
+            "en": "Do you like apples, Momo? Yes, I do. I like apples.",
+            "vi": "Momo có thích táo không? Có, tớ thích. Tớ thích táo."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Do you like apples, Momo?",
+                "vi": "Momo có thích táo không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, I do. I like apples.",
+                "vi": "Có, tớ thích. Tớ thích táo."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "like-banana",
+          "text": {
+            "en": "Do you like bananas? Yes, I do. I like bananas.",
+            "vi": "Momo có thích chuối không? Có, tớ thích. Tớ thích chuối."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Do you like bananas?",
+                "vi": "Momo có thích chuối không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, I do. I like bananas.",
+                "vi": "Có, tớ thích. Tớ thích chuối."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "like-carrot",
+          "text": {
+            "en": "Do you like carrots? Yes, I do. Crunch, crunch!",
+            "vi": "Momo có thích cà rốt không? Có, tớ thích. Giòn rụm!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Do you like carrots?",
+                "vi": "Momo có thích cà rốt không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, I do. Crunch, crunch!",
+                "vi": "Có, tớ thích. Giòn rụm!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "nolike-broccoli",
+          "text": {
+            "en": "Do you like broccoli? No, I don't.",
+            "vi": "Momo có thích súp lơ xanh không? Không, tớ không thích."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Do you like broccoli?",
+                "vi": "Momo có thích súp lơ xanh không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "No, I don't.",
+                "vi": "Không, tớ không thích."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "eat",
+          "text": {
+            "en": "Try it, Momo! Yum, yum...",
+            "vi": "Momo ăn thử đi! Ăn nào..."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Try it, Momo!",
+                "vi": "Momo ăn thử đi!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yum, yum...",
+                "vi": "Ăn nào..."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "like-broccoli",
+          "text": {
+            "en": "Wow! Now I like broccoli!",
+            "vi": "Ồ! Giờ tớ thích súp lơ xanh rồi!"
+          }
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "Fruit and vegetables make me strong!",
+            "vi": "Trái cây và rau giúp tớ khỏe mạnh!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:like",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Do you like bananas? Yes, I do."
+          },
+          "options": [
+            "like-banana",
+            "nolike-banana",
+            "like-corn"
+          ],
+          "answerId": "like-banana",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Do you like bananas?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, I do."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Do you like broccoli? No, I don't."
+          },
+          "options": [
+            "like-broccoli",
+            "like-apple",
+            "nolike-broccoli"
+          ],
+          "answerId": "nolike-broccoli",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Do you like broccoli?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "No, I don't."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Do you like carrots? Yes, I do. I like carrots."
+          },
+          "options": [
+            "nolike-carrot",
+            "like-carrot",
+            "like-orange"
+          ],
+          "answerId": "like-carrot",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Do you like carrots?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, I do. I like carrots."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Do you like corn? No, I don't."
+          },
+          "options": [
+            "like-corn",
+            "nolike-corn",
+            "nolike-apple"
+          ],
+          "answerId": "nolike-corn",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Do you like corn?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "No, I don't."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "Do"
+            },
+            {
+              "id": "w1",
+              "text": "you"
+            },
+            {
+              "id": "w2",
+              "text": "like"
+            },
+            {
+              "id": "w3",
+              "text": "apples?",
+              "icon": "apple"
+            }
+          ],
+          "sentence": {
+            "en": "Do you like apples?",
+            "vi": "Bạn có thích táo không?"
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "Yes,"
+            },
+            {
+              "id": "w1",
+              "text": "I"
+            },
+            {
+              "id": "w2",
+              "text": "do."
+            }
+          ],
+          "sentence": {
+            "en": "Yes, I do.",
+            "vi": "Có, tớ thích."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I"
+            },
+            {
+              "id": "w1",
+              "text": "like"
+            },
+            {
+              "id": "w2",
+              "text": "carrots.",
+              "icon": "carrot"
+            }
+          ],
+          "sentence": {
+            "en": "I like carrots.",
+            "vi": "Tớ thích cà rốt."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "Do you like apples?",
+          "vi": "Bạn có thích táo không?"
+        },
+        {
+          "en": "Yes, I do. I like apples.",
+          "vi": "Có, tớ thích. Tớ thích táo."
+        },
+        {
+          "en": "Do you like broccoli? No, I don't.",
+          "vi": "Bạn có thích súp lơ xanh không? Không, tớ không thích."
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "skill": "math:sort",
+      "instruction": {
+        "en": "Put the fruit in the bowl and the vegetables in the basket.",
+        "vi": "Bé để trái cây vào bát, còn rau củ vào giỏ nhé!"
+      },
+      "groups": [
+        {
+          "id": "fruit",
+          "icon": "bowl",
+          "label": {
+            "en": "fruit",
+            "vi": "trái cây"
+          }
+        },
+        {
+          "id": "veg",
+          "icon": "basket",
+          "label": {
+            "en": "vegetables",
+            "vi": "rau củ"
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "f1",
+          "icon": "apple",
+          "group": "fruit"
+        },
+        {
+          "id": "f2",
+          "icon": "banana",
+          "group": "fruit"
+        },
+        {
+          "id": "f3",
+          "icon": "orange",
+          "group": "fruit"
+        },
+        {
+          "id": "v1",
+          "icon": "carrot",
+          "group": "veg"
+        },
+        {
+          "id": "v2",
+          "icon": "broccoli",
+          "group": "veg"
+        },
+        {
+          "id": "v3",
+          "icon": "corn",
+          "group": "veg"
+        }
+      ],
+      "conclusion": {
+        "en": "Apples, bananas and oranges are fruit. Carrots, broccoli and corn are vegetables.",
+        "vi": "Táo, chuối và cam là trái cây. Cà rốt, súp lơ xanh và ngô là rau củ."
+      }
+    },
+    {
+      "id": "fewer",
+      "type": "listen_pick",
+      "skill": "math:fewer",
+      "instruction": {
+        "en": "Which plate? Listen and tap.",
+        "vi": "Đĩa nào nhỉ? Bé nghe rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "This plate has fewer apples."
+          },
+          "options": [
+            "plate-apple-3",
+            "plate-apple-1"
+          ],
+          "answerId": "plate-apple-1",
+          "conclusion": {
+            "en": "One is fewer than three.",
+            "vi": "Một ít hơn ba."
+          }
+        },
+        {
+          "prompt": {
+            "en": "This plate has more bananas."
+          },
+          "options": [
+            "plate-banana-1",
+            "plate-banana-3"
+          ],
+          "answerId": "plate-banana-3",
+          "conclusion": {
+            "en": "Three is more than one.",
+            "vi": "Ba nhiều hơn một."
+          }
+        },
+        {
+          "prompt": {
+            "en": "This plate has fewer bananas."
+          },
+          "options": [
+            "plate-banana-3",
+            "plate-banana-1"
+          ],
+          "answerId": "plate-banana-1",
+          "conclusion": {
+            "en": "One is fewer than three.",
+            "vi": "Một ít hơn ba."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many carrots? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy củ cà rốt nào?"
+          },
+          "object": "carrot",
+          "count": 6,
+          "options": [
+            5,
+            6,
+            7
+          ],
+          "conclusion": {
+            "en": "Six carrots! I like carrots.",
+            "vi": "Sáu củ cà rốt! Tớ thích cà rốt."
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many apples? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả táo nào?"
+          },
+          "object": "apple",
+          "count": 9,
+          "options": [
+            8,
+            10,
+            9
+          ],
+          "conclusion": {
+            "en": "Nine apples! One, two, three, four, five, six, seven, eight, nine.",
+            "vi": "Chín quả táo! Một, hai, ba, bốn, năm, sáu, bảy, tám, chín."
+          }
+        }
+      ]
+    }
+  ]
+}

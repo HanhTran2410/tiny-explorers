@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-review-r1",
+  "level": 1,
+  "world": "review",
+  "title": {
+    "en": "Review Time 1",
+    "vi": "Ôn tập 1"
+  },
+  "patterns": [
+    "I have two {noun}.",
+    "This is my {noun}.",
+    "I am {feeling}. I {action}.",
+    "This is my {person}.",
+    "This is my {thing}."
+  ],
+  "vocab": [
+    "angry",
+    "baby brother",
+    "ball",
+    "bed",
+    "big",
+    "blue",
+    "clap",
+    "cry",
+    "dad",
+    "ears",
+    "eat",
+    "eyes",
+    "family",
+    "feet",
+    "grandma",
+    "grandpa"
+  ],
+  "sticker": "review-1-1",
+  "outro": {
+    "en": "Great job! You remember everything. Bye-bye!",
+    "vi": "Giỏi quá! Bạn nhớ hết rồi. Tạm biệt nhé!"
+  },
+  "review": [
+    "L1-body-u01",
+    "L1-body-u02",
+    "L1-body-u03",
+    "L1-family-u01",
+    "L1-home-u01"
+  ],
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Let's remember! We learned five lessons. Can you say them with me?",
+            "vi": "Mình cùng ôn lại nhé! Bọn mình đã học năm bài. Bạn nói cùng tớ nhé!"
+          }
+        },
+        {
+          "pose": "stand",
+          "highlight": "eyes",
+          "text": {
+            "en": "I have two eyes.",
+            "vi": "Tớ có hai con mắt."
+          }
+        },
+        {
+          "pose": "stand",
+          "highlight": "nose",
+          "text": {
+            "en": "This is my nose.",
+            "vi": "Đây là cái mũi của tớ."
+          }
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "I am happy. I smile.",
+            "vi": "Tớ vui. Tớ mỉm cười."
+          }
+        },
+        {
+          "pose": "family",
+          "text": {
+            "en": "This is my family. I love my family.",
+            "vi": "Đây là gia đình tớ. Tớ yêu gia đình tớ."
+          }
+        },
+        {
+          "pose": "house",
+          "text": {
+            "en": "This is my house. I love my house.",
+            "vi": "Đây là ngôi nhà của tớ. Tớ yêu ngôi nhà của tớ."
+          }
+        },
+        {
+          "pose": "clap",
+          "text": {
+            "en": "You remember so much! Now let us play.",
+            "vi": "Bạn nhớ nhiều quá! Giờ mình cùng chơi nhé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:review",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "I can jump with my feet."
+          },
+          "options": [
+            "jump",
+            "clap"
+          ],
+          "answerId": "jump"
+        },
+        {
+          "prompt": {
+            "en": "I can see with my eyes."
+          },
+          "options": [
+            "see",
+            "eat"
+          ],
+          "answerId": "see"
+        },
+        {
+          "prompt": {
+            "en": "I am happy. I smile."
+          },
+          "options": [
+            "happy",
+            "sad"
+          ],
+          "answerId": "happy"
+        },
+        {
+          "prompt": {
+            "en": "This is my mom."
+          },
+          "options": [
+            "mom",
+            "dad"
+          ],
+          "answerId": "mom"
+        },
+        {
+          "prompt": {
+            "en": "This is my bed."
+          },
+          "options": [
+            "bed",
+            "table"
+          ],
+          "answerId": "bed"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I can clap.",
+          "vi": "Tớ biết vỗ tay."
+        },
+        {
+          "en": "I am happy.",
+          "vi": "Tớ vui."
+        },
+        {
+          "en": "This is my ball.",
+          "vi": "Đây là quả bóng của tớ."
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:color-sort",
+      "instruction": {
+        "en": "Which one is not red?",
+        "vi": "Hình nào không phải màu đỏ?"
+      },
+      "items": [
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#e8564a"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "This circle is blue. It is not red.",
+            "vi": "Hình tròn này màu xanh. Không phải màu đỏ."
+          }
+        },
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#e8564a"
+            },
+            {
+              "id": "c",
+              "shape": "star",
+              "color": "#e8564a"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "This star is yellow. It is not red.",
+            "vi": "Ngôi sao này màu vàng. Không phải màu đỏ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-3",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many apples? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả táo nào?"
+          },
+          "object": "apple",
+          "count": 2,
+          "options": [
+            2,
+            1,
+            3
+          ],
+          "conclusion": {
+            "en": "Two apples! Yum!",
+            "vi": "Hai quả táo! Ngon quá!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many balls? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả bóng nào?"
+          },
+          "object": "ball",
+          "count": 3,
+          "options": [
+            3,
+            1,
+            2
+          ],
+          "conclusion": {
+            "en": "Three balls! Red, blue and yellow.",
+            "vi": "Ba quả bóng! Đỏ, xanh và vàng."
+          }
+        }
+      ]
+    }
+  ]
+}

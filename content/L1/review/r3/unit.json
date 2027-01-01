@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-review-r3",
+  "level": 1,
+  "world": "review",
+  "title": {
+    "en": "Review Time 3",
+    "vi": "Ôn tập 3"
+  },
+  "patterns": [
+    "I go {up/down} the {thing}.",
+    "This is a {thing}.",
+    "I am a {job}.",
+    "It is my birthday!",
+    "The {food} is {color}."
+  ],
+  "vocab": [
+    "apple",
+    "ball",
+    "banana",
+    "bee",
+    "birthday",
+    "broccoli",
+    "butterfly",
+    "cake",
+    "candles",
+    "carrot",
+    "color",
+    "cook",
+    "corn",
+    "doctor",
+    "down",
+    "farmer"
+  ],
+  "sticker": "review-1-3",
+  "outro": {
+    "en": "Great job! You remember everything. Bye-bye!",
+    "vi": "Giỏi quá! Bạn nhớ hết rồi. Tạm biệt nhé!"
+  },
+  "review": [
+    "L1-play-u01",
+    "L1-garden-u01",
+    "L1-jobs-u01",
+    "L1-party-u01",
+    "L1-food-u02"
+  ],
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Let's remember! We learned five lessons. Can you say them with me?",
+            "vi": "Mình cùng ôn lại nhé! Bọn mình đã học năm bài. Bạn nói cùng tớ nhé!"
+          }
+        },
+        {
+          "pose": "slide",
+          "text": {
+            "en": "This is a slide. I go up and I go down. Whee!",
+            "vi": "Đây là cầu trượt. Tớ leo lên rồi trượt xuống. Vèo!"
+          }
+        },
+        {
+          "pose": "tree",
+          "text": {
+            "en": "This is a tree. The tree is tall.",
+            "vi": "Đây là cái cây. Cái cây cao lắm."
+          }
+        },
+        {
+          "pose": "doctor",
+          "text": {
+            "en": "I am a doctor. I help sick people.",
+            "vi": "Tớ là bác sĩ. Tớ giúp người bị ốm."
+          }
+        },
+        {
+          "pose": "party",
+          "text": {
+            "en": "It is my birthday! Happy birthday to me!",
+            "vi": "Hôm nay là sinh nhật tớ! Chúc mừng sinh nhật tớ!"
+          }
+        },
+        {
+          "pose": "apple",
+          "text": {
+            "en": "The apple is red.",
+            "vi": "Quả táo màu đỏ."
+          }
+        },
+        {
+          "pose": "clap",
+          "text": {
+            "en": "You remember so much! Now let us play.",
+            "vi": "Bạn nhớ nhiều quá! Giờ mình cùng chơi nhé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:review",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "This is a slide."
+          },
+          "options": [
+            "swing",
+            "slide"
+          ],
+          "answerId": "slide"
+        },
+        {
+          "prompt": {
+            "en": "This is a tree."
+          },
+          "options": [
+            "flower",
+            "tree"
+          ],
+          "answerId": "tree"
+        },
+        {
+          "prompt": {
+            "en": "I am a doctor."
+          },
+          "options": [
+            "chef",
+            "doctor"
+          ],
+          "answerId": "doctor"
+        },
+        {
+          "prompt": {
+            "en": "This is a cake."
+          },
+          "options": [
+            "gift",
+            "cake"
+          ],
+          "answerId": "cake"
+        },
+        {
+          "prompt": {
+            "en": "The broccoli is green."
+          },
+          "options": [
+            "carrot",
+            "broccoli"
+          ],
+          "answerId": "broccoli"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I fly my kite.",
+          "vi": "Tớ thả diều."
+        },
+        {
+          "en": "I am a doctor.",
+          "vi": "Tớ là bác sĩ."
+        },
+        {
+          "en": "The apple is red.",
+          "vi": "Quả táo màu đỏ."
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:color-sort",
+      "instruction": {
+        "en": "Which one is not green?",
+        "vi": "Hình nào không phải màu xanh lá?"
+      },
+      "items": [
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#5cbf6e"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "This circle is red. It is not green.",
+            "vi": "Hình tròn này màu đỏ. Không phải màu xanh lá."
+          }
+        },
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "star",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "d",
+              "shape": "star",
+              "color": "#f5c02e"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "This star is green. The others are yellow.",
+            "vi": "Ngôi sao này màu xanh lá. Mấy ngôi sao kia màu vàng."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-5",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many butterflies? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con bướm nào?"
+          },
+          "object": "butterfly",
+          "count": 3,
+          "options": [
+            3,
+            2,
+            1
+          ],
+          "conclusion": {
+            "en": "Three butterflies. They can fly!",
+            "vi": "Ba con bướm. Bướm biết bay!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many apples? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả táo nào?"
+          },
+          "object": "apple",
+          "count": 4,
+          "options": [
+            4,
+            3,
+            5
+          ],
+          "conclusion": {
+            "en": "Four red apples!",
+            "vi": "Bốn quả táo đỏ!"
+          }
+        }
+      ]
+    }
+  ]
+}

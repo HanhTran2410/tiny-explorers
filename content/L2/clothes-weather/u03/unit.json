@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-weather-u03",
+  "level": 2,
+  "world": "clothes-weather",
+  "title": {
+    "en": "After the Rain",
+    "vi": "Sau cơn mưa"
+  },
+  "patterns": [
+    "It stops raining.",
+    "I jump in the puddles.",
+    "I see a rainbow!"
+  ],
+  "vocab": [
+    "stop",
+    "raining",
+    "puddle",
+    "jump",
+    "splash",
+    "rainbow",
+    "snail",
+    "leaf",
+    "after",
+    "look up"
+  ],
+  "sticker": "rainbow",
+  "outro": {
+    "en": "After the rain, there is a rainbow. Bye-bye!",
+    "vi": "Sau cơn mưa là cầu vồng. Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. It is raining today. Let us wait and see!",
+            "vi": "Chào bạn! Tớ là Momo. Hôm nay trời mưa. Mình chờ xem nhé!"
+          }
+        },
+        {
+          "pose": "rainy",
+          "text": {
+            "en": "Is it still raining? Yes, it is raining. I wear my boots and wait.",
+            "vi": "Trời vẫn mưa à? Ừ, trời đang mưa. Tớ đi ủng và chờ."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Is it still raining?",
+                "vi": "Trời vẫn mưa à?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, it is raining. I wear my boots and wait.",
+                "vi": "Ừ, trời đang mưa. Tớ đi ủng và chờ."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "puddle-jump",
+          "text": {
+            "en": "The rain stops! What do you do? It stops raining. I jump in the puddles. Splash!",
+            "vi": "Tạnh mưa rồi! Momo làm gì? Trời tạnh mưa. Tớ nhảy vào vũng nước. Tõm!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "The rain stops! What do you do?",
+                "vi": "Tạnh mưa rồi! Momo làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It stops raining. I jump in the puddles. Splash!",
+                "vi": "Trời tạnh mưa. Tớ nhảy vào vũng nước. Tõm!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "see-rainbow",
+          "text": {
+            "en": "Look up! What do you see? I see a rainbow! Red, orange, yellow, green, blue and purple.",
+            "vi": "Nhìn lên kìa! Momo thấy gì? Tớ thấy cầu vồng! Đỏ, cam, vàng, xanh lá, xanh dương và tím."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Look up! What do you see?",
+                "vi": "Nhìn lên kìa! Momo thấy gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I see a rainbow! Red, orange, yellow, green, blue and purple.",
+                "vi": "Tớ thấy cầu vồng! Đỏ, cam, vàng, xanh lá, xanh dương và tím."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "snail-leaf",
+          "text": {
+            "en": "Who is on the leaf? A little snail! Snails come out after the rain.",
+            "vi": "Ai ở trên chiếc lá thế? Một chú ốc sên nhỏ! Ốc sên bò ra sau cơn mưa."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who is on the leaf?",
+                "vi": "Ai ở trên chiếc lá thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A little snail! Snails come out after the rain.",
+                "vi": "Một chú ốc sên nhỏ! Ốc sên bò ra sau cơn mưa."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "After the rain, there is a rainbow!",
+            "vi": "Sau cơn mưa là cầu vồng!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:after-rain",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What do you see? I see a rainbow!"
+          },
+          "options": [
+            "puddle-jump",
+            "see-rainbow",
+            "rainy"
+          ],
+          "answerId": "see-rainbow",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you see?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I see a rainbow!"
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you do? I jump in the puddles. Splash!"
+          },
+          "options": [
+            "puddle-jump",
+            "snail-leaf"
+          ],
+          "answerId": "puddle-jump",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I jump in the puddles. Splash!"
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Is it still raining? Yes, it is raining."
+          },
+          "options": [
+            "see-rainbow",
+            "rainy"
+          ],
+          "answerId": "rainy",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Is it still raining?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, it is raining."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Who is on the leaf? A little snail is on the leaf."
+          },
+          "options": [
+            "snail-leaf",
+            "puddle-jump",
+            "see-rainbow"
+          ],
+          "answerId": "snail-leaf",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who is on the leaf?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A little snail is on the leaf."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "logic:rain-order",
+      "instruction": {
+        "en": "What happens first? Tap the pictures in order.",
+        "vi": "Chuyện gì xảy ra trước? Bé chạm các tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "rain",
+              "pic": "rainy"
+            },
+            {
+              "id": "p1",
+              "text": "splash",
+              "pic": "puddle-jump"
+            },
+            {
+              "id": "p2",
+              "text": "rainbow",
+              "pic": "see-rainbow"
+            }
+          ],
+          "sentence": {
+            "en": "It rains, then I jump in the puddles, and then I see a rainbow.",
+            "vi": "Trời mưa, rồi tớ nhảy vũng nước, rồi tớ thấy cầu vồng."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "rain",
+              "pic": "rainy"
+            },
+            {
+              "id": "p1",
+              "text": "snail",
+              "pic": "snail-leaf"
+            }
+          ],
+          "sentence": {
+            "en": "It rains, and then the snail comes out.",
+            "vi": "Trời mưa, rồi ốc sên bò ra."
+          }
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-abc",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "paint-red"
+            },
+            {
+              "id": "r2",
+              "icon": "paint-yellow"
+            },
+            {
+              "id": "r3",
+              "icon": "paint-green"
+            },
+            {
+              "id": "r4",
+              "icon": "paint-red"
+            },
+            {
+              "id": "r5",
+              "icon": "paint-yellow"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "paint-green"
+            },
+            {
+              "id": "b",
+              "icon": "paint-red"
+            },
+            {
+              "id": "c",
+              "icon": "paint-yellow"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Red, yellow, green! Like a rainbow!",
+            "vi": "Đỏ, vàng, xanh! Như cầu vồng!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "crayon-blue"
+            },
+            {
+              "id": "r2",
+              "icon": "crayon-blue"
+            },
+            {
+              "id": "r3",
+              "icon": "crayon-red"
+            },
+            {
+              "id": "r4",
+              "icon": "crayon-blue"
+            },
+            {
+              "id": "r5",
+              "icon": "crayon-red"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "crayon-red"
+            },
+            {
+              "id": "b",
+              "icon": "crayon-blue"
+            },
+            {
+              "id": "c",
+              "icon": "crayon-yellow"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Blue, blue, red! Blue, blue, red!",
+            "vi": "Xanh, xanh, đỏ! Xanh, xanh, đỏ!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "It stops raining,"
+            },
+            {
+              "id": "w1",
+              "text": "and I see"
+            },
+            {
+              "id": "w2",
+              "text": "a rainbow."
+            }
+          ],
+          "sentence": {
+            "en": "It stops raining, and I see a rainbow.",
+            "vi": "Trời tạnh mưa, và tớ thấy cầu vồng."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I jump"
+            },
+            {
+              "id": "w1",
+              "text": "in the"
+            },
+            {
+              "id": "w2",
+              "text": "puddles."
+            }
+          ],
+          "sentence": {
+            "en": "I jump in the puddles.",
+            "vi": "Tớ nhảy vào vũng nước."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "It stops raining.",
+          "vi": "Trời tạnh mưa."
+        },
+        {
+          "en": "I jump in the puddles. Splash!",
+          "vi": "Tớ nhảy vào vũng nước. Tõm!"
+        },
+        {
+          "en": "I see a rainbow!",
+          "vi": "Tớ thấy cầu vồng!"
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many snails? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chú ốc sên nào?"
+          },
+          "object": "snail",
+          "count": 7,
+          "options": [
+            7,
+            6,
+            8
+          ],
+          "conclusion": {
+            "en": "Seven snails after the rain!",
+            "vi": "Bảy chú ốc sên sau cơn mưa!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many butterflies? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con bướm nào?"
+          },
+          "object": "butterfly",
+          "count": 9,
+          "options": [
+            9,
+            10,
+            8
+          ],
+          "conclusion": {
+            "en": "Nine butterflies under the rainbow!",
+            "vi": "Chín con bướm dưới cầu vồng!"
+          }
+        }
+      ]
+    }
+  ]
+}

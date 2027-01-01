@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-home-u02",
+  "level": 1,
+  "world": "my-home",
+  "title": {
+    "en": "I Play with My Toys",
+    "vi": "Tớ chơi đồ chơi"
+  },
+  "patterns": [
+    "I {verb} my {toy}.",
+    "My {toy} is big / small."
+  ],
+  "vocab": [
+    "hug",
+    "kick",
+    "read",
+    "push",
+    "teddy",
+    "ball",
+    "book",
+    "car",
+    "big",
+    "small",
+    "toys"
+  ],
+  "sticker": "my-toys",
+  "outro": {
+    "en": "I love my toys. Now I put them away. Bye-bye!",
+    "vi": "Tớ yêu đồ chơi của tớ. Giờ tớ cất chúng đi. Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Let us play with my toys!",
+            "vi": "Chào bạn! Tớ là Momo. Cùng chơi đồ chơi của tớ nhé!"
+          }
+        },
+        {
+          "pose": "hug-teddy",
+          "text": {
+            "en": "I hug my teddy.",
+            "vi": "Tớ ôm gấu bông."
+          }
+        },
+        {
+          "pose": "kick-ball",
+          "text": {
+            "en": "I kick my ball.",
+            "vi": "Tớ đá quả bóng."
+          }
+        },
+        {
+          "pose": "read-book",
+          "text": {
+            "en": "I read my book.",
+            "vi": "Tớ đọc sách."
+          }
+        },
+        {
+          "pose": "push-car",
+          "text": {
+            "en": "I push my car. Vroom!",
+            "vi": "Tớ đẩy ô tô. Brừm!"
+          }
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "I love my toys!",
+            "vi": "Tớ yêu đồ chơi của tớ!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "vocab:toys",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "I hug my teddy."
+          },
+          "options": [
+            "read-book",
+            "hug-teddy"
+          ],
+          "answerId": "hug-teddy"
+        },
+        {
+          "prompt": {
+            "en": "I push my car."
+          },
+          "options": [
+            "push-car",
+            "kick-ball"
+          ],
+          "answerId": "push-car"
+        },
+        {
+          "prompt": {
+            "en": "I read my book."
+          },
+          "options": [
+            "hug-teddy",
+            "read-book"
+          ],
+          "answerId": "read-book"
+        },
+        {
+          "prompt": {
+            "en": "I kick my ball."
+          },
+          "options": [
+            "kick-ball",
+            "push-car"
+          ],
+          "answerId": "kick-ball"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I hug my teddy.",
+          "vi": "Tớ ôm gấu bông."
+        },
+        {
+          "en": "I kick my ball.",
+          "vi": "Tớ đá quả bóng."
+        },
+        {
+          "en": "I read my book.",
+          "vi": "Tớ đọc sách."
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:big-small",
+      "instruction": {
+        "en": "Which ball is small?",
+        "vi": "Quả bóng nào nhỏ?"
+      },
+      "items": [
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#e8564a",
+              "size": "big"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#e8564a",
+              "size": "small"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#e8564a",
+              "size": "big"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "This ball is small. The others are big.",
+            "vi": "Quả bóng này nhỏ. Mấy quả kia to."
+          }
+        },
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#4f9be8",
+              "size": "small"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#4f9be8",
+              "size": "small"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#4f9be8",
+              "size": "big"
+            },
+            {
+              "id": "d",
+              "shape": "circle",
+              "color": "#4f9be8",
+              "size": "small"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "This ball is big! The others are small.",
+            "vi": "Quả bóng này to! Mấy quả kia nhỏ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-5",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many balls? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả bóng nào?"
+          },
+          "object": "ball",
+          "count": 5,
+          "options": [
+            4,
+            5,
+            3
+          ],
+          "conclusion": {
+            "en": "Five balls! One, two, three, four, five.",
+            "vi": "Năm quả bóng! Một, hai, ba, bốn, năm."
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many teddies? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con gấu bông nào?"
+          },
+          "object": "teddy",
+          "count": 3,
+          "options": [
+            3,
+            2,
+            4
+          ],
+          "conclusion": {
+            "en": "Three teddies. I hug them all!",
+            "vi": "Ba con gấu bông. Tớ ôm hết luôn!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern",
+      "instruction": {
+        "en": "What comes next? Find it and put it in the box.",
+        "vi": "Tiếp theo là gì? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "teddy"
+            },
+            {
+              "id": "r2",
+              "icon": "ball"
+            },
+            {
+              "id": "r3",
+              "icon": "teddy"
+            },
+            {
+              "id": "r4",
+              "icon": "ball"
+            },
+            {
+              "id": "r5",
+              "icon": "teddy"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "ball"
+            },
+            {
+              "id": "b",
+              "icon": "car"
+            },
+            {
+              "id": "c",
+              "icon": "teddy"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Teddy, ball, teddy, ball, teddy, ball!",
+            "vi": "Gấu, bóng, gấu, bóng, gấu, bóng!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "car"
+            },
+            {
+              "id": "r2",
+              "icon": "book"
+            },
+            {
+              "id": "r3",
+              "icon": "car"
+            },
+            {
+              "id": "r4",
+              "icon": "book"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "book"
+            },
+            {
+              "id": "b",
+              "icon": "car"
+            },
+            {
+              "id": "c",
+              "icon": "ball"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Car, book, car, book, car!",
+            "vi": "Ô tô, sách, ô tô, sách, ô tô!"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-home-u01",
+  "level": 2,
+  "world": "my-home",
+  "title": {
+    "en": "Rooms in My House",
+    "vi": "Các phòng trong nhà"
+  },
+  "patterns": [
+    "Where do you {verb}?",
+    "I {verb} in the {room}."
+  ],
+  "vocab": [
+    "bedroom",
+    "kitchen",
+    "bathroom",
+    "living room",
+    "sleep",
+    "cook",
+    "take a bath",
+    "watch TV",
+    "room"
+  ],
+  "sticker": "my-rooms",
+  "outro": {
+    "en": "My house has many rooms. I love my home! Bye-bye!",
+    "vi": "Nhà tớ có nhiều phòng. Tớ yêu nhà tớ! Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Come and see my house!",
+            "vi": "Chào bạn! Tớ là Momo. Vào xem nhà tớ nhé!"
+          }
+        },
+        {
+          "pose": "in-living",
+          "text": {
+            "en": "What room is this? It is the living room. I watch TV in the living room.",
+            "vi": "Đây là phòng gì thế? Đây là phòng khách. Tớ xem ti vi ở phòng khách."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What room is this?",
+                "vi": "Đây là phòng gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is the living room. I watch TV in the living room.",
+                "vi": "Đây là phòng khách. Tớ xem ti vi ở phòng khách."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "in-kitchen",
+          "text": {
+            "en": "Where do you cook? I cook with Mom in the kitchen.",
+            "vi": "Momo nấu ăn ở đâu? Tớ nấu ăn cùng mẹ trong bếp."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where do you cook?",
+                "vi": "Momo nấu ăn ở đâu?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I cook with Mom in the kitchen.",
+                "vi": "Tớ nấu ăn cùng mẹ trong bếp."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "take-bath",
+          "text": {
+            "en": "Where do you take a bath? I take a bath in the bathroom.",
+            "vi": "Momo tắm ở đâu? Tớ tắm trong phòng tắm."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where do you take a bath?",
+                "vi": "Momo tắm ở đâu?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I take a bath in the bathroom.",
+                "vi": "Tớ tắm trong phòng tắm."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "in-bedroom",
+          "text": {
+            "en": "Where do you sleep? I sleep in my bed in the bedroom.",
+            "vi": "Momo ngủ ở đâu? Tớ ngủ trên giường trong phòng ngủ."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where do you sleep?",
+                "vi": "Momo ngủ ở đâu?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I sleep in my bed in the bedroom.",
+                "vi": "Tớ ngủ trên giường trong phòng ngủ."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "My house has many rooms!",
+            "vi": "Nhà tớ có nhiều phòng lắm!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:rooms",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Where do you sleep? I sleep in the bedroom."
+          },
+          "options": [
+            "in-kitchen",
+            "in-bedroom"
+          ],
+          "answerId": "in-bedroom",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where do you sleep?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I sleep in the bedroom."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where do you cook? I cook in the kitchen."
+          },
+          "options": [
+            "in-kitchen",
+            "in-living"
+          ],
+          "answerId": "in-kitchen",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where do you cook?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I cook in the kitchen."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where do you watch TV? I watch TV in the living room."
+          },
+          "options": [
+            "take-bath",
+            "in-living"
+          ],
+          "answerId": "in-living",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where do you watch TV?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I watch TV in the living room."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where do you take a bath? I take a bath in the bathroom."
+          },
+          "options": [
+            "take-bath",
+            "in-bedroom"
+          ],
+          "answerId": "take-bath",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where do you take a bath?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I take a bath in the bathroom."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "skill": "math:sort",
+      "instruction": {
+        "en": "Which room does it go in? Put each thing in the right room.",
+        "vi": "Đồ này để ở phòng nào? Bé đặt mỗi thứ vào đúng phòng nhé!"
+      },
+      "groups": [
+        {
+          "id": "bed",
+          "icon": "bed-icon",
+          "label": {
+            "en": "bedroom",
+            "vi": "phòng ngủ"
+          }
+        },
+        {
+          "id": "kitchen",
+          "icon": "pot",
+          "label": {
+            "en": "kitchen",
+            "vi": "nhà bếp"
+          }
+        },
+        {
+          "id": "bath",
+          "icon": "tub",
+          "label": {
+            "en": "bathroom",
+            "vi": "phòng tắm"
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "b1",
+          "icon": "teddy",
+          "group": "bed"
+        },
+        {
+          "id": "b2",
+          "icon": "blanket",
+          "group": "bed"
+        },
+        {
+          "id": "k1",
+          "icon": "plate",
+          "group": "kitchen"
+        },
+        {
+          "id": "k2",
+          "icon": "cup",
+          "group": "kitchen"
+        },
+        {
+          "id": "t1",
+          "icon": "toothbrush",
+          "group": "bath"
+        },
+        {
+          "id": "t2",
+          "icon": "rubber-duck",
+          "group": "bath"
+        }
+      ],
+      "conclusion": {
+        "en": "The teddy and the blanket go in the bedroom. The plate and the cup go in the kitchen. The toothbrush and the duck go in the bathroom.",
+        "vi": "Gấu bông và chăn ở phòng ngủ. Đĩa và cốc ở nhà bếp. Bàn chải và vịt ở phòng tắm."
+      }
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I sleep"
+            },
+            {
+              "id": "w1",
+              "text": "in the"
+            },
+            {
+              "id": "w2",
+              "text": "bedroom.",
+              "icon": "bed-icon"
+            }
+          ],
+          "sentence": {
+            "en": "I sleep in the bedroom.",
+            "vi": "Tớ ngủ trong phòng ngủ."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I cook"
+            },
+            {
+              "id": "w1",
+              "text": "in the"
+            },
+            {
+              "id": "w2",
+              "text": "kitchen.",
+              "icon": "pot"
+            }
+          ],
+          "sentence": {
+            "en": "I cook in the kitchen.",
+            "vi": "Tớ nấu ăn trong bếp."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I sleep in the bedroom.",
+          "vi": "Tớ ngủ trong phòng ngủ."
+        },
+        {
+          "en": "I cook in the kitchen.",
+          "vi": "Tớ nấu ăn trong bếp."
+        },
+        {
+          "en": "I watch TV in the living room.",
+          "vi": "Tớ xem ti vi ở phòng khách."
+        }
+      ]
+    },
+    {
+      "id": "puzzle",
+      "type": "puzzle",
+      "skill": "math:puzzle",
+      "instruction": {
+        "en": "Put the picture back together.",
+        "vi": "Bé ghép lại bức tranh nhé!"
+      },
+      "items": [
+        {
+          "pic": "in-bedroom",
+          "pieces": 3,
+          "conclusion": {
+            "en": "I sleep in the bedroom.",
+            "vi": "Tớ ngủ trong phòng ngủ."
+          }
+        },
+        {
+          "pic": "in-living",
+          "pieces": 4,
+          "conclusion": {
+            "en": "I watch TV in the living room.",
+            "vi": "Tớ xem ti vi ở phòng khách."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many teddies? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con gấu bông nào?"
+          },
+          "object": "teddy",
+          "count": 7,
+          "options": [
+            7,
+            6,
+            8
+          ],
+          "conclusion": {
+            "en": "Seven teddies in my bedroom!",
+            "vi": "Bảy con gấu bông trong phòng ngủ của tớ!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many rubber ducks? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con vịt cao su nào?"
+          },
+          "object": "rubber-duck",
+          "count": 9,
+          "options": [
+            9,
+            10,
+            8
+          ],
+          "conclusion": {
+            "en": "Nine rubber ducks in the bathroom!",
+            "vi": "Chín con vịt cao su trong phòng tắm!"
+          }
+        }
+      ]
+    }
+  ]
+}

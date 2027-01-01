@@ -1,0 +1,545 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-jobs-u02",
+  "level": 2,
+  "world": "jobs-helpers",
+  "title": {
+    "en": "What Do Helpers Use?",
+    "vi": "Người giúp đỡ dùng gì?"
+  },
+  "patterns": [
+    "What does a {job} use?",
+    "A {job} uses a {tool} to {verb}."
+  ],
+  "vocab": [
+    "use",
+    "doctor",
+    "firefighter",
+    "chef",
+    "teacher",
+    "stethoscope",
+    "hose",
+    "pan",
+    "book",
+    "listen",
+    "cook",
+    "read",
+    "put out"
+  ],
+  "sticker": "helper-tools",
+  "outro": {
+    "en": "Thank you, helpers! Bye-bye!",
+    "vi": "Cảm ơn những người giúp đỡ! Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Helpers use tools to help people. Let us look!",
+            "vi": "Chào bạn! Tớ là Momo. Những người giúp đỡ dùng dụng cụ để giúp mọi người. Mình cùng xem nhé!"
+          }
+        },
+        {
+          "pose": "doctor",
+          "text": {
+            "en": "What does a doctor use? A doctor uses a stethoscope to listen to your heart.",
+            "vi": "Bác sĩ dùng gì? Bác sĩ dùng ống nghe để nghe tim của bạn."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What does a doctor use?",
+                "vi": "Bác sĩ dùng gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A doctor uses a stethoscope to listen to your heart.",
+                "vi": "Bác sĩ dùng ống nghe để nghe tim của bạn."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "firefighter",
+          "text": {
+            "en": "What does a firefighter use? A firefighter uses a hose to put out fires.",
+            "vi": "Lính cứu hỏa dùng gì? Lính cứu hỏa dùng vòi nước để dập lửa."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What does a firefighter use?",
+                "vi": "Lính cứu hỏa dùng gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A firefighter uses a hose to put out fires.",
+                "vi": "Lính cứu hỏa dùng vòi nước để dập lửa."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "chef",
+          "text": {
+            "en": "What does a chef use? A chef uses a pan to cook eggs.",
+            "vi": "Đầu bếp dùng gì? Đầu bếp dùng chảo để rán trứng."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What does a chef use?",
+                "vi": "Đầu bếp dùng gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A chef uses a pan to cook eggs.",
+                "vi": "Đầu bếp dùng chảo để rán trứng."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "teacher",
+          "text": {
+            "en": "What does a teacher use? A teacher uses a book to read stories.",
+            "vi": "Cô giáo dùng gì? Cô giáo dùng sách để đọc truyện."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What does a teacher use?",
+                "vi": "Cô giáo dùng gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A teacher uses a book to read stories.",
+                "vi": "Cô giáo dùng sách để đọc truyện."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "Every helper has a tool. Thank you, helpers!",
+            "vi": "Người giúp đỡ nào cũng có dụng cụ. Cảm ơn mọi người!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:tools",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Who uses a hose? A firefighter uses a hose to put out fires."
+          },
+          "options": [
+            "chef",
+            "firefighter",
+            "doctor"
+          ],
+          "answerId": "firefighter",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who uses a hose?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A firefighter uses a hose to put out fires."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Who uses a stethoscope? A doctor uses a stethoscope to listen to your heart."
+          },
+          "options": [
+            "doctor",
+            "teacher",
+            "chef"
+          ],
+          "answerId": "doctor",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who uses a stethoscope?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A doctor uses a stethoscope to listen to your heart."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Who uses a pan? A chef uses a pan to cook eggs."
+          },
+          "options": [
+            "teacher",
+            "chef"
+          ],
+          "answerId": "chef",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who uses a pan?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A chef uses a pan to cook eggs."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Who uses a book? A teacher uses a book to read stories."
+          },
+          "options": [
+            "firefighter",
+            "teacher"
+          ],
+          "answerId": "teacher",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who uses a book?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A teacher uses a book to read stories."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "skill": "logic:tools",
+      "instruction": {
+        "en": "Whose tool is it? Put each tool with the right helper.",
+        "vi": "Dụng cụ này của ai? Bé đặt mỗi dụng cụ vào đúng người nhé!"
+      },
+      "groups": [
+        {
+          "id": "fire",
+          "icon": "fire-helmet",
+          "label": {
+            "en": "firefighter",
+            "vi": "lính cứu hỏa"
+          }
+        },
+        {
+          "id": "cook",
+          "icon": "chef-hat",
+          "label": {
+            "en": "chef",
+            "vi": "đầu bếp"
+          }
+        },
+        {
+          "id": "doc",
+          "icon": "doctor-bag",
+          "label": {
+            "en": "doctor",
+            "vi": "bác sĩ"
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "f1",
+          "icon": "hose",
+          "group": "fire"
+        },
+        {
+          "id": "f2",
+          "icon": "ladder",
+          "group": "fire"
+        },
+        {
+          "id": "c1",
+          "icon": "pan",
+          "group": "cook"
+        },
+        {
+          "id": "c2",
+          "icon": "pot",
+          "group": "cook"
+        },
+        {
+          "id": "d1",
+          "icon": "stethoscope",
+          "group": "doc"
+        },
+        {
+          "id": "d2",
+          "icon": "bandage",
+          "group": "doc"
+        }
+      ],
+      "conclusion": {
+        "en": "A hose and a ladder for the firefighter. A pan and a pot for the chef. A stethoscope and a bandage for the doctor.",
+        "vi": "Vòi nước và thang cho lính cứu hỏa. Chảo và nồi cho đầu bếp. Ống nghe và băng dán cho bác sĩ."
+      }
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-missing",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "fire-helmet"
+            },
+            {
+              "id": "r2",
+              "icon": "chef-hat"
+            },
+            {
+              "id": "r3",
+              "icon": "fire-helmet"
+            },
+            {
+              "id": "r4",
+              "icon": "chef-hat"
+            },
+            {
+              "id": "r5",
+              "icon": "fire-helmet"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "doctor-bag"
+            },
+            {
+              "id": "b",
+              "icon": "chef-hat"
+            },
+            {
+              "id": "c",
+              "icon": "fire-helmet"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Helmet, chef hat, helmet, chef hat!",
+            "vi": "Mũ cứu hỏa, mũ đầu bếp, mũ cứu hỏa, mũ đầu bếp!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "pan"
+            },
+            {
+              "id": "r2",
+              "icon": "pan"
+            },
+            {
+              "id": "r3",
+              "icon": "pot"
+            },
+            {
+              "id": "r4",
+              "icon": "pan"
+            },
+            {
+              "id": "r5",
+              "icon": "pot"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "pot"
+            },
+            {
+              "id": "b",
+              "icon": "pan"
+            },
+            {
+              "id": "c",
+              "icon": "hose"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Pan, pan, pot! Pan, pan, pot!",
+            "vi": "Chảo, chảo, nồi! Chảo, chảo, nồi!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "A doctor uses"
+            },
+            {
+              "id": "w1",
+              "text": "a stethoscope",
+              "icon": "stethoscope"
+            },
+            {
+              "id": "w2",
+              "text": "to listen to your heart."
+            }
+          ],
+          "sentence": {
+            "en": "A doctor uses a stethoscope to listen to your heart.",
+            "vi": "Bác sĩ dùng ống nghe để nghe tim của bạn."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "A chef uses"
+            },
+            {
+              "id": "w1",
+              "text": "a pan",
+              "icon": "pan"
+            },
+            {
+              "id": "w2",
+              "text": "to cook eggs."
+            }
+          ],
+          "sentence": {
+            "en": "A chef uses a pan to cook eggs.",
+            "vi": "Đầu bếp dùng chảo để rán trứng."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "A doctor uses a stethoscope to listen to your heart.",
+          "vi": "Bác sĩ dùng ống nghe để nghe tim của bạn."
+        },
+        {
+          "en": "A firefighter uses a hose to put out fires.",
+          "vi": "Lính cứu hỏa dùng vòi nước để dập lửa."
+        },
+        {
+          "en": "A teacher uses a book to read stories.",
+          "vi": "Cô giáo dùng sách để đọc truyện."
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many bandages? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy miếng băng dán nào?"
+          },
+          "object": "bandage",
+          "count": 7,
+          "options": [
+            7,
+            8,
+            6
+          ],
+          "conclusion": {
+            "en": "Seven bandages for the doctor!",
+            "vi": "Bảy miếng băng dán cho bác sĩ!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many pans? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy cái chảo nào?"
+          },
+          "object": "pan",
+          "count": 9,
+          "options": [
+            10,
+            9,
+            8
+          ],
+          "conclusion": {
+            "en": "Nine pans for the chef!",
+            "vi": "Chín cái chảo cho đầu bếp!"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,613 @@
+{
+  "schemaVersion": 1,
+  "id": "L3-school-u01",
+  "level": 3,
+  "world": "at-school",
+  "title": {
+    "en": "What Did You Do Yesterday?",
+    "vi": "Hôm qua bạn đã làm gì?"
+  },
+  "patterns": [
+    "What did you do yesterday?",
+    "Yesterday, I painted a picture at school.",
+    "We played on the slide, and I jumped rope."
+  ],
+  "vocab": [
+    "yesterday",
+    "painted",
+    "played",
+    "jumped",
+    "watered",
+    "listened",
+    "cleaned up",
+    "helped",
+    "picture",
+    "story"
+  ],
+  "sticker": "yesterday",
+  "outro": {
+    "en": "Yesterday was fun, and today is fun too! Bye-bye!",
+    "vi": "Hôm qua rất vui, và hôm nay cũng vui! Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Good morning! Let me tell you about yesterday at school.",
+            "vi": "Chào buổi sáng! Để tớ kể bạn nghe hôm qua ở trường nhé."
+          }
+        },
+        {
+          "pose": "draw-sun",
+          "text": {
+            "en": "What did you do yesterday? Yesterday, I painted a big yellow sun.",
+            "vi": "Hôm qua Momo đã làm gì? Hôm qua, tớ đã vẽ một ông mặt trời vàng thật to."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What did you do yesterday?",
+                "vi": "Hôm qua Momo đã làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yesterday, I painted a big yellow sun.",
+                "vi": "Hôm qua, tớ đã vẽ một ông mặt trời vàng thật to."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "help-plants",
+          "text": {
+            "en": "Did you help your teacher? Yes! I watered the plants with my teacher.",
+            "vi": "Momo có giúp cô giáo không? Có! Tớ đã tưới cây cùng cô giáo."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Did you help your teacher?",
+                "vi": "Momo có giúp cô giáo không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes! I watered the plants with my teacher.",
+                "vi": "Có! Tớ đã tưới cây cùng cô giáo."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "on-slide",
+          "text": {
+            "en": "What did you do at playtime? We played on the slide, and I jumped rope.",
+            "vi": "Giờ ra chơi Momo đã làm gì? Bọn tớ đã chơi cầu trượt, và tớ đã nhảy dây."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What did you do at playtime?",
+                "vi": "Giờ ra chơi Momo đã làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "We played on the slide, and I jumped rope.",
+                "vi": "Bọn tớ đã chơi cầu trượt, và tớ đã nhảy dây."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "read-book",
+          "text": {
+            "en": "What did you do after lunch? I listened to a story about a little bear.",
+            "vi": "Sau bữa trưa Momo đã làm gì? Tớ đã nghe kể chuyện về một chú gấu nhỏ."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What did you do after lunch?",
+                "vi": "Sau bữa trưa Momo đã làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I listened to a story about a little bear.",
+                "vi": "Tớ đã nghe kể chuyện về một chú gấu nhỏ."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "toys-away",
+          "text": {
+            "en": "Then I cleaned up my toys and went home. What a fun day!",
+            "vi": "Rồi tớ đã dọn đồ chơi và về nhà. Một ngày thật vui!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:past",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What did you do yesterday? Yesterday, I painted a big yellow sun."
+          },
+          "options": [
+            "help-plants",
+            "draw-sun",
+            "toys-away"
+          ],
+          "answerId": "draw-sun",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What did you do yesterday?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yesterday, I painted a big yellow sun."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What did you do yesterday? I watered the plants with my teacher."
+          },
+          "options": [
+            "help-plants",
+            "on-slide"
+          ],
+          "answerId": "help-plants",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What did you do yesterday?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I watered the plants with my teacher."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What did you do yesterday? I cleaned up my toys."
+          },
+          "options": [
+            "read-book",
+            "toys-away",
+            "draw-sun"
+          ],
+          "answerId": "toys-away",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What did you do yesterday?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I cleaned up my toys."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What did you do yesterday? I listened to a story."
+          },
+          "options": [
+            "on-slide",
+            "read-book"
+          ],
+          "answerId": "read-book",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What did you do yesterday?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I listened to a story."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "today",
+      "type": "listen_pick",
+      "skill": "grammar:past",
+      "instruction": {
+        "en": "Today or yesterday? Listen and tap the right picture.",
+        "vi": "Hôm nay hay hôm qua? Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What did you do yesterday? Yesterday, I jumped rope."
+          },
+          "options": [
+            "jump-rope",
+            "on-slide"
+          ],
+          "answerId": "jump-rope",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What did you do yesterday?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yesterday, I jumped rope."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you do today? Today, I play on the slide."
+          },
+          "options": [
+            "on-slide",
+            "jump-rope"
+          ],
+          "answerId": "on-slide",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do today?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Today, I play on the slide."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "logic:order-4",
+      "instruction": {
+        "en": "What did Momo do first? Tap the pictures in order.",
+        "vi": "Momo đã làm gì trước? Bé chạm các tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "painted",
+              "pic": "draw-sun"
+            },
+            {
+              "id": "p1",
+              "text": "played",
+              "pic": "on-slide"
+            },
+            {
+              "id": "p2",
+              "text": "listened",
+              "pic": "read-book"
+            },
+            {
+              "id": "p3",
+              "text": "cleaned up",
+              "pic": "toys-away"
+            }
+          ],
+          "sentence": {
+            "en": "First, I painted. Then, I played. Then, I listened to a story. Finally, I cleaned up.",
+            "vi": "Đầu tiên tớ vẽ. Rồi tớ chơi. Rồi tớ nghe kể chuyện. Cuối cùng tớ dọn dẹp."
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:past",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "Yesterday,"
+            },
+            {
+              "id": "w1",
+              "text": "I painted"
+            },
+            {
+              "id": "w2",
+              "text": "a big yellow sun."
+            }
+          ],
+          "sentence": {
+            "en": "Yesterday, I painted a big yellow sun.",
+            "vi": "Hôm qua, tớ đã vẽ một ông mặt trời vàng thật to."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "We played"
+            },
+            {
+              "id": "w1",
+              "text": "on the slide."
+            }
+          ],
+          "sentence": {
+            "en": "We played on the slide.",
+            "vi": "Bọn tớ đã chơi cầu trượt."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I watered"
+            },
+            {
+              "id": "w1",
+              "text": "the plants"
+            },
+            {
+              "id": "w2",
+              "text": "with my teacher."
+            }
+          ],
+          "sentence": {
+            "en": "I watered the plants with my teacher.",
+            "vi": "Tớ đã tưới cây cùng cô giáo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "What did you do yesterday?",
+          "vi": "Hôm qua bạn đã làm gì?"
+        },
+        {
+          "en": "Yesterday, I painted a picture.",
+          "vi": "Hôm qua, tớ đã vẽ một bức tranh."
+        },
+        {
+          "en": "We played on the slide.",
+          "vi": "Bọn tớ đã chơi cầu trượt."
+        }
+      ]
+    },
+    {
+      "id": "grow",
+      "type": "pattern",
+      "skill": "math:number-after",
+      "instruction": {
+        "en": "Six, seven, eight ... What number comes next? Put it in the box.",
+        "vi": "Sáu, bảy, tám ... Số tiếp theo là số mấy? Bé đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "crayon-red",
+              "n": 6
+            },
+            {
+              "id": "r2",
+              "icon": "crayon-red",
+              "n": 7
+            },
+            {
+              "id": "r3",
+              "icon": "crayon-red",
+              "n": 8
+            }
+          ],
+          "gap": 3,
+          "options": [
+            {
+              "id": "a",
+              "icon": "crayon-red",
+              "n": 9
+            },
+            {
+              "id": "b",
+              "icon": "crayon-red",
+              "n": 7
+            },
+            {
+              "id": "c",
+              "icon": "crayon-red",
+              "n": 6
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Six, seven, eight, nine! Nine comes after eight.",
+            "vi": "Sáu, bảy, tám, chín! Sau tám là chín."
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "crayon-blue",
+              "n": 3
+            },
+            {
+              "id": "r2",
+              "icon": "crayon-blue",
+              "n": 5
+            },
+            {
+              "id": "r3",
+              "icon": "crayon-blue",
+              "n": 6
+            }
+          ],
+          "gap": 1,
+          "options": [
+            {
+              "id": "a",
+              "icon": "crayon-blue",
+              "n": 2
+            },
+            {
+              "id": "b",
+              "icon": "crayon-blue",
+              "n": 4
+            },
+            {
+              "id": "c",
+              "icon": "crayon-blue",
+              "n": 7
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Three, four, five, six! Four comes before five.",
+            "vi": "Ba, bốn, năm, sáu! Trước năm là bốn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "add",
+      "type": "count_tap",
+      "skill": "math:add-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "Momo painted three pictures. Pip painted five. How many pictures?",
+            "vi": "Momo đã vẽ ba bức tranh. Pip đã vẽ năm bức. Có tất cả mấy bức tranh nào?"
+          },
+          "object": "crayon",
+          "count": 8,
+          "options": [
+            7,
+            8,
+            9
+          ],
+          "conclusion": {
+            "en": "Three and five make eight!",
+            "vi": "Ba thêm năm là tám!"
+          },
+          "plus": 5
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "type": "count_tap",
+      "skill": "math:take-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "There were ten pencils. Momo gave four to friends. Tap them, then count what is left.",
+            "vi": "Có mười cái bút chì. Momo đã cho bạn bốn cái. Bé chạm vào chúng, rồi đếm xem còn mấy cái nào."
+          },
+          "object": "pencil",
+          "count": 6,
+          "options": [
+            6,
+            5,
+            7
+          ],
+          "conclusion": {
+            "en": "Ten take away four is six.",
+            "vi": "Mười bớt bốn còn sáu."
+          },
+          "minus": 4
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-20",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many books are in the school library? Tap and count.",
+            "vi": "Thư viện trường có mấy quyển sách? Bé chạm và đếm nhé."
+          },
+          "object": "book",
+          "count": 19,
+          "options": [
+            18,
+            19,
+            20
+          ],
+          "conclusion": {
+            "en": "Nineteen books!",
+            "vi": "Mười chín quyển sách!"
+          }
+        }
+      ]
+    }
+  ]
+}

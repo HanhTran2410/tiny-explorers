@@ -1,0 +1,601 @@
+{
+  "schemaVersion": 1,
+  "id": "L3-review-r1",
+  "level": 3,
+  "world": "review",
+  "title": {
+    "en": "Review Time 13",
+    "vi": "Ôn tập 13"
+  },
+  "patterns": [
+    "Why are you happy / sad / angry / tired?",
+    "First, I take a bath.",
+    "Where is your teddy bear?",
+    "Can I have some more rice, please?",
+    "In spring, the flowers bloom and the birds sing."
+  ],
+  "vocab": [
+    "angry",
+    "autumn",
+    "ball",
+    "bath",
+    "because",
+    "blanket",
+    "bloom",
+    "book",
+    "bread",
+    "brush my teeth",
+    "can I have",
+    "car",
+    "coat",
+    "cold",
+    "dinner",
+    "every night"
+  ],
+  "sticker": "review-3-1",
+  "outro": {
+    "en": "Great job! You remember everything. Bye-bye!",
+    "vi": "Giỏi quá! Bạn nhớ hết rồi. Tạm biệt nhé!"
+  },
+  "review": [
+    "L3-body-u01",
+    "L3-family-u01",
+    "L3-home-u01",
+    "L3-food-u01",
+    "L3-weather-u01"
+  ],
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Let's remember! We learned five lessons. Can you say them with me?",
+            "vi": "Mình cùng ôn lại nhé! Bọn mình đã học năm bài. Bạn nói cùng tớ nhé!"
+          }
+        },
+        {
+          "pose": "happy-ball",
+          "text": {
+            "en": "Why are you happy, Momo? I am happy because I have a new ball.",
+            "vi": "Sao Momo vui thế? Tớ vui vì tớ có quả bóng mới."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Why are you happy, Momo?",
+                "vi": "Sao Momo vui thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am happy because I have a new ball.",
+                "vi": "Tớ vui vì tớ có quả bóng mới."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "take-bath",
+          "text": {
+            "en": "What do you do first, Momo? First, I take a warm bath with my duck.",
+            "vi": "Momo làm gì trước tiên? Đầu tiên, tớ tắm nước ấm với chú vịt."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do first, Momo?",
+                "vi": "Momo làm gì trước tiên?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "First, I take a warm bath with my duck.",
+                "vi": "Đầu tiên, tớ tắm nước ấm với chú vịt."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "lr-teddy-ball",
+          "text": {
+            "en": "Where is your teddy bear, Momo? My teddy bear is on the left, and my ball is on the right.",
+            "vi": "Gấu bông của Momo đâu? Gấu bông ở bên trái, còn quả bóng ở bên phải."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where is your teddy bear, Momo?",
+                "vi": "Gấu bông của Momo đâu?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "My teddy bear is on the left, and my ball is on the right.",
+                "vi": "Gấu bông ở bên trái, còn quả bóng ở bên phải."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "ask-rice",
+          "text": {
+            "en": "Mom, can I have some more rice, please? Yes, here you are, Momo.",
+            "vi": "Mẹ ơi, cho con thêm cơm được không ạ? Được chứ, của con đây, Momo."
+          },
+          "lines": [
+            {
+              "who": "momo",
+              "text": {
+                "en": "Mom, can I have some more rice, please?",
+                "vi": "Mẹ ơi, cho con thêm cơm được không ạ?"
+              }
+            },
+            {
+              "who": "mom",
+              "text": {
+                "en": "Yes, here you are, Momo.",
+                "vi": "Được chứ, của con đây, Momo."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "season-spring",
+          "text": {
+            "en": "What happens in spring? In spring, the flowers bloom and the birds sing.",
+            "vi": "Mùa xuân thì sao? Mùa xuân, hoa nở và chim hót."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What happens in spring?",
+                "vi": "Mùa xuân thì sao?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In spring, the flowers bloom and the birds sing.",
+                "vi": "Mùa xuân, hoa nở và chim hót."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "clap",
+          "text": {
+            "en": "You remember so much! Now let us play.",
+            "vi": "Bạn nhớ nhiều quá! Giờ mình cùng chơi nhé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:review",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Why are you sad? I am sad because my ice cream fell down."
+          },
+          "options": [
+            "happy-ball",
+            "sad-icecream",
+            "tired-run"
+          ],
+          "answerId": "sad-icecream",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Why are you sad?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am sad because my ice cream fell down."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you do first? First, I take a warm bath with my duck."
+          },
+          "options": [
+            "brush-teeth",
+            "take-bath",
+            "good-night"
+          ],
+          "answerId": "take-bath",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do first?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "First, I take a warm bath with my duck."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where is your teddy bear? My teddy bear is on the left, and my ball is on the right."
+          },
+          "options": [
+            "lr-ball-teddy",
+            "lr-teddy-ball"
+          ],
+          "answerId": "lr-teddy-ball",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where is your teddy bear?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "My teddy bear is on the left, and my ball is on the right."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Can I have some more rice, please? Yes, here you are."
+          },
+          "options": [
+            "ask-water",
+            "ask-rice",
+            "ask-juice"
+          ],
+          "answerId": "ask-rice",
+          "lines": [
+            {
+              "who": "momo",
+              "text": {
+                "en": "Can I have some more rice, please?"
+              }
+            },
+            {
+              "who": "mom",
+              "text": {
+                "en": "Yes, here you are."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What happens in autumn? In autumn, the leaves fall from the trees."
+          },
+          "options": [
+            "season-spring",
+            "season-autumn",
+            "season-winter"
+          ],
+          "answerId": "season-autumn",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What happens in autumn?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In autumn, the leaves fall from the trees."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "In winter,"
+            },
+            {
+              "id": "w1",
+              "text": "it is cold,"
+            },
+            {
+              "id": "w2",
+              "text": "so I wear"
+            },
+            {
+              "id": "w3",
+              "text": "my coat."
+            }
+          ],
+          "sentence": {
+            "en": "In winter, it is cold, so I wear my coat.",
+            "vi": "Mùa đông trời lạnh, nên tớ mặc áo khoác."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I am happy"
+            },
+            {
+              "id": "w1",
+              "text": "because"
+            },
+            {
+              "id": "w2",
+              "text": "I have a new ball."
+            }
+          ],
+          "sentence": {
+            "en": "I am happy because I have a new ball.",
+            "vi": "Tớ vui vì tớ có quả bóng mới."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "First,"
+            },
+            {
+              "id": "w1",
+              "text": "I take"
+            },
+            {
+              "id": "w2",
+              "text": "a warm bath."
+            }
+          ],
+          "sentence": {
+            "en": "First, I take a warm bath.",
+            "vi": "Đầu tiên, tớ tắm nước ấm."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "Why are you happy?",
+          "vi": "Sao bạn vui thế?"
+        },
+        {
+          "en": "Where is your teddy bear?",
+          "vi": "Gấu bông của bạn đâu?"
+        },
+        {
+          "en": "In spring, the flowers bloom.",
+          "vi": "Mùa xuân, hoa nở."
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-abc",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "rice"
+            },
+            {
+              "id": "r2",
+              "icon": "water-glass"
+            },
+            {
+              "id": "r3",
+              "icon": "bread"
+            },
+            {
+              "id": "r4",
+              "icon": "rice"
+            },
+            {
+              "id": "r5",
+              "icon": "bread"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "bread"
+            },
+            {
+              "id": "b",
+              "icon": "water-glass"
+            },
+            {
+              "id": "c",
+              "icon": "juice"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Rice, water, bread! Rice, water, bread!",
+            "vi": "Cơm, nước, bánh mì! Cơm, nước, bánh mì!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "juice"
+            },
+            {
+              "id": "r2",
+              "icon": "juice"
+            },
+            {
+              "id": "r3",
+              "icon": "rice"
+            },
+            {
+              "id": "r4",
+              "icon": "juice"
+            },
+            {
+              "id": "r5",
+              "icon": "juice"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "water-glass"
+            },
+            {
+              "id": "b",
+              "icon": "juice"
+            },
+            {
+              "id": "c",
+              "icon": "rice"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "Juice, juice, rice!",
+            "vi": "Nước cam, nước cam, cơm!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-20",
+      "items": [
+        {
+          "instruction": {
+            "en": "Look at the night sky! How many stars? Tap and count.",
+            "vi": "Bé nhìn bầu trời đêm nè! Có mấy ngôi sao? Bé chạm và đếm nhé."
+          },
+          "object": "star",
+          "count": 16,
+          "options": [
+            15,
+            16,
+            17
+          ],
+          "conclusion": {
+            "en": "Sixteen stars! Good night, stars!",
+            "vi": "Mười sáu ngôi sao! Chúc các ngôi sao ngủ ngon!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "So many flowers in spring! Tap and count.",
+            "vi": "Mùa xuân có thật nhiều hoa! Bé chạm và đếm nhé."
+          },
+          "object": "flower",
+          "count": 14,
+          "options": [
+            13,
+            14,
+            15
+          ],
+          "conclusion": {
+            "en": "Fourteen flowers!",
+            "vi": "Mười bốn bông hoa!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sums",
+      "type": "count_tap",
+      "skill": "math:add-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "Momo has three balls. Dad gives two more. How many balls now?",
+            "vi": "Momo có ba quả bóng. Bố cho thêm hai quả. Giờ có mấy quả bóng nào?"
+          },
+          "object": "ball",
+          "count": 5,
+          "options": [
+            4,
+            5,
+            6
+          ],
+          "conclusion": {
+            "en": "Three and two make five!",
+            "vi": "Ba thêm hai là năm!"
+          },
+          "plus": 2
+        },
+        {
+          "instruction": {
+            "en": "Momo has six ice creams. Two fall down! Tap them to say bye-bye, then count what is left.",
+            "vi": "Momo có sáu cây kem. Hai cây bị rơi! Bé chạm vào để tạm biệt chúng, rồi đếm xem còn mấy cây nào."
+          },
+          "object": "ice-cream",
+          "count": 4,
+          "options": [
+            3,
+            4,
+            5
+          ],
+          "conclusion": {
+            "en": "Six take away two is four.",
+            "vi": "Sáu bớt hai còn bốn."
+          },
+          "minus": 2
+        }
+      ]
+    }
+  ]
+}

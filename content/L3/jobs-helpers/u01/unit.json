@@ -1,0 +1,531 @@
+{
+  "schemaVersion": 1,
+  "id": "L3-jobs-u01",
+  "level": 3,
+  "world": "jobs-helpers",
+  "title": {
+    "en": "My Dad Is a Firefighter",
+    "vi": "Bố tớ là lính cứu hỏa"
+  },
+  "patterns": [
+    "My dad is a firefighter.",
+    "He helps people when there is a fire.",
+    "First, the bell rings. Then, he drives the fire truck. Finally, he puts out the fire."
+  ],
+  "vocab": [
+    "firefighter",
+    "fire station",
+    "bell",
+    "rings",
+    "fire truck",
+    "hose",
+    "put out",
+    "fire",
+    "ladder",
+    "rescue",
+    "brave"
+  ],
+  "sticker": "fire-dad",
+  "outro": {
+    "en": "My dad is brave, and I love him. Bye-bye!",
+    "vi": "Bố tớ rất dũng cảm, và tớ yêu bố lắm. Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "My dad is a firefighter. He works at the fire station.",
+            "vi": "Bố tớ là lính cứu hỏa. Bố làm việc ở trạm cứu hỏa."
+          }
+        },
+        {
+          "pose": "fire-bell",
+          "text": {
+            "en": "What happens first? First, the bell rings. Ring, ring! There is a fire!",
+            "vi": "Chuyện gì xảy ra đầu tiên? Đầu tiên, chuông reo. Reng reng! Có đám cháy!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What happens first?",
+                "vi": "Chuyện gì xảy ra đầu tiên?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "First, the bell rings. Ring, ring! There is a fire!",
+                "vi": "Đầu tiên, chuông reo. Reng reng! Có đám cháy!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "fire-truck",
+          "text": {
+            "en": "What does your dad do then? Then, he drives the big red fire truck. Nee-naw!",
+            "vi": "Rồi bố Momo làm gì? Sau đó, bố lái chiếc xe cứu hỏa to màu đỏ. Tu-tu!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What does your dad do then?",
+                "vi": "Rồi bố Momo làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Then, he drives the big red fire truck. Nee-naw!",
+                "vi": "Sau đó, bố lái chiếc xe cứu hỏa to màu đỏ. Tu-tu!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "fire-spray",
+          "text": {
+            "en": "How does he put out the fire? Finally, he sprays water with the hose and puts out the fire.",
+            "vi": "Bố dập lửa thế nào? Cuối cùng, bố phun nước bằng vòi và dập tắt lửa."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How does he put out the fire?",
+                "vi": "Bố dập lửa thế nào?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Finally, he sprays water with the hose and puts out the fire.",
+                "vi": "Cuối cùng, bố phun nước bằng vòi và dập tắt lửa."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "cat-rescue",
+          "text": {
+            "en": "Oh! Who is in the tree? A little cat! My dad climbs the ladder to help it.",
+            "vi": "Ơ! Ai ở trên cây thế? Một chú mèo con! Bố tớ trèo thang để giúp nó."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Oh! Who is in the tree?",
+                "vi": "Ơ! Ai ở trên cây thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A little cat! My dad climbs the ladder to help it.",
+                "vi": "Một chú mèo con! Bố tớ trèo thang để giúp nó."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "fire-hero",
+          "text": {
+            "en": "My dad helps people when there is a fire. He is so brave!",
+            "vi": "Bố tớ giúp mọi người khi có đám cháy. Bố dũng cảm quá!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:when",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What happens first? First, the bell rings. There is a fire!"
+          },
+          "options": [
+            "fire-truck",
+            "fire-bell",
+            "cat-rescue"
+          ],
+          "answerId": "fire-bell",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What happens first?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "First, the bell rings. There is a fire!"
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How does he put out the fire? He sprays water with the hose."
+          },
+          "options": [
+            "fire-spray",
+            "fire-hero"
+          ],
+          "answerId": "fire-spray",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How does he put out the fire?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "He sprays water with the hose."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What does he drive? He drives the big red fire truck."
+          },
+          "options": [
+            "fire-bell",
+            "fire-truck",
+            "fire-spray"
+          ],
+          "answerId": "fire-truck",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What does he drive?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "He drives the big red fire truck."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Who does he help? He climbs the ladder to help a little cat."
+          },
+          "options": [
+            "cat-rescue",
+            "fire-truck"
+          ],
+          "answerId": "cat-rescue",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who does he help?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "He climbs the ladder to help a little cat."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "logic:order-4",
+      "instruction": {
+        "en": "What happens first? Tap the pictures in order.",
+        "vi": "Chuyện gì xảy ra trước? Bé chạm các tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "bell",
+              "pic": "fire-bell"
+            },
+            {
+              "id": "p1",
+              "text": "truck",
+              "pic": "fire-truck"
+            },
+            {
+              "id": "p2",
+              "text": "water",
+              "pic": "fire-spray"
+            },
+            {
+              "id": "p3",
+              "text": "hero",
+              "pic": "fire-hero"
+            }
+          ],
+          "sentence": {
+            "en": "First, the bell rings. Then, he drives the fire truck. Then, he puts out the fire. Finally, he comes home.",
+            "vi": "Đầu tiên chuông reo. Rồi bố lái xe cứu hỏa. Rồi bố dập lửa. Cuối cùng bố về nhà."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "skill": "math:sort-2",
+      "instruction": {
+        "en": "What does a firefighter use? Put each thing in the right group.",
+        "vi": "Lính cứu hỏa dùng gì? Bé đặt mỗi đồ vào đúng nhóm nhé!"
+      },
+      "groups": [
+        {
+          "id": "fire",
+          "icon": "fire-helmet",
+          "label": {
+            "en": "firefighter",
+            "vi": "lính cứu hỏa"
+          }
+        },
+        {
+          "id": "doctor",
+          "icon": "doctor-bag",
+          "label": {
+            "en": "doctor",
+            "vi": "bác sĩ"
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "f1",
+          "icon": "hose",
+          "group": "fire"
+        },
+        {
+          "id": "f2",
+          "icon": "ladder",
+          "group": "fire"
+        },
+        {
+          "id": "f3",
+          "icon": "fire-helmet",
+          "group": "fire"
+        },
+        {
+          "id": "d1",
+          "icon": "stethoscope",
+          "group": "doctor"
+        },
+        {
+          "id": "d2",
+          "icon": "bandage",
+          "group": "doctor"
+        },
+        {
+          "id": "d3",
+          "icon": "doctor-bag",
+          "group": "doctor"
+        }
+      ],
+      "conclusion": {
+        "en": "A firefighter uses a hose, a ladder and a helmet. A doctor uses a stethoscope, bandages and a doctor bag.",
+        "vi": "Lính cứu hỏa dùng vòi nước, thang và mũ. Bác sĩ dùng ống nghe, băng dán và túi y tế."
+      }
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:when",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "My dad"
+            },
+            {
+              "id": "w1",
+              "text": "helps people"
+            },
+            {
+              "id": "w2",
+              "text": "when there is"
+            },
+            {
+              "id": "w3",
+              "text": "a fire."
+            }
+          ],
+          "sentence": {
+            "en": "My dad helps people when there is a fire.",
+            "vi": "Bố tớ giúp mọi người khi có đám cháy."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "First,"
+            },
+            {
+              "id": "w1",
+              "text": "the bell"
+            },
+            {
+              "id": "w2",
+              "text": "rings."
+            }
+          ],
+          "sentence": {
+            "en": "First, the bell rings.",
+            "vi": "Đầu tiên, chuông reo."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "He drives"
+            },
+            {
+              "id": "w1",
+              "text": "the big red"
+            },
+            {
+              "id": "w2",
+              "text": "fire truck."
+            }
+          ],
+          "sentence": {
+            "en": "He drives the big red fire truck.",
+            "vi": "Bố lái chiếc xe cứu hỏa to màu đỏ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "My dad is a firefighter.",
+          "vi": "Bố tớ là lính cứu hỏa."
+        },
+        {
+          "en": "He helps people when there is a fire.",
+          "vi": "Bố giúp mọi người khi có đám cháy."
+        },
+        {
+          "en": "He is so brave!",
+          "vi": "Bố dũng cảm quá!"
+        }
+      ]
+    },
+    {
+      "id": "add",
+      "type": "count_tap",
+      "skill": "math:add-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "Two helmets are at the station. Six firefighters come back with their helmets. How many helmets now?",
+            "vi": "Ở trạm có hai chiếc mũ. Sáu chú lính cứu hỏa đội mũ trở về. Giờ có mấy chiếc mũ nào?"
+          },
+          "object": "helmet",
+          "count": 8,
+          "options": [
+            7,
+            8,
+            9
+          ],
+          "conclusion": {
+            "en": "Two and six make eight!",
+            "vi": "Hai thêm sáu là tám!"
+          },
+          "plus": 6
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "type": "count_tap",
+      "skill": "math:take-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "There are ten helmets. Four firefighters take one each. Tap them, then count what is left.",
+            "vi": "Có mười chiếc mũ. Bốn chú lính cứu hỏa mỗi người lấy một chiếc. Bé chạm vào chúng, rồi đếm xem còn mấy chiếc nào."
+          },
+          "object": "helmet",
+          "count": 6,
+          "options": [
+            6,
+            5,
+            7
+          ],
+          "conclusion": {
+            "en": "Ten take away four is six.",
+            "vi": "Mười bớt bốn còn sáu."
+          },
+          "minus": 4
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-20",
+      "items": [
+        {
+          "instruction": {
+            "en": "The firefighters are thirsty. So many cups of water! Tap and count.",
+            "vi": "Các chú lính cứu hỏa khát nước. Thật nhiều cốc nước! Bé chạm và đếm nhé."
+          },
+          "object": "cup",
+          "count": 13,
+          "options": [
+            12,
+            13,
+            14
+          ],
+          "conclusion": {
+            "en": "Thirteen cups of water!",
+            "vi": "Mười ba cốc nước!"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-food-u01",
+  "level": 1,
+  "world": "yummy-food",
+  "title": {
+    "en": "Yummy Food",
+    "vi": "Món ngon"
+  },
+  "patterns": [
+    "This is {a food}.",
+    "I like {foods}.",
+    "The {food} is {color}.",
+    "This plate has more {foods}."
+  ],
+  "vocab": [
+    "hungry",
+    "apple",
+    "banana",
+    "orange",
+    "watermelon",
+    "milk",
+    "like",
+    "drink",
+    "more"
+  ],
+  "sticker": "yummy-food",
+  "outro": {
+    "en": "I like apples. Yum, yum! Bye-bye!",
+    "vi": "Tớ thích táo. Ngon ơi là ngon! Tạm biệt bé nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. I am hungry.",
+            "vi": "Chào bạn! Tớ là Momo. Tớ đói bụng rồi."
+          }
+        },
+        {
+          "pose": "apple",
+          "text": {
+            "en": "This is an apple. I like apples.",
+            "vi": "Đây là quả táo. Tớ thích táo."
+          }
+        },
+        {
+          "pose": "banana",
+          "text": {
+            "en": "This is a banana. I like bananas.",
+            "vi": "Đây là quả chuối. Tớ thích chuối."
+          }
+        },
+        {
+          "pose": "orange",
+          "text": {
+            "en": "This is an orange. I like oranges.",
+            "vi": "Đây là quả cam. Tớ thích cam."
+          }
+        },
+        {
+          "pose": "watermelon",
+          "text": {
+            "en": "This is a watermelon. It is big and red.",
+            "vi": "Đây là quả dưa hấu. Nó to và đỏ."
+          }
+        },
+        {
+          "pose": "milk",
+          "text": {
+            "en": "This is milk. I drink milk.",
+            "vi": "Đây là sữa. Tớ uống sữa."
+          }
+        },
+        {
+          "pose": "eat",
+          "text": {
+            "en": "I eat my apple. Yum, yum!",
+            "vi": "Tớ ăn quả táo. Ngon ơi là ngon!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "vocab:food",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "This is a banana. I like bananas."
+          },
+          "options": [
+            "apple",
+            "banana"
+          ],
+          "answerId": "banana"
+        },
+        {
+          "prompt": {
+            "en": "This is an orange. I like oranges."
+          },
+          "options": [
+            "orange",
+            "watermelon"
+          ],
+          "answerId": "orange"
+        },
+        {
+          "prompt": {
+            "en": "This is milk. I drink milk."
+          },
+          "options": [
+            "banana",
+            "milk"
+          ],
+          "answerId": "milk"
+        },
+        {
+          "prompt": {
+            "en": "This is an apple. I like apples."
+          },
+          "options": [
+            "apple",
+            "orange"
+          ],
+          "answerId": "apple"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I like apples.",
+          "vi": "Tớ thích táo."
+        },
+        {
+          "en": "This is an apple. I like apples.",
+          "vi": "Đây là quả táo. Tớ thích táo."
+        },
+        {
+          "en": "I drink milk.",
+          "vi": "Tớ uống sữa."
+        },
+        {
+          "en": "This is milk. I drink milk.",
+          "vi": "Đây là sữa. Tớ uống sữa."
+        }
+      ]
+    },
+    {
+      "id": "color",
+      "type": "listen_pick",
+      "skill": "vocab:colors",
+      "instruction": {
+        "en": "What colour is it? Listen and tap.",
+        "vi": "Màu gì nhỉ? Bé nghe rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "The banana is yellow."
+          },
+          "options": [
+            "banana",
+            "apple"
+          ],
+          "answerId": "banana"
+        },
+        {
+          "prompt": {
+            "en": "The apple is red."
+          },
+          "options": [
+            "orange",
+            "apple"
+          ],
+          "answerId": "apple"
+        },
+        {
+          "prompt": {
+            "en": "The watermelon is green and red."
+          },
+          "options": [
+            "watermelon",
+            "banana"
+          ],
+          "answerId": "watermelon"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "type": "listen_pick",
+      "skill": "math:more",
+      "instruction": {
+        "en": "Which plate has more? Listen and tap.",
+        "vi": "Đĩa nào nhiều hơn? Bé nghe rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "This plate has more apples."
+          },
+          "options": [
+            "plate-apple-1",
+            "plate-apple-3"
+          ],
+          "answerId": "plate-apple-3"
+        },
+        {
+          "prompt": {
+            "en": "This plate has more bananas."
+          },
+          "options": [
+            "plate-banana-3",
+            "plate-banana-1"
+          ],
+          "answerId": "plate-banana-3"
+        },
+        {
+          "prompt": {
+            "en": "This plate has one apple."
+          },
+          "options": [
+            "plate-apple-3",
+            "plate-apple-1"
+          ],
+          "answerId": "plate-apple-1"
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-3",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many oranges? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả cam nào?"
+          },
+          "object": "orange",
+          "count": 3,
+          "options": [
+            2,
+            3,
+            1
+          ],
+          "conclusion": {
+            "en": "Three oranges! I like oranges.",
+            "vi": "Ba quả cam! Tớ thích cam."
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many bananas? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả chuối nào?"
+          },
+          "object": "banana",
+          "count": 2,
+          "options": [
+            3,
+            1,
+            2
+          ],
+          "conclusion": {
+            "en": "Two bananas. Yum, yum!",
+            "vi": "Hai quả chuối. Ngon ơi là ngon!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:color-sort",
+      "instruction": {
+        "en": "Which one is not yellow?",
+        "vi": "Hình nào không phải màu vàng?"
+      },
+      "items": [
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#5cbf6e"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "This circle is green. It is not yellow.",
+            "vi": "Hình tròn này màu xanh lá. Không phải màu vàng."
+          }
+        },
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "heart",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "heart",
+              "color": "#f5c02e"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "This heart is red. It is not yellow.",
+            "vi": "Trái tim này màu đỏ. Không phải màu vàng."
+          }
+        }
+      ]
+    }
+  ]
+}

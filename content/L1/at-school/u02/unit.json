@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-school-u02",
+  "level": 1,
+  "world": "at-school",
+  "title": {
+    "en": "Circle, Square",
+    "vi": "Hình tròn, hình vuông"
+  },
+  "patterns": [
+    "It is a {shape}.",
+    "The {shape} is {color}."
+  ],
+  "vocab": [
+    "circle",
+    "square",
+    "triangle",
+    "star",
+    "heart",
+    "shape",
+    "round"
+  ],
+  "sticker": "shapes",
+  "outro": {
+    "en": "Circles, squares and triangles. I know my shapes! Bye-bye!",
+    "vi": "Hình tròn, hình vuông và hình tam giác. Tớ biết các hình rồi! Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Let us look at shapes!",
+            "vi": "Chào bạn! Tớ là Momo. Cùng xem các hình nhé!"
+          }
+        },
+        {
+          "pose": "shape-circle",
+          "text": {
+            "en": "It is a circle. It is round.",
+            "vi": "Đây là hình tròn. Nó tròn xoe."
+          }
+        },
+        {
+          "pose": "shape-square",
+          "text": {
+            "en": "It is a square.",
+            "vi": "Đây là hình vuông."
+          }
+        },
+        {
+          "pose": "shape-triangle",
+          "text": {
+            "en": "It is a triangle.",
+            "vi": "Đây là hình tam giác."
+          }
+        },
+        {
+          "pose": "shape-star",
+          "text": {
+            "en": "It is a star. It is yellow.",
+            "vi": "Đây là ngôi sao. Nó màu vàng."
+          }
+        },
+        {
+          "pose": "shape-heart",
+          "text": {
+            "en": "It is a heart. I love you!",
+            "vi": "Đây là trái tim. Tớ yêu bạn!"
+          }
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "I know my shapes!",
+            "vi": "Tớ biết các hình rồi!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "vocab:shapes",
+      "instruction": {
+        "en": "Which shape is it? Listen and tap.",
+        "vi": "Hình nào nhỉ? Bé nghe rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "It is a triangle."
+          },
+          "options": [
+            "shape-circle",
+            "shape-triangle"
+          ],
+          "answerId": "shape-triangle"
+        },
+        {
+          "prompt": {
+            "en": "It is a square."
+          },
+          "options": [
+            "shape-square",
+            "shape-star"
+          ],
+          "answerId": "shape-square"
+        },
+        {
+          "prompt": {
+            "en": "It is a circle."
+          },
+          "options": [
+            "shape-heart",
+            "shape-circle"
+          ],
+          "answerId": "shape-circle"
+        },
+        {
+          "prompt": {
+            "en": "It is a star."
+          },
+          "options": [
+            "shape-star",
+            "shape-triangle"
+          ],
+          "answerId": "shape-star"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "It is a circle.",
+          "vi": "Đây là hình tròn."
+        },
+        {
+          "en": "It is a square.",
+          "vi": "Đây là hình vuông."
+        },
+        {
+          "en": "It is a triangle.",
+          "vi": "Đây là hình tam giác."
+        }
+      ]
+    },
+    {
+      "id": "match",
+      "type": "pattern",
+      "skill": "math:match-shape",
+      "instruction": {
+        "en": "Find the same shape. The color can be different!",
+        "vi": "Bé tìm hình giống nhau nhé. Màu có thể khác!"
+      },
+      "items": [
+        {
+          "target": {
+            "id": "t1",
+            "shape": "triangle",
+            "color": "#5cbf6e"
+          },
+          "options": [
+            {
+              "id": "a",
+              "shape": "square",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "b",
+              "shape": "triangle",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#5cbf6e"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "It is a triangle too!",
+            "vi": "Đây cũng là hình tam giác!"
+          }
+        },
+        {
+          "target": {
+            "id": "t1",
+            "shape": "circle",
+            "color": "#4f9be8"
+          },
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "c",
+              "shape": "square",
+              "color": "#4f9be8"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "It is a circle too!",
+            "vi": "Đây cũng là hình tròn!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:shape-sort",
+      "instruction": {
+        "en": "Which one is not a circle?",
+        "vi": "Hình nào không phải hình tròn?"
+      },
+      "items": [
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "c",
+              "shape": "square",
+              "color": "#e8564a"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "It is a square. It is not a circle.",
+            "vi": "Đây là hình vuông. Không phải hình tròn."
+          }
+        },
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "triangle",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "b",
+              "shape": "heart",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "triangle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "d",
+              "shape": "triangle",
+              "color": "#e8564a"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "It is a heart. The others are triangles.",
+            "vi": "Đây là trái tim. Mấy hình kia là tam giác."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-5",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many hearts? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy trái tim nào?"
+          },
+          "object": "heart",
+          "count": 5,
+          "options": [
+            5,
+            4,
+            3
+          ],
+          "conclusion": {
+            "en": "Five hearts! One, two, three, four, five.",
+            "vi": "Năm trái tim! Một, hai, ba, bốn, năm."
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many balloons? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả bóng bay nào?"
+          },
+          "object": "balloon",
+          "count": 4,
+          "options": [
+            3,
+            4,
+            5
+          ],
+          "conclusion": {
+            "en": "Four round balloons!",
+            "vi": "Bốn quả bóng bay tròn!"
+          }
+        }
+      ]
+    }
+  ]
+}

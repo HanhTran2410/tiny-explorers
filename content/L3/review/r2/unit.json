@@ -1,0 +1,606 @@
+{
+  "schemaVersion": 1,
+  "id": "L3-review-r2",
+  "level": 3,
+  "world": "review",
+  "title": {
+    "en": "Review Time 14",
+    "vi": "Ôn tập 14"
+  },
+  "patterns": [
+    "The turtle is slow, but the rabbit is fast.",
+    "We wait at the bus stop, and then we take the bus.",
+    "I can swing higher than my little brother.",
+    "The seed needs water and sun to grow.",
+    "My dad is a firefighter."
+  ],
+  "vocab": [
+    "Grandpa",
+    "bell",
+    "bigger than",
+    "brave",
+    "bus stop",
+    "dry",
+    "elephant",
+    "far away",
+    "fast",
+    "faster than",
+    "fire",
+    "fire station",
+    "fire truck",
+    "firefighter",
+    "first",
+    "flower"
+  ],
+  "sticker": "review-3-2",
+  "outro": {
+    "en": "Great job! You remember everything. Bye-bye!",
+    "vi": "Giỏi quá! Bạn nhớ hết rồi. Tạm biệt nhé!"
+  },
+  "review": [
+    "L3-animals-u01",
+    "L3-vehicles-u01",
+    "L3-play-u01",
+    "L3-garden-u01",
+    "L3-jobs-u01"
+  ],
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Let's remember! We learned five lessons. Can you say them with me?",
+            "vi": "Mình cùng ôn lại nhé! Bọn mình đã học năm bài. Bạn nói cùng tớ nhé!"
+          }
+        },
+        {
+          "pose": "rabbit-fast",
+          "text": {
+            "en": "Who is fast? The rabbit is fast. He runs faster than the turtle.",
+            "vi": "Ai chạy nhanh? Thỏ chạy nhanh. Thỏ chạy nhanh hơn rùa."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who is fast?",
+                "vi": "Ai chạy nhanh?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The rabbit is fast. He runs faster than the turtle.",
+                "vi": "Thỏ chạy nhanh. Thỏ chạy nhanh hơn rùa."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "bus-stop",
+          "text": {
+            "en": "How do you go to Grandpa's house? We wait at the bus stop, and then we take the bus.",
+            "vi": "Momo đến nhà ông bằng gì? Chúng tớ đợi ở bến xe buýt, rồi lên xe buýt."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How do you go to Grandpa's house?",
+                "vi": "Momo đến nhà ông bằng gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "We wait at the bus stop, and then we take the bus.",
+                "vi": "Chúng tớ đợi ở bến xe buýt, rồi lên xe buýt."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "swing-higher",
+          "text": {
+            "en": "Who swings higher? I can swing higher than my little brother.",
+            "vi": "Ai đánh đu cao hơn? Tớ đánh đu cao hơn em trai tớ."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who swings higher?",
+                "vi": "Ai đánh đu cao hơn?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I can swing higher than my little brother.",
+                "vi": "Tớ đánh đu cao hơn em trai tớ."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "plant-water",
+          "text": {
+            "en": "What does the seed need? The seed needs water, so I water it every day.",
+            "vi": "Hạt giống cần gì? Hạt cần nước, nên ngày nào tớ cũng tưới."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What does the seed need?",
+                "vi": "Hạt giống cần gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The seed needs water, so I water it every day.",
+                "vi": "Hạt cần nước, nên ngày nào tớ cũng tưới."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "fire-bell",
+          "text": {
+            "en": "What happens first? First, the bell rings. Ring, ring! There is a fire!",
+            "vi": "Chuyện gì xảy ra đầu tiên? Đầu tiên, chuông reo. Reng reng! Có đám cháy!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What happens first?",
+                "vi": "Chuyện gì xảy ra đầu tiên?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "First, the bell rings. Ring, ring! There is a fire!",
+                "vi": "Đầu tiên, chuông reo. Reng reng! Có đám cháy!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "clap",
+          "text": {
+            "en": "You remember so much! Now let us play.",
+            "vi": "Bạn nhớ nhiều quá! Giờ mình cùng chơi nhé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:review",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Who is fast? The rabbit is fast. He runs faster than the turtle."
+          },
+          "options": [
+            "turtle-slow",
+            "rabbit-fast",
+            "rabbit-nap"
+          ],
+          "answerId": "rabbit-fast",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who is fast?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The rabbit is fast. He runs faster than the turtle."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where do you wait? We wait at the bus stop."
+          },
+          "options": [
+            "go-bus",
+            "bus-stop",
+            "grandpa-house"
+          ],
+          "answerId": "bus-stop",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where do you wait?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "We wait at the bus stop."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Who swings higher? I can swing higher than my little brother."
+          },
+          "options": [
+            "jump-rope",
+            "swing-higher",
+            "podium"
+          ],
+          "answerId": "swing-higher",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who swings higher?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I can swing higher than my little brother."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What happens if there is no water? If there is no water, the plant is dry."
+          },
+          "options": [
+            "plant-grow",
+            "plant-dry",
+            "plant-dark"
+          ],
+          "answerId": "plant-dry",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What happens if there is no water?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "If there is no water, the plant is dry."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What happens first? First, the bell rings. There is a fire!"
+          },
+          "options": [
+            "fire-truck",
+            "fire-bell",
+            "cat-rescue"
+          ],
+          "answerId": "fire-bell",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What happens first?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "First, the bell rings. There is a fire!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "The elephant"
+            },
+            {
+              "id": "w1",
+              "text": "is bigger"
+            },
+            {
+              "id": "w2",
+              "text": "than"
+            },
+            {
+              "id": "w3",
+              "text": "the mouse."
+            }
+          ],
+          "sentence": {
+            "en": "The elephant is bigger than the mouse.",
+            "vi": "Voi to hơn chuột."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "We take"
+            },
+            {
+              "id": "w1",
+              "text": "the bus"
+            },
+            {
+              "id": "w2",
+              "text": "to visit"
+            },
+            {
+              "id": "w3",
+              "text": "Grandpa."
+            }
+          ],
+          "sentence": {
+            "en": "We take the bus to visit Grandpa.",
+            "vi": "Chúng tớ đi xe buýt đến thăm ông."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "My dad"
+            },
+            {
+              "id": "w1",
+              "text": "helps people"
+            },
+            {
+              "id": "w2",
+              "text": "when there is"
+            },
+            {
+              "id": "w3",
+              "text": "a fire."
+            }
+          ],
+          "sentence": {
+            "en": "My dad helps people when there is a fire.",
+            "vi": "Bố tớ giúp mọi người khi có đám cháy."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "The turtle is slow, but the rabbit is fast.",
+          "vi": "Rùa chậm, còn thỏ nhanh."
+        },
+        {
+          "en": "I can swing higher than my brother.",
+          "vi": "Tớ đánh đu cao hơn em trai."
+        },
+        {
+          "en": "My dad is a firefighter.",
+          "vi": "Bố tớ là lính cứu hỏa."
+        }
+      ]
+    },
+    {
+      "id": "grow",
+      "type": "pattern",
+      "skill": "math:pattern-grow",
+      "instruction": {
+        "en": "One, two, three ... What comes next? Put it in the box.",
+        "vi": "Một, hai, ba ... Tiếp theo là gì? Bé đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "ball",
+              "n": 1
+            },
+            {
+              "id": "r2",
+              "icon": "ball",
+              "n": 2
+            },
+            {
+              "id": "r3",
+              "icon": "ball",
+              "n": 3
+            }
+          ],
+          "gap": 3,
+          "options": [
+            {
+              "id": "a",
+              "icon": "ball",
+              "n": 4
+            },
+            {
+              "id": "b",
+              "icon": "ball",
+              "n": 2
+            },
+            {
+              "id": "c",
+              "icon": "ball",
+              "n": 5
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "One, two, three, four balls! It grows by one.",
+            "vi": "Một, hai, ba, bốn quả bóng! Mỗi lần thêm một."
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "balloon-red",
+              "n": 1
+            },
+            {
+              "id": "r2",
+              "icon": "balloon-red",
+              "n": 2
+            },
+            {
+              "id": "r3",
+              "icon": "balloon-red",
+              "n": 4
+            }
+          ],
+          "gap": 2,
+          "options": [
+            {
+              "id": "a",
+              "icon": "balloon-red",
+              "n": 3
+            },
+            {
+              "id": "b",
+              "icon": "balloon-red",
+              "n": 1
+            },
+            {
+              "id": "c",
+              "icon": "balloon-red",
+              "n": 5
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "One, two, three, four balloons!",
+            "vi": "Một, hai, ba, bốn quả bóng bay!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-20",
+      "items": [
+        {
+          "instruction": {
+            "en": "So many cars on the road! Tap and count.",
+            "vi": "Thật nhiều ô tô trên đường! Bé chạm và đếm nhé."
+          },
+          "object": "car",
+          "count": 15,
+          "options": [
+            14,
+            15,
+            16
+          ],
+          "conclusion": {
+            "en": "Fifteen cars!",
+            "vi": "Mười lăm chiếc ô tô!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "The firefighters are thirsty. So many cups of water! Tap and count.",
+            "vi": "Các chú lính cứu hỏa khát nước. Thật nhiều cốc nước! Bé chạm và đếm nhé."
+          },
+          "object": "cup",
+          "count": 13,
+          "options": [
+            12,
+            13,
+            14
+          ],
+          "conclusion": {
+            "en": "Thirteen cups of water!",
+            "vi": "Mười ba cốc nước!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sums",
+      "type": "count_tap",
+      "skill": "math:add-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "Four rabbits come to see the race. Three more rabbits come. How many rabbits?",
+            "vi": "Bốn chú thỏ đến xem đua. Thêm ba chú nữa. Có mấy chú thỏ nào?"
+          },
+          "object": "rabbit",
+          "count": 7,
+          "options": [
+            7,
+            6,
+            8
+          ],
+          "conclusion": {
+            "en": "Four and three make seven!",
+            "vi": "Bốn thêm ba là bảy!"
+          },
+          "plus": 3
+        },
+        {
+          "instruction": {
+            "en": "There are eight mice. Three run home! Tap them, then count what is left.",
+            "vi": "Có tám chú chuột. Ba chú chạy về nhà! Bé chạm vào chúng, rồi đếm xem còn mấy chú nào."
+          },
+          "object": "mouse",
+          "count": 5,
+          "options": [
+            4,
+            5,
+            6
+          ],
+          "conclusion": {
+            "en": "Eight take away three is five.",
+            "vi": "Tám bớt ba còn năm."
+          },
+          "minus": 3
+        }
+      ]
+    }
+  ]
+}

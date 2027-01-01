@@ -1,0 +1,555 @@
+{
+  "schemaVersion": 1,
+  "id": "L3-animals-u01",
+  "level": 3,
+  "world": "animals",
+  "title": {
+    "en": "The Turtle Is Slow, but the Rabbit Is Fast",
+    "vi": "Rùa chậm, còn thỏ nhanh"
+  },
+  "patterns": [
+    "The turtle is slow, but the rabbit is fast.",
+    "The rabbit runs faster than the turtle.",
+    "The elephant is bigger than the mouse."
+  ],
+  "vocab": [
+    "turtle",
+    "rabbit",
+    "slow",
+    "fast",
+    "faster than",
+    "bigger than",
+    "smaller than",
+    "elephant",
+    "mouse",
+    "giraffe",
+    "race",
+    "win"
+  ],
+  "sticker": "turtle-race",
+  "outro": {
+    "en": "Slow and steady wins the race! Bye-bye!",
+    "vi": "Chậm mà chắc thì về đích! Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Today the turtle and the rabbit have a race!",
+            "vi": "Hôm nay rùa và thỏ thi chạy!"
+          }
+        },
+        {
+          "pose": "rabbit-fast",
+          "text": {
+            "en": "Who is fast? The rabbit is fast. He runs faster than the turtle.",
+            "vi": "Ai chạy nhanh? Thỏ chạy nhanh. Thỏ chạy nhanh hơn rùa."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who is fast?",
+                "vi": "Ai chạy nhanh?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The rabbit is fast. He runs faster than the turtle.",
+                "vi": "Thỏ chạy nhanh. Thỏ chạy nhanh hơn rùa."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "turtle-slow",
+          "text": {
+            "en": "Who is slow? The turtle is slow, but he never stops walking.",
+            "vi": "Ai chạy chậm? Rùa chậm, nhưng rùa không bao giờ dừng lại."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who is slow?",
+                "vi": "Ai chạy chậm?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The turtle is slow, but he never stops walking.",
+                "vi": "Rùa chậm, nhưng rùa không bao giờ dừng lại."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "rabbit-nap",
+          "text": {
+            "en": "Oh! What is the rabbit doing? The rabbit is tired, so he takes a nap under a tree.",
+            "vi": "Ơ! Thỏ đang làm gì thế? Thỏ mệt, nên thỏ ngủ một giấc dưới gốc cây."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Oh! What is the rabbit doing?",
+                "vi": "Ơ! Thỏ đang làm gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The rabbit is tired, so he takes a nap under a tree.",
+                "vi": "Thỏ mệt, nên thỏ ngủ một giấc dưới gốc cây."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "turtle-wins",
+          "text": {
+            "en": "Who wins the race? The turtle is slow, but he wins the race!",
+            "vi": "Ai thắng cuộc đua? Rùa chậm, nhưng rùa thắng cuộc đua!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who wins the race?",
+                "vi": "Ai thắng cuộc đua?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The turtle is slow, but he wins the race!",
+                "vi": "Rùa chậm, nhưng rùa thắng cuộc đua!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "elephant-mouse",
+          "text": {
+            "en": "The big elephant and the small mouse cheer for the turtle. Hooray!",
+            "vi": "Chú voi to và chú chuột nhỏ cổ vũ rùa. Hoan hô!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:compare",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Who is fast? The rabbit is fast. He runs faster than the turtle."
+          },
+          "options": [
+            "turtle-slow",
+            "rabbit-fast",
+            "rabbit-nap"
+          ],
+          "answerId": "rabbit-fast",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who is fast?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The rabbit is fast. He runs faster than the turtle."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Who wins the race? The turtle wins the race!"
+          },
+          "options": [
+            "rabbit-nap",
+            "turtle-wins"
+          ],
+          "answerId": "turtle-wins",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who wins the race?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The turtle wins the race!"
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Which one is bigger? The elephant is bigger than the rabbit."
+          },
+          "options": [
+            "zoo-rabbit",
+            "zoo-elephant"
+          ],
+          "answerId": "zoo-elephant",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Which one is bigger?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The elephant is bigger than the rabbit."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Which one is smaller? The mouse is smaller than the turtle."
+          },
+          "options": [
+            "zoo-turtle",
+            "zoo-mouse",
+            "zoo-giraffe"
+          ],
+          "answerId": "zoo-mouse",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Which one is smaller?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The mouse is smaller than the turtle."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "logic:size-order",
+      "instruction": {
+        "en": "From the smallest to the biggest! Tap the pictures in order.",
+        "vi": "Từ nhỏ nhất đến to nhất! Bé chạm các tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "mouse",
+              "pic": "zoo-mouse"
+            },
+            {
+              "id": "p1",
+              "text": "rabbit",
+              "pic": "zoo-rabbit"
+            },
+            {
+              "id": "p2",
+              "text": "elephant",
+              "pic": "zoo-elephant"
+            }
+          ],
+          "sentence": {
+            "en": "The mouse is small. The rabbit is bigger. The elephant is the biggest!",
+            "vi": "Chuột nhỏ. Thỏ to hơn. Voi to nhất!"
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "mouse",
+              "pic": "zoo-mouse"
+            },
+            {
+              "id": "p1",
+              "text": "turtle",
+              "pic": "zoo-turtle"
+            },
+            {
+              "id": "p2",
+              "text": "elephant",
+              "pic": "zoo-elephant"
+            },
+            {
+              "id": "p3",
+              "text": "giraffe",
+              "pic": "zoo-giraffe"
+            }
+          ],
+          "sentence": {
+            "en": "Mouse, turtle, elephant, giraffe! The giraffe is the tallest.",
+            "vi": "Chuột, rùa, voi, hươu cao cổ! Hươu cao cổ cao nhất."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "skill": "math:sort-size",
+      "instruction": {
+        "en": "Big or small? Put each animal in the right group.",
+        "vi": "To hay nhỏ? Bé đặt mỗi con vật vào đúng nhóm nhé!"
+      },
+      "groups": [
+        {
+          "id": "big",
+          "icon": "elephant",
+          "label": {
+            "en": "big animals",
+            "vi": "con vật to"
+          }
+        },
+        {
+          "id": "small",
+          "icon": "mouse",
+          "label": {
+            "en": "small animals",
+            "vi": "con vật nhỏ"
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "b1",
+          "icon": "giraffe",
+          "group": "big"
+        },
+        {
+          "id": "b2",
+          "icon": "cow",
+          "group": "big"
+        },
+        {
+          "id": "b3",
+          "icon": "elephant",
+          "group": "big"
+        },
+        {
+          "id": "s1",
+          "icon": "ladybug",
+          "group": "small"
+        },
+        {
+          "id": "s2",
+          "icon": "bee",
+          "group": "small"
+        },
+        {
+          "id": "s3",
+          "icon": "mouse",
+          "group": "small"
+        }
+      ],
+      "conclusion": {
+        "en": "The giraffe, the cow and the elephant are big. The ladybug, the bee and the mouse are small.",
+        "vi": "Hươu cao cổ, bò và voi thì to. Bọ rùa, ong và chuột thì nhỏ."
+      }
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:compare",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "The elephant"
+            },
+            {
+              "id": "w1",
+              "text": "is bigger"
+            },
+            {
+              "id": "w2",
+              "text": "than"
+            },
+            {
+              "id": "w3",
+              "text": "the mouse."
+            }
+          ],
+          "sentence": {
+            "en": "The elephant is bigger than the mouse.",
+            "vi": "Voi to hơn chuột."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "The turtle is slow,"
+            },
+            {
+              "id": "w1",
+              "text": "but the rabbit"
+            },
+            {
+              "id": "w2",
+              "text": "is fast."
+            }
+          ],
+          "sentence": {
+            "en": "The turtle is slow, but the rabbit is fast.",
+            "vi": "Rùa chậm, còn thỏ nhanh."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "The rabbit"
+            },
+            {
+              "id": "w1",
+              "text": "runs faster"
+            },
+            {
+              "id": "w2",
+              "text": "than the turtle."
+            }
+          ],
+          "sentence": {
+            "en": "The rabbit runs faster than the turtle.",
+            "vi": "Thỏ chạy nhanh hơn rùa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "The turtle is slow, but the rabbit is fast.",
+          "vi": "Rùa chậm, còn thỏ nhanh."
+        },
+        {
+          "en": "The elephant is bigger than the mouse.",
+          "vi": "Voi to hơn chuột."
+        },
+        {
+          "en": "The turtle wins the race!",
+          "vi": "Rùa thắng cuộc đua!"
+        }
+      ]
+    },
+    {
+      "id": "add",
+      "type": "count_tap",
+      "skill": "math:add-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "Four rabbits come to see the race. Three more rabbits come. How many rabbits?",
+            "vi": "Bốn chú thỏ đến xem đua. Thêm ba chú nữa. Có mấy chú thỏ nào?"
+          },
+          "object": "rabbit",
+          "count": 7,
+          "options": [
+            7,
+            6,
+            8
+          ],
+          "conclusion": {
+            "en": "Four and three make seven!",
+            "vi": "Bốn thêm ba là bảy!"
+          },
+          "plus": 3
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "type": "count_tap",
+      "skill": "math:take-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "There are eight mice. Three run home! Tap them, then count what is left.",
+            "vi": "Có tám chú chuột. Ba chú chạy về nhà! Bé chạm vào chúng, rồi đếm xem còn mấy chú nào."
+          },
+          "object": "mouse",
+          "count": 5,
+          "options": [
+            4,
+            5,
+            6
+          ],
+          "conclusion": {
+            "en": "Eight take away three is five.",
+            "vi": "Tám bớt ba còn năm."
+          },
+          "minus": 3
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-20",
+      "items": [
+        {
+          "instruction": {
+            "en": "So many turtles at the finish! Tap and count.",
+            "vi": "Thật nhiều chú rùa ở đích! Bé chạm và đếm nhé."
+          },
+          "object": "turtle",
+          "count": 12,
+          "options": [
+            12,
+            11,
+            13
+          ],
+          "conclusion": {
+            "en": "Twelve turtles!",
+            "vi": "Mười hai chú rùa!"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-body-u03",
+  "level": 1,
+  "world": "me-and-my-body",
+  "title": {
+    "en": "I Am Happy",
+    "vi": "Tớ vui lắm"
+  },
+  "patterns": [
+    "I am {feeling}. I {action}."
+  ],
+  "vocab": [
+    "happy",
+    "sad",
+    "angry",
+    "sleepy",
+    "smile",
+    "cry",
+    "yawn"
+  ],
+  "sticker": "momo-happy",
+  "outro": {
+    "en": "I am happy. I smile! Bye-bye!",
+    "vi": "Tớ vui. Tớ mỉm cười! Tạm biệt bé nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo.",
+            "vi": "Chào bạn! Tớ là Momo."
+          }
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "I am happy. I smile.",
+            "vi": "Tớ vui. Tớ mỉm cười."
+          }
+        },
+        {
+          "pose": "sad",
+          "text": {
+            "en": "I am sad. I cry.",
+            "vi": "Tớ buồn. Tớ khóc."
+          }
+        },
+        {
+          "pose": "angry",
+          "text": {
+            "en": "I am angry. I say grr!",
+            "vi": "Tớ tức giận. Tớ kêu grừ!"
+          }
+        },
+        {
+          "pose": "sleepy",
+          "text": {
+            "en": "I am sleepy. I yawn.",
+            "vi": "Tớ buồn ngủ. Tớ ngáp."
+          }
+        },
+        {
+          "pose": "clap",
+          "text": {
+            "en": "I am happy! I can clap my hands.",
+            "vi": "Tớ vui lắm! Tớ vỗ hai bàn tay."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "I am happy. I smile."
+          },
+          "options": [
+            "happy",
+            "sad"
+          ],
+          "answerId": "happy"
+        },
+        {
+          "prompt": {
+            "en": "I am sad. I cry."
+          },
+          "options": [
+            "sleepy",
+            "sad"
+          ],
+          "answerId": "sad"
+        },
+        {
+          "prompt": {
+            "en": "I am angry. I say grr!"
+          },
+          "options": [
+            "angry",
+            "happy"
+          ],
+          "answerId": "angry"
+        },
+        {
+          "prompt": {
+            "en": "I am sleepy. I yawn."
+          },
+          "options": [
+            "angry",
+            "sleepy"
+          ],
+          "answerId": "sleepy"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I am happy.",
+          "vi": "Tớ vui."
+        },
+        {
+          "en": "I am happy. I smile.",
+          "vi": "Tớ vui. Tớ mỉm cười."
+        },
+        {
+          "en": "I am sleepy.",
+          "vi": "Tớ buồn ngủ."
+        },
+        {
+          "en": "I am sleepy. I yawn.",
+          "vi": "Tớ buồn ngủ. Tớ ngáp."
+        }
+      ]
+    },
+    {
+      "id": "pick2",
+      "type": "listen_pick",
+      "skill": "listening",
+      "instruction": {
+        "en": "Listen again and tap Momo.",
+        "vi": "Bé nghe tiếp rồi chạm vào Momo nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "I am sleepy. I yawn."
+          },
+          "options": [
+            "sleepy",
+            "happy"
+          ],
+          "answerId": "sleepy"
+        },
+        {
+          "prompt": {
+            "en": "I am angry. I say grr!"
+          },
+          "options": [
+            "sad",
+            "angry"
+          ],
+          "answerId": "angry"
+        },
+        {
+          "prompt": {
+            "en": "I can clap my hands."
+          },
+          "options": [
+            "clap",
+            "sad"
+          ],
+          "answerId": "clap"
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-3",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many hearts? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy trái tim nào?"
+          },
+          "object": "heart",
+          "count": 3,
+          "options": [
+            3,
+            2,
+            1
+          ],
+          "conclusion": {
+            "en": "Three hearts!",
+            "vi": "Ba trái tim!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many balloons? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả bóng bay nào?"
+          },
+          "object": "balloon",
+          "count": 2,
+          "options": [
+            1,
+            3,
+            2
+          ],
+          "conclusion": {
+            "en": "Two balloons! I am happy!",
+            "vi": "Hai quả bóng bay! Tớ vui lắm!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "match",
+      "type": "pattern",
+      "skill": "math:match-shape",
+      "instruction": {
+        "en": "Find the same shape.",
+        "vi": "Bé tìm hình giống hệt rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "target": {
+            "id": "t1",
+            "shape": "star",
+            "color": "#f5c02e"
+          },
+          "options": [
+            {
+              "id": "a",
+              "shape": "heart",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#4f9be8"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "A star and a star. Same!",
+            "vi": "Ngôi sao và ngôi sao. Giống nhau rồi!"
+          }
+        },
+        {
+          "target": {
+            "id": "t2",
+            "shape": "circle",
+            "color": "#5cbf6e"
+          },
+          "options": [
+            {
+              "id": "a",
+              "shape": "triangle",
+              "color": "#ef6b5b"
+            },
+            {
+              "id": "b",
+              "shape": "square",
+              "color": "#b07ce8"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#5cbf6e"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "A circle and a circle. Same!",
+            "vi": "Hình tròn và hình tròn. Giống nhau rồi!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:odd-one-out",
+      "instruction": {
+        "en": "Which one is not a star?",
+        "vi": "Hình nào không phải ngôi sao?"
+      },
+      "items": [
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "b",
+              "shape": "heart",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "star",
+              "color": "#f5c02e"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "A heart. It is not a star.",
+            "vi": "Trái tim. Không phải ngôi sao."
+          }
+        },
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "star",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#ef6b5b"
+            },
+            {
+              "id": "c",
+              "shape": "square",
+              "color": "#4f9be8"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "A square. It is not a star.",
+            "vi": "Hình vuông. Không phải ngôi sao."
+          }
+        }
+      ]
+    }
+  ]
+}

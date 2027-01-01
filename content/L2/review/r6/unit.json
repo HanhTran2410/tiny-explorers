@@ -1,0 +1,557 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-review-r6",
+  "level": 2,
+  "world": "review",
+  "title": {
+    "en": "Review Time 11",
+    "vi": "Ôn tập 11"
+  },
+  "patterns": [
+    "First, we wash the fruit.",
+    "Where does a {vehicle} go?",
+    "Whose {thing} is this?",
+    "There is one {thing} on the table.",
+    "It stops raining."
+  ],
+  "vocab": [
+    "Dad's",
+    "Grandma's",
+    "Grandpa's",
+    "Mom's",
+    "after",
+    "apple",
+    "apples",
+    "bag",
+    "balloon",
+    "boat",
+    "bottle",
+    "bowl",
+    "car",
+    "cup",
+    "cups",
+    "cut"
+  ],
+  "sticker": "review-2-6",
+  "outro": {
+    "en": "Great job! You remember everything. Bye-bye!",
+    "vi": "Giỏi quá! Bạn nhớ hết rồi. Tạm biệt nhé!"
+  },
+  "review": [
+    "L2-food-u03",
+    "L2-vehicles-u03",
+    "L2-family-u03",
+    "L2-home-u02",
+    "L2-weather-u03"
+  ],
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Let's remember! We learned five lessons. Can you say them with me?",
+            "vi": "Mình cùng ôn lại nhé! Bọn mình đã học năm bài. Bạn nói cùng tớ nhé!"
+          }
+        },
+        {
+          "pose": "wash-fruit",
+          "text": {
+            "en": "What do we do first? First, we wash the fruit with water.",
+            "vi": "Mình làm gì trước? Đầu tiên, mình rửa trái cây bằng nước."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do we do first?",
+                "vi": "Mình làm gì trước?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "First, we wash the fruit with water.",
+                "vi": "Đầu tiên, mình rửa trái cây bằng nước."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "car",
+          "text": {
+            "en": "Where does a car go? A car goes on the road. Beep, beep!",
+            "vi": "Ô tô đi ở đâu? Ô tô đi trên đường. Bíp, bíp!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where does a car go?",
+                "vi": "Ô tô đi ở đâu?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A car goes on the road. Beep, beep!",
+                "vi": "Ô tô đi trên đường. Bíp, bíp!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "whose-dad",
+          "text": {
+            "en": "Whose hat is this? It is Dad's hat. Dad wears it every day.",
+            "vi": "Mũ này của ai? Mũ của bố. Ngày nào bố cũng đội."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Whose hat is this?",
+                "vi": "Mũ này của ai?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is Dad's hat. Dad wears it every day.",
+                "vi": "Mũ của bố. Ngày nào bố cũng đội."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "table-cup-1",
+          "text": {
+            "en": "What is on the table? There is one cup on the table.",
+            "vi": "Trên bàn có gì? Có một cái cốc trên bàn."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is on the table?",
+                "vi": "Trên bàn có gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "There is one cup on the table.",
+                "vi": "Có một cái cốc trên bàn."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "rainy",
+          "text": {
+            "en": "Is it still raining? Yes, it is raining. I wear my boots and wait.",
+            "vi": "Trời vẫn mưa à? Ừ, trời đang mưa. Tớ đi ủng và chờ."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Is it still raining?",
+                "vi": "Trời vẫn mưa à?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, it is raining. I wear my boots and wait.",
+                "vi": "Ừ, trời đang mưa. Tớ đi ủng và chờ."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "clap",
+          "text": {
+            "en": "You remember so much! Now let us play.",
+            "vi": "Bạn nhớ nhiều quá! Giờ mình cùng chơi nhé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:review",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What do we do first? First, we wash the fruit."
+          },
+          "options": [
+            "mix-salad",
+            "wash-fruit"
+          ],
+          "answerId": "wash-fruit",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do we do first?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "First, we wash the fruit."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Which one goes on the water? A boat goes on the water."
+          },
+          "options": [
+            "car",
+            "boat",
+            "train"
+          ],
+          "answerId": "boat",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Which one goes on the water?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A boat goes on the water."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Whose bottle is this? It is the baby's bottle."
+          },
+          "options": [
+            "whose-dad",
+            "whose-baby",
+            "whose-mom"
+          ],
+          "answerId": "whose-baby",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Whose bottle is this?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is the baby's bottle."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How many cups are there? There are three cups."
+          },
+          "options": [
+            "table-cup-2",
+            "table-cup-3",
+            "table-cup-4"
+          ],
+          "answerId": "table-cup-3",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How many cups are there?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "There are three cups."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you see? I see a rainbow!"
+          },
+          "options": [
+            "puddle-jump",
+            "see-rainbow",
+            "rainy"
+          ],
+          "answerId": "see-rainbow",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you see?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I see a rainbow!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "First,"
+            },
+            {
+              "id": "w1",
+              "text": "we wash"
+            },
+            {
+              "id": "w2",
+              "text": "the fruit.",
+              "icon": "apple"
+            }
+          ],
+          "sentence": {
+            "en": "First, we wash the fruit.",
+            "vi": "Đầu tiên, mình rửa trái cây."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "A boat"
+            },
+            {
+              "id": "w1",
+              "text": "goes"
+            },
+            {
+              "id": "w2",
+              "text": "on the water.",
+              "icon": "sailboat"
+            }
+          ],
+          "sentence": {
+            "en": "A boat goes on the water.",
+            "vi": "Thuyền đi trên nước."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "It is"
+            },
+            {
+              "id": "w1",
+              "text": "Dad's"
+            },
+            {
+              "id": "w2",
+              "text": "hat.",
+              "icon": "dad-hat"
+            }
+          ],
+          "sentence": {
+            "en": "It is Dad's hat.",
+            "vi": "Mũ của bố."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "First, we wash the fruit.",
+          "vi": "Đầu tiên, mình rửa trái cây."
+        },
+        {
+          "en": "Whose hat is this?",
+          "vi": "Mũ này của ai?"
+        },
+        {
+          "en": "It stops raining.",
+          "vi": "Trời tạnh mưa."
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-abc",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "paint-red"
+            },
+            {
+              "id": "r2",
+              "icon": "paint-yellow"
+            },
+            {
+              "id": "r3",
+              "icon": "paint-green"
+            },
+            {
+              "id": "r4",
+              "icon": "paint-red"
+            },
+            {
+              "id": "r5",
+              "icon": "paint-yellow"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "paint-green"
+            },
+            {
+              "id": "b",
+              "icon": "paint-red"
+            },
+            {
+              "id": "c",
+              "icon": "paint-yellow"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Red, yellow, green! Like a rainbow!",
+            "vi": "Đỏ, vàng, xanh! Như cầu vồng!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "crayon-blue"
+            },
+            {
+              "id": "r2",
+              "icon": "crayon-blue"
+            },
+            {
+              "id": "r3",
+              "icon": "crayon-red"
+            },
+            {
+              "id": "r4",
+              "icon": "crayon-blue"
+            },
+            {
+              "id": "r5",
+              "icon": "crayon-red"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "crayon-red"
+            },
+            {
+              "id": "b",
+              "icon": "crayon-blue"
+            },
+            {
+              "id": "c",
+              "icon": "crayon-yellow"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Blue, blue, red! Blue, blue, red!",
+            "vi": "Xanh, xanh, đỏ! Xanh, xanh, đỏ!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many boats? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc thuyền nào?"
+          },
+          "object": "sailboat",
+          "count": 7,
+          "options": [
+            7,
+            6,
+            8
+          ],
+          "conclusion": {
+            "en": "Seven boats on the water!",
+            "vi": "Bảy chiếc thuyền trên mặt nước!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many snails? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chú ốc sên nào?"
+          },
+          "object": "snail",
+          "count": 7,
+          "options": [
+            7,
+            6,
+            8
+          ],
+          "conclusion": {
+            "en": "Seven snails after the rain!",
+            "vi": "Bảy chú ốc sên sau cơn mưa!"
+          }
+        }
+      ]
+    }
+  ]
+}

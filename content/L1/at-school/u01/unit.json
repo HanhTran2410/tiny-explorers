@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-school-u01",
+  "level": 1,
+  "world": "at-school",
+  "title": {
+    "en": "At School",
+    "vi": "Ở trường"
+  },
+  "patterns": [
+    "I have a {thing}.",
+    "I {verb} with my {thing}.",
+    "What comes next?"
+  ],
+  "vocab": [
+    "school",
+    "bag",
+    "book",
+    "pencil",
+    "crayons",
+    "read",
+    "draw",
+    "sing"
+  ],
+  "sticker": "school",
+  "outro": {
+    "en": "I like my school! Bye-bye!",
+    "vi": "Tớ thích trường của tớ! Tạm biệt bé nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. I go to school.",
+            "vi": "Chào bạn! Tớ là Momo. Tớ đi học."
+          }
+        },
+        {
+          "pose": "school",
+          "text": {
+            "en": "This is my school. I like my school.",
+            "vi": "Đây là trường của tớ. Tớ thích trường của tớ."
+          }
+        },
+        {
+          "pose": "bag",
+          "text": {
+            "en": "I have a bag. My bag is blue.",
+            "vi": "Tớ có một cái cặp. Cặp của tớ màu xanh."
+          }
+        },
+        {
+          "pose": "book",
+          "text": {
+            "en": "I have a book. I read my book.",
+            "vi": "Tớ có một quyển sách. Tớ đọc sách."
+          }
+        },
+        {
+          "pose": "pencil",
+          "text": {
+            "en": "I have a pencil. I draw with my pencil.",
+            "vi": "Tớ có một cây bút chì. Tớ vẽ bằng bút chì."
+          }
+        },
+        {
+          "pose": "crayons",
+          "text": {
+            "en": "I have crayons. Red, blue and green.",
+            "vi": "Tớ có bút sáp màu. Đỏ, xanh dương và xanh lá."
+          }
+        },
+        {
+          "pose": "clap",
+          "text": {
+            "en": "I sing at school. La, la, la!",
+            "vi": "Tớ hát ở trường. La la la!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "vocab:school",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "I have a bag."
+          },
+          "options": [
+            "bag",
+            "book"
+          ],
+          "answerId": "bag"
+        },
+        {
+          "prompt": {
+            "en": "I have a pencil."
+          },
+          "options": [
+            "crayons",
+            "pencil"
+          ],
+          "answerId": "pencil"
+        },
+        {
+          "prompt": {
+            "en": "This is my school."
+          },
+          "options": [
+            "school",
+            "bag"
+          ],
+          "answerId": "school"
+        },
+        {
+          "prompt": {
+            "en": "I have crayons."
+          },
+          "options": [
+            "crayons",
+            "book"
+          ],
+          "answerId": "crayons"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I have a book.",
+          "vi": "Tớ có một quyển sách."
+        },
+        {
+          "en": "I have a book. I read my book.",
+          "vi": "Tớ có một quyển sách. Tớ đọc sách."
+        },
+        {
+          "en": "I have a pencil.",
+          "vi": "Tớ có một cây bút chì."
+        },
+        {
+          "en": "I have a pencil. I draw with my pencil.",
+          "vi": "Tớ có một cây bút chì. Tớ vẽ bằng bút chì."
+        }
+      ]
+    },
+    {
+      "id": "need",
+      "type": "listen_pick",
+      "skill": "logic:what-for",
+      "instruction": {
+        "en": "What does Momo need? Think and tap.",
+        "vi": "Momo cần gì nhỉ? Bé nghĩ rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "I want to read. What do I need?"
+          },
+          "options": [
+            "pencil",
+            "book"
+          ],
+          "answerId": "book",
+          "conclusion": {
+            "en": "I want to read. I need my book.",
+            "vi": "Tớ muốn đọc. Tớ cần quyển sách."
+          }
+        },
+        {
+          "prompt": {
+            "en": "I want to draw. What do I need?"
+          },
+          "options": [
+            "crayons",
+            "bag"
+          ],
+          "answerId": "crayons",
+          "conclusion": {
+            "en": "I want to draw. I need my crayons.",
+            "vi": "Tớ muốn vẽ. Tớ cần bút sáp màu."
+          }
+        },
+        {
+          "prompt": {
+            "en": "I go to school. What do I need?"
+          },
+          "options": [
+            "bag",
+            "umbrella"
+          ],
+          "answerId": "bag",
+          "conclusion": {
+            "en": "I go to school. I need my bag.",
+            "vi": "Tớ đi học. Tớ cần cái cặp."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-3",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many pencils? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy cây bút chì nào?"
+          },
+          "object": "pencil",
+          "count": 3,
+          "options": [
+            1,
+            3,
+            2
+          ],
+          "conclusion": {
+            "en": "Three pencils! I draw with my pencils.",
+            "vi": "Ba cây bút chì! Tớ vẽ bằng bút chì."
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many books? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quyển sách nào?"
+          },
+          "object": "book",
+          "count": 2,
+          "options": [
+            2,
+            1,
+            3
+          ],
+          "conclusion": {
+            "en": "Two books. I read my books.",
+            "vi": "Hai quyển sách. Tớ đọc sách."
+          }
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "type": "pattern",
+      "skill": "math:pattern",
+      "instruction": {
+        "en": "What comes next? Find it and put it in the box.",
+        "vi": "Tiếp theo là hình gì? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r2",
+              "shape": "circle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "r3",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r4",
+              "shape": "circle",
+              "color": "#4f9be8"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#f5c02e"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Red, blue, red, blue, red!",
+            "vi": "Đỏ, xanh, đỏ, xanh, đỏ!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r2",
+              "shape": "heart",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "r3",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r4",
+              "shape": "heart",
+              "color": "#ff6f91"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "heart",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "c",
+              "shape": "star",
+              "color": "#f5c02e"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "Star, heart, star, heart, star!",
+            "vi": "Ngôi sao, trái tim, ngôi sao, trái tim, ngôi sao!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:odd-one-out",
+      "instruction": {
+        "en": "Which one is not a square?",
+        "vi": "Hình nào không phải hình vuông?"
+      },
+      "items": [
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "square",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "b",
+              "shape": "triangle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "c",
+              "shape": "square",
+              "color": "#5cbf6e"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "A triangle. It is not a square.",
+            "vi": "Hình tam giác. Không phải hình vuông."
+          }
+        },
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "square",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "b",
+              "shape": "square",
+              "color": "#e8564a"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#4f9be8"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "A circle. It is not a square.",
+            "vi": "Hình tròn. Không phải hình vuông."
+          }
+        }
+      ]
+    }
+  ]
+}

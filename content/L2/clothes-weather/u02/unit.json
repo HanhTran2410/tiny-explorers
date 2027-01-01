@@ -1,0 +1,523 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-weather-u02",
+  "level": 2,
+  "world": "clothes-weather",
+  "title": {
+    "en": "Getting Dressed",
+    "vi": "Tự mặc quần áo"
+  },
+  "patterns": [
+    "First, I put on my {clothes}.",
+    "Then I put on my {clothes}.",
+    "I put on my socks, and then I put on my shoes."
+  ],
+  "vocab": [
+    "first",
+    "next",
+    "then",
+    "last",
+    "put on",
+    "shirt",
+    "pants",
+    "socks",
+    "shoes",
+    "ready"
+  ],
+  "sticker": "dressed",
+  "outro": {
+    "en": "I can get dressed all by myself! Bye-bye!",
+    "vi": "Tớ tự mặc quần áo được rồi! Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Good morning! I am Momo. It is time to get dressed.",
+            "vi": "Chào buổi sáng! Tớ là Momo. Đến giờ mặc quần áo rồi."
+          }
+        },
+        {
+          "pose": "put-shirt",
+          "text": {
+            "en": "What do you put on first, Momo? First, I put on my green shirt.",
+            "vi": "Momo mặc gì trước nào? Đầu tiên, tớ mặc áo màu xanh lá."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you put on first, Momo?",
+                "vi": "Momo mặc gì trước nào?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "First, I put on my green shirt.",
+                "vi": "Đầu tiên, tớ mặc áo màu xanh lá."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "put-pants",
+          "text": {
+            "en": "What do you put on next? Next, I put on my blue pants.",
+            "vi": "Tiếp theo Momo mặc gì? Tiếp theo, tớ mặc quần màu xanh dương."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you put on next?",
+                "vi": "Tiếp theo Momo mặc gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Next, I put on my blue pants.",
+                "vi": "Tiếp theo, tớ mặc quần màu xanh dương."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "put-socks",
+          "text": {
+            "en": "Can you put on your shoes now? Not yet! I put on my socks, and then I put on my shoes.",
+            "vi": "Giờ Momo đi giày được chưa? Chưa đâu! Tớ đi tất trước, rồi mới đi giày."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Can you put on your shoes now?",
+                "vi": "Giờ Momo đi giày được chưa?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Not yet! I put on my socks, and then I put on my shoes.",
+                "vi": "Chưa đâu! Tớ đi tất trước, rồi mới đi giày."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "put-shoes",
+          "text": {
+            "en": "What do you put on last? Last, I put on my red shoes. I am ready!",
+            "vi": "Cuối cùng Momo đi gì? Cuối cùng, tớ đi đôi giày đỏ. Tớ sẵn sàng rồi!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you put on last?",
+                "vi": "Cuối cùng Momo đi gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Last, I put on my red shoes. I am ready!",
+                "vi": "Cuối cùng, tớ đi đôi giày đỏ. Tớ sẵn sàng rồi!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "Shirt, pants, socks and shoes. I can do it all by myself!",
+            "vi": "Áo, quần, tất và giày. Tớ tự làm được hết!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:dressed",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What do you put on first? First, I put on my shirt."
+          },
+          "options": [
+            "put-shirt",
+            "put-shoes"
+          ],
+          "answerId": "put-shirt",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you put on first?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "First, I put on my shirt."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you put on next? Next, I put on my pants."
+          },
+          "options": [
+            "put-socks",
+            "put-pants"
+          ],
+          "answerId": "put-pants",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you put on next?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Next, I put on my pants."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you put on last? Last, I put on my shoes."
+          },
+          "options": [
+            "put-shoes",
+            "put-pants"
+          ],
+          "answerId": "put-shoes",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you put on last?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Last, I put on my shoes."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you put on before your shoes? I put on my socks before my shoes."
+          },
+          "options": [
+            "put-shirt",
+            "put-socks"
+          ],
+          "answerId": "put-socks",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you put on before your shoes?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I put on my socks before my shoes."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "logic:dress-order",
+      "instruction": {
+        "en": "What comes first? Tap the pictures in order.",
+        "vi": "Cái gì làm trước? Bé chạm các tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "shirt",
+              "pic": "put-shirt"
+            },
+            {
+              "id": "p1",
+              "text": "pants",
+              "pic": "put-pants"
+            },
+            {
+              "id": "p2",
+              "text": "shoes",
+              "pic": "put-shoes"
+            }
+          ],
+          "sentence": {
+            "en": "First my shirt, next my pants, and last my shoes.",
+            "vi": "Đầu tiên là áo, tiếp theo là quần, cuối cùng là giày."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "socks",
+              "pic": "put-socks"
+            },
+            {
+              "id": "p1",
+              "text": "shoes",
+              "pic": "put-shoes"
+            }
+          ],
+          "sentence": {
+            "en": "I put on my socks, and then I put on my shoes.",
+            "vi": "Tớ đi tất, rồi tớ đi giày."
+          }
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-clothes",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "shirt"
+            },
+            {
+              "id": "r2",
+              "icon": "pants"
+            },
+            {
+              "id": "r3",
+              "icon": "shirt"
+            },
+            {
+              "id": "r4",
+              "icon": "pants"
+            },
+            {
+              "id": "r5",
+              "icon": "shirt"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "shoe"
+            },
+            {
+              "id": "b",
+              "icon": "pants"
+            },
+            {
+              "id": "c",
+              "icon": "sock"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Shirt, pants, shirt, pants, shirt, pants!",
+            "vi": "Áo, quần, áo, quần, áo, quần!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "sock"
+            },
+            {
+              "id": "r2",
+              "icon": "sock"
+            },
+            {
+              "id": "r3",
+              "icon": "shoe"
+            },
+            {
+              "id": "r4",
+              "icon": "sock"
+            },
+            {
+              "id": "r5",
+              "icon": "shoe"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "sock"
+            },
+            {
+              "id": "b",
+              "icon": "shoe"
+            },
+            {
+              "id": "c",
+              "icon": "shirt"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Sock, sock, shoe! Sock, sock, shoe!",
+            "vi": "Tất, tất, giày! Tất, tất, giày!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "First,"
+            },
+            {
+              "id": "w1",
+              "text": "I put on"
+            },
+            {
+              "id": "w2",
+              "text": "my shirt.",
+              "icon": "shirt"
+            }
+          ],
+          "sentence": {
+            "en": "First, I put on my shirt.",
+            "vi": "Đầu tiên, tớ mặc áo."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I put on my socks,",
+              "icon": "sock"
+            },
+            {
+              "id": "w1",
+              "text": "and then I put on"
+            },
+            {
+              "id": "w2",
+              "text": "my shoes.",
+              "icon": "shoe"
+            }
+          ],
+          "sentence": {
+            "en": "I put on my socks, and then I put on my shoes.",
+            "vi": "Tớ đi tất, rồi tớ đi giày."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "First, I put on my shirt.",
+          "vi": "Đầu tiên, tớ mặc áo."
+        },
+        {
+          "en": "Next, I put on my pants.",
+          "vi": "Tiếp theo, tớ mặc quần."
+        },
+        {
+          "en": "I put on my socks, and then I put on my shoes.",
+          "vi": "Tớ đi tất, rồi tớ đi giày."
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many socks? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc tất nào?"
+          },
+          "object": "sock",
+          "count": 8,
+          "options": [
+            8,
+            7,
+            9
+          ],
+          "conclusion": {
+            "en": "Eight socks! That is four pairs of socks.",
+            "vi": "Tám chiếc tất! Đủ bốn đôi tất đấy."
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many shoes? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc giày nào?"
+          },
+          "object": "shoe",
+          "count": 10,
+          "options": [
+            9,
+            10,
+            6
+          ],
+          "conclusion": {
+            "en": "Ten shoes! That is five pairs of shoes.",
+            "vi": "Mười chiếc giày! Đủ năm đôi giày đấy."
+          }
+        }
+      ]
+    }
+  ]
+}

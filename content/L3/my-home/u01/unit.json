@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 1,
+  "id": "L3-home-u01",
+  "level": 3,
+  "world": "my-home",
+  "title": {
+    "en": "Left and Right",
+    "vi": "Bên trái và bên phải"
+  },
+  "patterns": [
+    "Where is your teddy bear?",
+    "My teddy bear is on the left, and my ball is on the right.",
+    "My teddy bear is under the blanket."
+  ],
+  "vocab": [
+    "left",
+    "right",
+    "on the left",
+    "on the right",
+    "shelf",
+    "teddy bear",
+    "ball",
+    "book",
+    "car",
+    "blanket",
+    "tidy"
+  ],
+  "sticker": "left-right",
+  "outro": {
+    "en": "My room is tidy. Everything is in the right place. Bye-bye!",
+    "vi": "Phòng tớ gọn gàng rồi. Mọi thứ đều đúng chỗ. Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Let's tidy my room! I put my toys on the shelf.",
+            "vi": "Mình cùng dọn phòng nhé! Tớ xếp đồ chơi lên kệ."
+          }
+        },
+        {
+          "pose": "lr-teddy-ball",
+          "text": {
+            "en": "Where is your teddy bear, Momo? My teddy bear is on the left, and my ball is on the right.",
+            "vi": "Gấu bông của Momo đâu? Gấu bông ở bên trái, còn quả bóng ở bên phải."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where is your teddy bear, Momo?",
+                "vi": "Gấu bông của Momo đâu?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "My teddy bear is on the left, and my ball is on the right.",
+                "vi": "Gấu bông ở bên trái, còn quả bóng ở bên phải."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "lr-car-book",
+          "text": {
+            "en": "Where is your green car? My green car is on the left, and my book is on the right.",
+            "vi": "Ô tô xanh của Momo đâu? Ô tô xanh ở bên trái, còn quyển sách ở bên phải."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where is your green car?",
+                "vi": "Ô tô xanh của Momo đâu?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "My green car is on the left, and my book is on the right.",
+                "vi": "Ô tô xanh ở bên trái, còn quyển sách ở bên phải."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "teddy-under-blanket",
+          "text": {
+            "en": "Oh no! Where is your teddy bear now? Look! My teddy bear is under the blanket.",
+            "vi": "Ôi! Giờ gấu bông của Momo đâu rồi? Nhìn kìa! Gấu bông nằm dưới chăn."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Oh no! Where is your teddy bear now?",
+                "vi": "Ôi! Giờ gấu bông của Momo đâu rồi?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Look! My teddy bear is under the blanket.",
+                "vi": "Nhìn kìa! Gấu bông nằm dưới chăn."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "lr-ball-teddy",
+          "text": {
+            "en": "What is on the left now? Now my ball is on the left, and my teddy is on the right.",
+            "vi": "Giờ bên trái là gì? Giờ quả bóng ở bên trái, còn gấu bông ở bên phải."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is on the left now?",
+                "vi": "Giờ bên trái là gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Now my ball is on the left, and my teddy is on the right.",
+                "vi": "Giờ quả bóng ở bên trái, còn gấu bông ở bên phải."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "lr-tidy",
+          "text": {
+            "en": "My room is clean and tidy. Hooray!",
+            "vi": "Phòng tớ sạch sẽ gọn gàng rồi. Hoan hô!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:left-right",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Where is your teddy bear? My teddy bear is on the left, and my ball is on the right."
+          },
+          "options": [
+            "lr-ball-teddy",
+            "lr-teddy-ball"
+          ],
+          "answerId": "lr-teddy-ball",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where is your teddy bear?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "My teddy bear is on the left, and my ball is on the right."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where is your book? My book is on the left, and my car is on the right."
+          },
+          "options": [
+            "lr-car-book",
+            "lr-book-car"
+          ],
+          "answerId": "lr-book-car",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where is your book?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "My book is on the left, and my car is on the right."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where is your ball? My ball is on the left, and my teddy is on the right."
+          },
+          "options": [
+            "lr-teddy-ball",
+            "lr-ball-teddy",
+            "lr-car-book"
+          ],
+          "answerId": "lr-ball-teddy",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where is your ball?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "My ball is on the left, and my teddy is on the right."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where is your car? My car is on the left, and my book is on the right."
+          },
+          "options": [
+            "lr-book-car",
+            "lr-teddy-ball",
+            "lr-car-book"
+          ],
+          "answerId": "lr-car-book",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where is your car?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "My car is on the left, and my book is on the right."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:left-right",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "My teddy bear"
+            },
+            {
+              "id": "w1",
+              "text": "is on"
+            },
+            {
+              "id": "w2",
+              "text": "the left."
+            }
+          ],
+          "sentence": {
+            "en": "My teddy bear is on the left.",
+            "vi": "Gấu bông ở bên trái."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "My ball"
+            },
+            {
+              "id": "w1",
+              "text": "is on"
+            },
+            {
+              "id": "w2",
+              "text": "the right."
+            }
+          ],
+          "sentence": {
+            "en": "My ball is on the right.",
+            "vi": "Quả bóng ở bên phải."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "My teddy bear"
+            },
+            {
+              "id": "w1",
+              "text": "is under"
+            },
+            {
+              "id": "w2",
+              "text": "the blanket."
+            }
+          ],
+          "sentence": {
+            "en": "My teddy bear is under the blanket.",
+            "vi": "Gấu bông nằm dưới chăn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "Where is your teddy bear?",
+          "vi": "Gấu bông của bạn đâu?"
+        },
+        {
+          "en": "My teddy bear is on the left.",
+          "vi": "Gấu bông ở bên trái."
+        },
+        {
+          "en": "My ball is on the right.",
+          "vi": "Quả bóng ở bên phải."
+        }
+      ]
+    },
+    {
+      "id": "maze",
+      "type": "maze",
+      "skill": "math:left-right",
+      "instruction": {
+        "en": "Help Momo find the teddy bear. Go left or right?",
+        "vi": "Bé giúp Momo tìm gấu bông nhé. Đi sang trái hay sang phải?"
+      },
+      "items": [
+        {
+          "grid": [
+            "S..#....",
+            "#.##.##.",
+            ".....#G."
+          ],
+          "goal": "teddy-under-blanket",
+          "conclusion": {
+            "en": "I found my teddy bear under the blanket!",
+            "vi": "Tớ tìm thấy gấu bông dưới chăn rồi!"
+          }
+        },
+        {
+          "grid": [
+            "S.#....G",
+            "#...#.#.",
+            "..#...#.",
+            "#...#..."
+          ],
+          "goal": "lr-tidy",
+          "conclusion": {
+            "en": "We are here! Now my toys are on the shelf.",
+            "vi": "Đến nơi rồi! Giờ đồ chơi đã lên kệ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "type": "count_tap",
+      "skill": "math:take-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "There are nine toys on the floor. Momo puts four in the box. Tap them, then count what is left.",
+            "vi": "Có chín đồ chơi trên sàn. Momo cất bốn cái vào hộp. Bé chạm vào chúng, rồi đếm xem còn mấy cái nào."
+          },
+          "object": "toy",
+          "count": 5,
+          "options": [
+            4,
+            5,
+            6
+          ],
+          "conclusion": {
+            "en": "Nine take away four is five.",
+            "vi": "Chín bớt bốn còn năm."
+          },
+          "minus": 4
+        },
+        {
+          "instruction": {
+            "en": "There are seven balls. Three roll away! Tap them, then count what is left.",
+            "vi": "Có bảy quả bóng. Ba quả lăn mất! Bé chạm vào chúng, rồi đếm xem còn mấy quả nào."
+          },
+          "object": "ball",
+          "count": 4,
+          "options": [
+            3,
+            4,
+            5
+          ],
+          "conclusion": {
+            "en": "Seven take away three is four.",
+            "vi": "Bảy bớt ba còn bốn."
+          },
+          "minus": 3
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-20",
+      "items": [
+        {
+          "instruction": {
+            "en": "So many books on the shelf! Tap and count.",
+            "vi": "Thật nhiều sách trên kệ! Bé chạm và đếm nhé."
+          },
+          "object": "book",
+          "count": 13,
+          "options": [
+            12,
+            13,
+            14
+          ],
+          "conclusion": {
+            "en": "Thirteen books!",
+            "vi": "Mười ba quyển sách!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many teddy bears? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chú gấu bông nào?"
+          },
+          "object": "teddy",
+          "count": 11,
+          "options": [
+            10,
+            11,
+            12
+          ],
+          "conclusion": {
+            "en": "Eleven teddy bears!",
+            "vi": "Mười một chú gấu bông!"
+          }
+        }
+      ]
+    }
+  ]
+}

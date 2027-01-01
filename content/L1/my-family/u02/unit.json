@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-family-u02",
+  "level": 1,
+  "world": "my-family",
+  "title": {
+    "en": "Good Morning, Grandma!",
+    "vi": "Cháu chào bà ạ!"
+  },
+  "patterns": [
+    "Good morning, {person}.",
+    "Thank you, {person}.",
+    "Good night, {person}."
+  ],
+  "vocab": [
+    "good morning",
+    "good night",
+    "hello",
+    "thank you",
+    "grandma",
+    "grandpa",
+    "mom",
+    "dad"
+  ],
+  "sticker": "good-morning",
+  "outro": {
+    "en": "Good night, everyone. I love my family!",
+    "vi": "Chúc cả nhà ngủ ngon. Tớ yêu gia đình tớ!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Good morning! I am Momo. The sun is up!",
+            "vi": "Chào buổi sáng! Tớ là Momo. Mặt trời lên rồi!"
+          }
+        },
+        {
+          "pose": "grandma",
+          "text": {
+            "en": "Good morning, Grandma!",
+            "vi": "Cháu chào bà buổi sáng ạ!"
+          }
+        },
+        {
+          "pose": "grandpa",
+          "text": {
+            "en": "Hello, Grandpa!",
+            "vi": "Cháu chào ông ạ!"
+          }
+        },
+        {
+          "pose": "dad",
+          "text": {
+            "en": "Here is my breakfast. Thank you, Dad!",
+            "vi": "Bữa sáng của tớ đây. Con cảm ơn bố ạ!"
+          }
+        },
+        {
+          "pose": "mom",
+          "text": {
+            "en": "It is night. Good night, Mom!",
+            "vi": "Tối rồi. Con chúc mẹ ngủ ngon ạ!"
+          }
+        },
+        {
+          "pose": "sleepy",
+          "text": {
+            "en": "Good night! Sleep tight.",
+            "vi": "Chúc ngủ ngon! Ngủ thật say nhé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "vocab:family",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Good morning, Grandma!"
+          },
+          "options": [
+            "dad",
+            "grandma"
+          ],
+          "answerId": "grandma"
+        },
+        {
+          "prompt": {
+            "en": "Thank you, Dad!"
+          },
+          "options": [
+            "dad",
+            "baby"
+          ],
+          "answerId": "dad"
+        },
+        {
+          "prompt": {
+            "en": "Hello, Grandpa!"
+          },
+          "options": [
+            "grandpa",
+            "mom"
+          ],
+          "answerId": "grandpa"
+        },
+        {
+          "prompt": {
+            "en": "Good night, Mom!"
+          },
+          "options": [
+            "grandma",
+            "mom"
+          ],
+          "answerId": "mom"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "Good morning, Grandma!",
+          "vi": "Cháu chào bà buổi sáng ạ!"
+        },
+        {
+          "en": "Thank you, Dad!",
+          "vi": "Con cảm ơn bố ạ!"
+        },
+        {
+          "en": "Good night, Mom!",
+          "vi": "Con chúc mẹ ngủ ngon ạ!"
+        }
+      ]
+    },
+    {
+      "id": "when",
+      "type": "listen_pick",
+      "skill": "logic:greetings",
+      "instruction": {
+        "en": "When do we say it? Listen and tap.",
+        "vi": "Mình nói câu này lúc nào nhỉ? Bé nghe rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Good morning! The sun is up."
+          },
+          "options": [
+            "sleepy",
+            "sunny"
+          ],
+          "answerId": "sunny",
+          "conclusion": {
+            "en": "The sun is up. Good morning!",
+            "vi": "Mặt trời lên rồi. Chào buổi sáng!"
+          }
+        },
+        {
+          "prompt": {
+            "en": "Good night! I go to bed."
+          },
+          "options": [
+            "sleepy",
+            "jump"
+          ],
+          "answerId": "sleepy",
+          "conclusion": {
+            "en": "I go to bed. Good night!",
+            "vi": "Tớ đi ngủ. Chúc ngủ ngon!"
+          }
+        },
+        {
+          "prompt": {
+            "en": "Thank you for the gift!"
+          },
+          "options": [
+            "gift",
+            "sleepy"
+          ],
+          "answerId": "gift",
+          "conclusion": {
+            "en": "A gift for me! Thank you!",
+            "vi": "Quà cho tớ! Cảm ơn ạ!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-5",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many people? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy người nào?"
+          },
+          "object": "family",
+          "count": 4,
+          "options": [
+            4,
+            3,
+            5
+          ],
+          "conclusion": {
+            "en": "Four people. I love my family!",
+            "vi": "Bốn người. Tớ yêu gia đình tớ!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many hearts? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy trái tim nào?"
+          },
+          "object": "heart",
+          "count": 5,
+          "options": [
+            3,
+            5,
+            4
+          ],
+          "conclusion": {
+            "en": "Five hearts for my family!",
+            "vi": "Năm trái tim cho cả nhà!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "type": "pattern",
+      "skill": "math:pattern",
+      "instruction": {
+        "en": "What comes next? Find it and put it in the box.",
+        "vi": "Tiếp theo là hình gì? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "heart",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "r2",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r3",
+              "shape": "heart",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "r4",
+              "shape": "star",
+              "color": "#f5c02e"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "heart",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#4f9be8"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Heart, star, heart, star, heart!",
+            "vi": "Tim, sao, tim, sao, tim!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r2",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r3",
+              "shape": "square",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "r4",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r5",
+              "shape": "circle",
+              "color": "#e8564a"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "square",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "c",
+              "shape": "star",
+              "color": "#f5c02e"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Circle, circle, square! Circle, circle, square!",
+            "vi": "Tròn, tròn, vuông! Tròn, tròn, vuông!"
+          }
+        }
+      ]
+    }
+  ]
+}

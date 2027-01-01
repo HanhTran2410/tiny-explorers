@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-animals-u01",
+  "level": 2,
+  "world": "animals",
+  "title": {
+    "en": "I Have Two Cats",
+    "vi": "Tớ có hai con mèo"
+  },
+  "patterns": [
+    "I have {number} {noun}s.",
+    "How many {noun}s? {number} {noun}s.",
+    "one {noun} / two {noun}s"
+  ],
+  "vocab": [
+    "dog",
+    "dogs",
+    "cat",
+    "cats",
+    "duck",
+    "ducks",
+    "bird",
+    "birds",
+    "one",
+    "two",
+    "three",
+    "four",
+    "five",
+    "have"
+  ],
+  "sticker": "pets",
+  "outro": {
+    "en": "I have one dog, two cats and three birds. Bye-bye!",
+    "vi": "Tớ có một con chó, hai con mèo và ba con chim. Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Come and see my pets!",
+            "vi": "Chào bạn! Tớ là Momo. Đến xem các con vật của tớ nhé!"
+          }
+        },
+        {
+          "pose": "many-dog-1",
+          "text": {
+            "en": "I have one dog. One dog. Woof!",
+            "vi": "Tớ có một con chó. Một con chó. Gâu gâu!"
+          }
+        },
+        {
+          "pose": "many-cat-2",
+          "text": {
+            "en": "I have two cats. One cat, two cats!",
+            "vi": "Tớ có hai con mèo. Một con mèo, hai con mèo!"
+          }
+        },
+        {
+          "pose": "many-bird-3",
+          "text": {
+            "en": "I have three birds. Tweet, tweet!",
+            "vi": "Tớ có ba con chim. Líu lo, líu lo!"
+          }
+        },
+        {
+          "pose": "many-cat-2",
+          "text": {
+            "en": "How many cats do you have, Momo? I have two cats.",
+            "vi": "Momo có mấy con mèo? Tớ có hai con mèo."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How many cats do you have, Momo?",
+                "vi": "Momo có mấy con mèo?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I have two cats.",
+                "vi": "Tớ có hai con mèo."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "many-dog-1",
+          "text": {
+            "en": "How many dogs do you have? I have one dog.",
+            "vi": "Momo có mấy con chó? Tớ có một con chó."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How many dogs do you have?",
+                "vi": "Momo có mấy con chó?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I have one dog.",
+                "vi": "Tớ có một con chó."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "many-duck-5",
+          "text": {
+            "en": "Look! Five ducks in the pond. Quack, quack!",
+            "vi": "Nhìn kìa! Năm con vịt dưới ao. Cạp cạp!"
+          }
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "I love my pets!",
+            "vi": "Tớ rất yêu các con vật của tớ!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "grammar:plural",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "How many cats do you have? I have two cats."
+          },
+          "options": [
+            "many-cat-1",
+            "many-cat-2",
+            "many-dog-2"
+          ],
+          "answerId": "many-cat-2",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How many cats do you have?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I have two cats."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How many dogs do you have? I have one dog."
+          },
+          "options": [
+            "many-dog-3",
+            "many-cat-1",
+            "many-dog-1"
+          ],
+          "answerId": "many-dog-1",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How many dogs do you have?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I have one dog."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How many birds do you have? I have three birds."
+          },
+          "options": [
+            "many-bird-3",
+            "many-bird-2",
+            "many-duck-3"
+          ],
+          "answerId": "many-bird-3",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How many birds do you have?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I have three birds."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How many ducks do you have? I have four ducks."
+          },
+          "options": [
+            "many-bird-4",
+            "many-duck-4",
+            "many-duck-2"
+          ],
+          "answerId": "many-duck-4",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How many ducks do you have?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I have four ducks."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I"
+            },
+            {
+              "id": "w1",
+              "text": "have"
+            },
+            {
+              "id": "w2",
+              "text": "two"
+            },
+            {
+              "id": "w3",
+              "text": "cats."
+            }
+          ],
+          "sentence": {
+            "en": "I have two cats.",
+            "vi": "Tớ có hai con mèo."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I"
+            },
+            {
+              "id": "w1",
+              "text": "have"
+            },
+            {
+              "id": "w2",
+              "text": "one"
+            },
+            {
+              "id": "w3",
+              "text": "dog."
+            }
+          ],
+          "sentence": {
+            "en": "I have one dog.",
+            "vi": "Tớ có một con chó."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I"
+            },
+            {
+              "id": "w1",
+              "text": "have"
+            },
+            {
+              "id": "w2",
+              "text": "three"
+            },
+            {
+              "id": "w3",
+              "text": "birds."
+            }
+          ],
+          "sentence": {
+            "en": "I have three birds.",
+            "vi": "Tớ có ba con chim."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "One cat. Two cats.",
+          "vi": "Một con mèo. Hai con mèo."
+        },
+        {
+          "en": "I have two cats.",
+          "vi": "Tớ có hai con mèo."
+        },
+        {
+          "en": "How many cats? I have two cats.",
+          "vi": "Có mấy con mèo? Tớ có hai con mèo."
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "type": "listen_pick",
+      "skill": "math:more",
+      "instruction": {
+        "en": "Which one has more? Listen and tap.",
+        "vi": "Tranh nào nhiều hơn? Bé nghe rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "This one has more cats."
+          },
+          "options": [
+            "many-cat-2",
+            "many-cat-4"
+          ],
+          "answerId": "many-cat-4",
+          "conclusion": {
+            "en": "Four cats. Four is more than two.",
+            "vi": "Bốn con mèo. Bốn nhiều hơn hai."
+          }
+        },
+        {
+          "prompt": {
+            "en": "This one has fewer birds."
+          },
+          "options": [
+            "many-bird-5",
+            "many-bird-1"
+          ],
+          "answerId": "many-bird-1",
+          "conclusion": {
+            "en": "One bird. One is fewer than five.",
+            "vi": "Một con chim. Một ít hơn năm."
+          }
+        },
+        {
+          "prompt": {
+            "en": "This one has more ducks."
+          },
+          "options": [
+            "many-duck-5",
+            "many-duck-3"
+          ],
+          "answerId": "many-duck-5",
+          "conclusion": {
+            "en": "Five ducks. Five is more than three.",
+            "vi": "Năm con vịt. Năm nhiều hơn ba."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many cats? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con mèo nào?"
+          },
+          "object": "cat",
+          "count": 7,
+          "options": [
+            6,
+            7,
+            8
+          ],
+          "conclusion": {
+            "en": "Seven cats!",
+            "vi": "Bảy con mèo!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many birds? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con chim nào?"
+          },
+          "object": "bird",
+          "count": 10,
+          "options": [
+            10,
+            9,
+            8
+          ],
+          "conclusion": {
+            "en": "Ten birds! One, two, three, four, five, six, seven, eight, nine, ten.",
+            "vi": "Mười con chim! Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười."
+          }
+        }
+      ]
+    }
+  ]
+}

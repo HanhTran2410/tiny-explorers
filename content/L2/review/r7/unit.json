@@ -1,0 +1,555 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-review-r7",
+  "level": 2,
+  "world": "review",
+  "title": {
+    "en": "Review Time 12",
+    "vi": "Ôn tập 12"
+  },
+  "patterns": [
+    "In the morning, I go to school.",
+    "Can I play with you?",
+    "First, there is a tiny egg on the leaf.",
+    "What do you want to be when you grow up?",
+    "How old are you? I am four years old."
+  ],
+  "vocab": [
+    "after",
+    "afternoon",
+    "because",
+    "birthday",
+    "blow out",
+    "butterfly",
+    "cake",
+    "candle",
+    "caterpillar",
+    "chef",
+    "cocoon",
+    "cook",
+    "doctor",
+    "eat",
+    "egg",
+    "farmer"
+  ],
+  "sticker": "review-2-7",
+  "outro": {
+    "en": "Great job! You remember everything. Bye-bye!",
+    "vi": "Giỏi quá! Bạn nhớ hết rồi. Tạm biệt nhé!"
+  },
+  "review": [
+    "L2-school-u03",
+    "L2-play-u03",
+    "L2-garden-u03",
+    "L2-jobs-u03",
+    "L2-party-u03"
+  ],
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Let's remember! We learned five lessons. Can you say them with me?",
+            "vi": "Mình cùng ôn lại nhé! Bọn mình đã học năm bài. Bạn nói cùng tớ nhé!"
+          }
+        },
+        {
+          "pose": "school",
+          "text": {
+            "en": "Where are you going, Momo? In the morning, I go to school. I say hello to my teacher.",
+            "vi": "Momo đi đâu thế? Buổi sáng, tớ đi học. Tớ chào cô giáo."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where are you going, Momo?",
+                "vi": "Momo đi đâu thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In the morning, I go to school. I say hello to my teacher.",
+                "vi": "Buổi sáng, tớ đi học. Tớ chào cô giáo."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "ask-play",
+          "text": {
+            "en": "Can I play with you, Momo? Yes, of course! Let's play together.",
+            "vi": "Tớ chơi cùng Momo được không? Được chứ! Mình cùng chơi nào."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Can I play with you, Momo?",
+                "vi": "Tớ chơi cùng Momo được không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, of course! Let's play together.",
+                "vi": "Được chứ! Mình cùng chơi nào."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "bug-eggs",
+          "text": {
+            "en": "What is on the leaf? First, there are tiny eggs on the leaf.",
+            "vi": "Trên chiếc lá có gì thế? Đầu tiên, có những quả trứng nhỏ xíu trên lá."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is on the leaf?",
+                "vi": "Trên chiếc lá có gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "First, there are tiny eggs on the leaf.",
+                "vi": "Đầu tiên, có những quả trứng nhỏ xíu trên lá."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "farmer",
+          "text": {
+            "en": "What do you want to be when you grow up? I want to be a farmer because I want to grow carrots.",
+            "vi": "Khi lớn lên, Momo muốn làm nghề gì? Tớ muốn làm nông dân vì tớ muốn trồng cà rốt."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you want to be when you grow up?",
+                "vi": "Khi lớn lên, Momo muốn làm nghề gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I want to be a farmer because I want to grow carrots.",
+                "vi": "Tớ muốn làm nông dân vì tớ muốn trồng cà rốt."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "birthday-four",
+          "text": {
+            "en": "Happy birthday, Momo! How old are you? Thank you! I am four years old today.",
+            "vi": "Chúc mừng sinh nhật Momo! Momo mấy tuổi rồi? Cảm ơn cậu! Hôm nay tớ bốn tuổi."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Happy birthday, Momo! How old are you?",
+                "vi": "Chúc mừng sinh nhật Momo! Momo mấy tuổi rồi?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Thank you! I am four years old today.",
+                "vi": "Cảm ơn cậu! Hôm nay tớ bốn tuổi."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "clap",
+          "text": {
+            "en": "You remember so much! Now let us play.",
+            "vi": "Bạn nhớ nhiều quá! Giờ mình cùng chơi nhé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:review",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What do you do after lunch? After lunch, we take a nap."
+          },
+          "options": [
+            "class-sing",
+            "nap-time",
+            "go-home"
+          ],
+          "answerId": "nap-time",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do after lunch?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "After lunch, we take a nap."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Whose turn is it? It is my turn. Whee!"
+          },
+          "options": [
+            "wait-turn",
+            "my-turn",
+            "ask-play"
+          ],
+          "answerId": "my-turn",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Whose turn is it?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is my turn. Whee!"
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What is on the leaf? There are tiny eggs on the leaf."
+          },
+          "options": [
+            "caterpillar-eat",
+            "bug-eggs",
+            "cocoon-hang"
+          ],
+          "answerId": "bug-eggs",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is on the leaf?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "There are tiny eggs on the leaf."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you want to be when you grow up? I want to be a farmer because I want to grow carrots."
+          },
+          "options": [
+            "chef",
+            "farmer",
+            "doctor"
+          ],
+          "answerId": "farmer",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you want to be when you grow up?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I want to be a farmer because I want to grow carrots."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How old are you? I am four years old."
+          },
+          "options": [
+            "make-wish",
+            "birthday-four",
+            "give-present"
+          ],
+          "answerId": "birthday-four",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How old are you?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am four years old."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "After lunch,"
+            },
+            {
+              "id": "w1",
+              "text": "we take"
+            },
+            {
+              "id": "w2",
+              "text": "a nap."
+            }
+          ],
+          "sentence": {
+            "en": "After lunch, we take a nap.",
+            "vi": "Ăn trưa xong, bọn tớ ngủ trưa."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "Can I"
+            },
+            {
+              "id": "w1",
+              "text": "play"
+            },
+            {
+              "id": "w2",
+              "text": "with you?"
+            }
+          ],
+          "sentence": {
+            "en": "Can I play with you?",
+            "vi": "Tớ chơi cùng cậu được không?"
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "The caterpillar"
+            },
+            {
+              "id": "w1",
+              "text": "eats"
+            },
+            {
+              "id": "w2",
+              "text": "and eats."
+            }
+          ],
+          "sentence": {
+            "en": "The caterpillar eats and eats.",
+            "vi": "Chú sâu non ăn và ăn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "In the morning, I go to school.",
+          "vi": "Buổi sáng, tớ đi học."
+        },
+        {
+          "en": "First, there is a tiny egg on the leaf.",
+          "vi": "Đầu tiên, có một quả trứng nhỏ xíu trên lá."
+        },
+        {
+          "en": "Happy birthday!",
+          "vi": "Chúc mừng sinh nhật!"
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-abc",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "balloon-red"
+            },
+            {
+              "id": "r2",
+              "icon": "balloon-blue"
+            },
+            {
+              "id": "r3",
+              "icon": "balloon-red"
+            },
+            {
+              "id": "r4",
+              "icon": "balloon-blue"
+            },
+            {
+              "id": "r5",
+              "icon": "balloon-blue"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "balloon-blue"
+            },
+            {
+              "id": "b",
+              "icon": "balloon-red"
+            },
+            {
+              "id": "c",
+              "icon": "present"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Red, blue, red, blue!",
+            "vi": "Đỏ, xanh, đỏ, xanh!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "balloon-red"
+            },
+            {
+              "id": "r2",
+              "icon": "balloon-blue"
+            },
+            {
+              "id": "r3",
+              "icon": "present"
+            },
+            {
+              "id": "r4",
+              "icon": "balloon-red"
+            },
+            {
+              "id": "r5",
+              "icon": "present"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "present"
+            },
+            {
+              "id": "b",
+              "icon": "balloon-red"
+            },
+            {
+              "id": "c",
+              "icon": "balloon-blue"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "Red balloon, blue balloon, present!",
+            "vi": "Bóng đỏ, bóng xanh, hộp quà!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many balls? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả bóng nào?"
+          },
+          "object": "ball",
+          "count": 8,
+          "options": [
+            8,
+            7,
+            9
+          ],
+          "conclusion": {
+            "en": "Eight balls! We share them.",
+            "vi": "Tám quả bóng! Bọn tớ chia nhau chơi."
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many balloons? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy quả bóng bay nào?"
+          },
+          "object": "balloon",
+          "count": 8,
+          "options": [
+            8,
+            9,
+            7
+          ],
+          "conclusion": {
+            "en": "Eight balloons for the party!",
+            "vi": "Tám quả bóng bay cho bữa tiệc!"
+          }
+        }
+      ]
+    }
+  ]
+}

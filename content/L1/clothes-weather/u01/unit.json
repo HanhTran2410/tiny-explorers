@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-weather-u01",
+  "level": 1,
+  "world": "clothes-weather",
+  "title": {
+    "en": "It Is Sunny",
+    "vi": "Trời nắng rồi"
+  },
+  "patterns": [
+    "It is {weather}.",
+    "I wear my {clothes}.",
+    "I have my {thing}."
+  ],
+  "vocab": [
+    "sunny",
+    "rainy",
+    "snowy",
+    "cold",
+    "hat",
+    "umbrella",
+    "boots",
+    "coat",
+    "wear"
+  ],
+  "sticker": "weather",
+  "outro": {
+    "en": "It is sunny. Let's play! Bye-bye!",
+    "vi": "Trời nắng rồi. Mình đi chơi thôi! Tạm biệt bé nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Look outside!",
+            "vi": "Chào bạn! Tớ là Momo. Nhìn ra ngoài kìa!"
+          }
+        },
+        {
+          "pose": "sunny",
+          "text": {
+            "en": "It is sunny. I wear my hat.",
+            "vi": "Trời nắng. Tớ đội mũ."
+          }
+        },
+        {
+          "pose": "rainy",
+          "text": {
+            "en": "It is rainy. I have my umbrella.",
+            "vi": "Trời mưa. Tớ cầm ô."
+          }
+        },
+        {
+          "pose": "boots",
+          "text": {
+            "en": "I wear my boots. Splash, splash!",
+            "vi": "Tớ đi ủng. Lội nước bì bõm!"
+          }
+        },
+        {
+          "pose": "snowy",
+          "text": {
+            "en": "It is snowy. It is cold.",
+            "vi": "Trời có tuyết. Lạnh quá!"
+          }
+        },
+        {
+          "pose": "coat",
+          "text": {
+            "en": "I wear my coat. I am warm.",
+            "vi": "Tớ mặc áo khoác. Tớ thấy ấm."
+          }
+        },
+        {
+          "pose": "jump",
+          "text": {
+            "en": "It is sunny again. Let's play!",
+            "vi": "Trời lại nắng rồi. Mình đi chơi thôi!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "vocab:weather",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "It is sunny. I wear my hat."
+          },
+          "options": [
+            "sunny",
+            "rainy"
+          ],
+          "answerId": "sunny"
+        },
+        {
+          "prompt": {
+            "en": "It is rainy. I have my umbrella."
+          },
+          "options": [
+            "snowy",
+            "rainy"
+          ],
+          "answerId": "rainy"
+        },
+        {
+          "prompt": {
+            "en": "It is snowy. It is cold."
+          },
+          "options": [
+            "snowy",
+            "sunny"
+          ],
+          "answerId": "snowy"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "It is sunny.",
+          "vi": "Trời nắng."
+        },
+        {
+          "en": "It is sunny. I wear my hat.",
+          "vi": "Trời nắng. Tớ đội mũ."
+        },
+        {
+          "en": "It is rainy.",
+          "vi": "Trời mưa."
+        },
+        {
+          "en": "It is rainy. I have my umbrella.",
+          "vi": "Trời mưa. Tớ cầm ô."
+        }
+      ]
+    },
+    {
+      "id": "clothes",
+      "type": "listen_pick",
+      "skill": "vocab:clothes",
+      "instruction": {
+        "en": "What does Momo wear? Listen and tap.",
+        "vi": "Momo mặc gì nhỉ? Bé nghe rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "I wear my hat."
+          },
+          "options": [
+            "hat",
+            "boots"
+          ],
+          "answerId": "hat"
+        },
+        {
+          "prompt": {
+            "en": "I wear my boots."
+          },
+          "options": [
+            "coat",
+            "boots"
+          ],
+          "answerId": "boots"
+        },
+        {
+          "prompt": {
+            "en": "I wear my coat."
+          },
+          "options": [
+            "coat",
+            "umbrella"
+          ],
+          "answerId": "coat"
+        },
+        {
+          "prompt": {
+            "en": "I have my umbrella."
+          },
+          "options": [
+            "hat",
+            "umbrella"
+          ],
+          "answerId": "umbrella"
+        }
+      ]
+    },
+    {
+      "id": "need",
+      "type": "listen_pick",
+      "skill": "logic:what-to-wear",
+      "instruction": {
+        "en": "What does Momo need? Think and tap.",
+        "vi": "Momo cần gì nhỉ? Bé nghĩ rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "It is rainy. What do I need?"
+          },
+          "options": [
+            "hat",
+            "umbrella"
+          ],
+          "answerId": "umbrella",
+          "conclusion": {
+            "en": "It is rainy. I need my umbrella.",
+            "vi": "Trời mưa. Tớ cần cái ô."
+          }
+        },
+        {
+          "prompt": {
+            "en": "It is snowy. What do I need?"
+          },
+          "options": [
+            "coat",
+            "hat"
+          ],
+          "answerId": "coat",
+          "conclusion": {
+            "en": "It is snowy. I need my coat.",
+            "vi": "Trời có tuyết. Tớ cần áo khoác."
+          }
+        },
+        {
+          "prompt": {
+            "en": "It is sunny. What do I need?"
+          },
+          "options": [
+            "boots",
+            "hat"
+          ],
+          "answerId": "hat",
+          "conclusion": {
+            "en": "It is sunny. I need my hat.",
+            "vi": "Trời nắng. Tớ cần cái mũ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-3",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many umbrellas? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy cái ô nào?"
+          },
+          "object": "umbrella",
+          "count": 3,
+          "options": [
+            3,
+            2,
+            1
+          ],
+          "conclusion": {
+            "en": "Three umbrellas! It is rainy.",
+            "vi": "Ba cái ô! Trời mưa rồi."
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many boots? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chiếc ủng nào?"
+          },
+          "object": "boot",
+          "count": 2,
+          "options": [
+            1,
+            3,
+            2
+          ],
+          "conclusion": {
+            "en": "Two boots. Splash, splash!",
+            "vi": "Hai chiếc ủng. Lội nước bì bõm!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:color-sort",
+      "instruction": {
+        "en": "Which one is not blue?",
+        "vi": "Hình nào không phải màu xanh dương?"
+      },
+      "items": [
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#4f9be8"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "This circle is yellow. It is not blue.",
+            "vi": "Hình tròn này màu vàng. Không phải màu xanh dương."
+          }
+        },
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "star",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "c",
+              "shape": "star",
+              "color": "#e8564a"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "This star is red. It is not blue.",
+            "vi": "Ngôi sao này màu đỏ. Không phải màu xanh dương."
+          }
+        }
+      ]
+    }
+  ]
+}

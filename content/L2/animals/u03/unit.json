@@ -1,0 +1,534 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-animals-u03",
+  "level": 2,
+  "world": "animals",
+  "title": {
+    "en": "A Fish Can Swim, but It Can't Fly",
+    "vi": "Cá bơi được, nhưng không bay được"
+  },
+  "patterns": [
+    "A {animal} can {verb}.",
+    "A {animal} can {verb}, but it can't {verb}."
+  ],
+  "vocab": [
+    "can",
+    "can't",
+    "but",
+    "fly",
+    "swim",
+    "run",
+    "walk",
+    "climb",
+    "bird",
+    "fish",
+    "dog",
+    "duck"
+  ],
+  "sticker": "can-fly",
+  "outro": {
+    "en": "I can't fly, but I can climb trees! Bye-bye!",
+    "vi": "Tớ không bay được, nhưng tớ trèo cây giỏi lắm! Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Animals can do many things. What can they do?",
+            "vi": "Chào bạn! Tớ là Momo. Con vật làm được nhiều thứ lắm. Chúng làm được gì nhỉ?"
+          }
+        },
+        {
+          "pose": "bird",
+          "text": {
+            "en": "I am a bird. What can I do? A bird can fly. You can fly high in the sky!",
+            "vi": "Tớ là chim. Tớ làm được gì nào? Chim bay được. Cậu bay cao trên trời!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "I am a bird. What can I do?",
+                "vi": "Tớ là chim. Tớ làm được gì nào?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A bird can fly. You can fly high in the sky!",
+                "vi": "Chim bay được. Cậu bay cao trên trời!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "fish",
+          "text": {
+            "en": "Can a fish fly? No! A fish can swim, but it can't fly.",
+            "vi": "Cá có bay được không? Không! Cá bơi được, nhưng không bay được."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Can a fish fly?",
+                "vi": "Cá có bay được không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "No! A fish can swim, but it can't fly.",
+                "vi": "Không! Cá bơi được, nhưng không bay được."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "dog",
+          "text": {
+            "en": "What can a dog do? A dog can run and jump, but it can't fly.",
+            "vi": "Chó làm được gì? Chó chạy và nhảy được, nhưng không bay được."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What can a dog do?",
+                "vi": "Chó làm được gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A dog can run and jump, but it can't fly.",
+                "vi": "Chó chạy và nhảy được, nhưng không bay được."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "duck",
+          "text": {
+            "en": "What can a duck do? A duck can swim, and it can fly, too!",
+            "vi": "Vịt làm được gì? Vịt bơi được, mà còn bay được nữa!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What can a duck do?",
+                "vi": "Vịt làm được gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A duck can swim, and it can fly, too!",
+                "vi": "Vịt bơi được, mà còn bay được nữa!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "I can't fly, but I can climb trees!",
+            "vi": "Tớ không bay được, nhưng tớ trèo cây giỏi lắm!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:can-cant",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Which one can fly? A bird can fly."
+          },
+          "options": [
+            "fish",
+            "bird",
+            "cow"
+          ],
+          "answerId": "bird",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Which one can fly?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A bird can fly."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Which one can't fly? A fish can't fly. It can swim."
+          },
+          "options": [
+            "bird",
+            "duck",
+            "fish"
+          ],
+          "answerId": "fish",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Which one can't fly?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A fish can't fly. It can swim."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Which one can swim and fly? A duck can swim and fly."
+          },
+          "options": [
+            "duck",
+            "dog"
+          ],
+          "answerId": "duck",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Which one can swim and fly?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A duck can swim and fly."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Which one can run and jump? A dog can run and jump."
+          },
+          "options": [
+            "fish",
+            "dog"
+          ],
+          "answerId": "dog",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Which one can run and jump?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A dog can run and jump."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "skill": "logic:can-fly",
+      "instruction": {
+        "en": "Can it fly? Put each animal in the right place.",
+        "vi": "Con này có bay được không? Bé đặt mỗi con vào đúng chỗ nhé!"
+      },
+      "groups": [
+        {
+          "id": "fly",
+          "icon": "sky",
+          "label": {
+            "en": "can fly",
+            "vi": "bay được"
+          }
+        },
+        {
+          "id": "nofly",
+          "icon": "land",
+          "label": {
+            "en": "can't fly",
+            "vi": "không bay được"
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "a1",
+          "icon": "bird",
+          "group": "fly"
+        },
+        {
+          "id": "a2",
+          "icon": "butterfly",
+          "group": "fly"
+        },
+        {
+          "id": "a3",
+          "icon": "bee",
+          "group": "fly"
+        },
+        {
+          "id": "b1",
+          "icon": "cow",
+          "group": "nofly"
+        },
+        {
+          "id": "b2",
+          "icon": "dog",
+          "group": "nofly"
+        },
+        {
+          "id": "b3",
+          "icon": "crab",
+          "group": "nofly"
+        }
+      ],
+      "conclusion": {
+        "en": "A bird, a butterfly and a bee can fly. A cow, a dog and a crab can't fly.",
+        "vi": "Chim, bướm và ong bay được. Bò, chó và cua không bay được."
+      }
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-missing",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "fish"
+            },
+            {
+              "id": "r2",
+              "icon": "bird"
+            },
+            {
+              "id": "r3",
+              "icon": "fish"
+            },
+            {
+              "id": "r4",
+              "icon": "bird"
+            },
+            {
+              "id": "r5",
+              "icon": "bird"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "bird"
+            },
+            {
+              "id": "b",
+              "icon": "fish"
+            },
+            {
+              "id": "c",
+              "icon": "cow"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Fish, bird, fish, bird! Swim, fly, swim, fly!",
+            "vi": "Cá, chim, cá, chim! Bơi, bay, bơi, bay!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "cow"
+            },
+            {
+              "id": "r2",
+              "icon": "cow"
+            },
+            {
+              "id": "r3",
+              "icon": "bee"
+            },
+            {
+              "id": "r4",
+              "icon": "cow"
+            },
+            {
+              "id": "r5",
+              "icon": "cow"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "cow"
+            },
+            {
+              "id": "b",
+              "icon": "dog"
+            },
+            {
+              "id": "c",
+              "icon": "bee"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "Cow, cow, bee! Cow, cow, bee!",
+            "vi": "Bò, bò, ong! Bò, bò, ong!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "A fish"
+            },
+            {
+              "id": "w1",
+              "text": "can swim,"
+            },
+            {
+              "id": "w2",
+              "text": "but it can't walk."
+            }
+          ],
+          "sentence": {
+            "en": "A fish can swim, but it can't walk.",
+            "vi": "Cá bơi được, nhưng không đi được."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "A bird"
+            },
+            {
+              "id": "w1",
+              "text": "can fly"
+            },
+            {
+              "id": "w2",
+              "text": "in the sky."
+            }
+          ],
+          "sentence": {
+            "en": "A bird can fly in the sky.",
+            "vi": "Chim bay được trên trời."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "A bird can fly.",
+          "vi": "Chim bay được."
+        },
+        {
+          "en": "A fish can swim, but it can't fly.",
+          "vi": "Cá bơi được, nhưng không bay được."
+        },
+        {
+          "en": "A duck can swim, and it can fly, too!",
+          "vi": "Vịt bơi được, mà còn bay được nữa!"
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many fish can swim? Tap and count.",
+            "vi": "Có mấy con cá đang bơi? Bé chạm và đếm nhé!"
+          },
+          "object": "fish",
+          "count": 10,
+          "options": [
+            10,
+            9,
+            8
+          ],
+          "conclusion": {
+            "en": "Ten fish! Swim, swim, swim!",
+            "vi": "Mười con cá! Bơi, bơi, bơi!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many birds can fly? Tap and count.",
+            "vi": "Có mấy con chim đang bay? Bé chạm và đếm nhé!"
+          },
+          "object": "bird",
+          "count": 8,
+          "options": [
+            7,
+            8,
+            9
+          ],
+          "conclusion": {
+            "en": "Eight birds! Fly, fly, fly!",
+            "vi": "Tám con chim! Bay, bay, bay!"
+          }
+        }
+      ]
+    }
+  ]
+}

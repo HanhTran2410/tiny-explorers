@@ -1,0 +1,528 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-garden-u03",
+  "level": 2,
+  "world": "nature-garden",
+  "title": {
+    "en": "From Caterpillar to Butterfly",
+    "vi": "Từ sâu non thành bướm"
+  },
+  "patterns": [
+    "First, there is a tiny egg on the leaf.",
+    "The caterpillar eats and eats.",
+    "Now it is a butterfly!"
+  ],
+  "vocab": [
+    "egg",
+    "tiny",
+    "caterpillar",
+    "eat",
+    "leaf",
+    "cocoon",
+    "sleep",
+    "butterfly",
+    "first",
+    "then",
+    "now"
+  ],
+  "sticker": "caterpillar",
+  "outro": {
+    "en": "A tiny egg can become a beautiful butterfly. Bye-bye!",
+    "vi": "Một quả trứng nhỏ xíu có thể thành chú bướm thật đẹp. Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Let us look at the leaves in the garden.",
+            "vi": "Chào bạn! Tớ là Momo. Mình cùng xem những chiếc lá trong vườn nhé."
+          }
+        },
+        {
+          "pose": "bug-eggs",
+          "text": {
+            "en": "What is on the leaf? First, there are tiny eggs on the leaf.",
+            "vi": "Trên chiếc lá có gì thế? Đầu tiên, có những quả trứng nhỏ xíu trên lá."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is on the leaf?",
+                "vi": "Trên chiếc lá có gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "First, there are tiny eggs on the leaf.",
+                "vi": "Đầu tiên, có những quả trứng nhỏ xíu trên lá."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "caterpillar-eat",
+          "text": {
+            "en": "Who comes out of the egg? A little caterpillar! It eats and eats, and it gets big.",
+            "vi": "Ai chui ra từ quả trứng thế? Một chú sâu non! Nó ăn và ăn, rồi lớn lên."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who comes out of the egg?",
+                "vi": "Ai chui ra từ quả trứng thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A little caterpillar! It eats and eats, and it gets big.",
+                "vi": "Một chú sâu non! Nó ăn và ăn, rồi lớn lên."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "cocoon-hang",
+          "text": {
+            "en": "Where is the caterpillar now? Then it makes a cocoon. It sleeps inside.",
+            "vi": "Giờ chú sâu ở đâu? Rồi nó làm một cái kén. Nó ngủ ở bên trong."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where is the caterpillar now?",
+                "vi": "Giờ chú sâu ở đâu?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Then it makes a cocoon. It sleeps inside.",
+                "vi": "Rồi nó làm một cái kén. Nó ngủ ở bên trong."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "butterfly-out",
+          "text": {
+            "en": "Look! What comes out of the cocoon? Now it is a beautiful butterfly! It can fly.",
+            "vi": "Nhìn kìa! Cái gì chui ra từ cái kén? Giờ nó là một chú bướm thật đẹp! Nó bay được rồi."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Look! What comes out of the cocoon?",
+                "vi": "Nhìn kìa! Cái gì chui ra từ cái kén?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Now it is a beautiful butterfly! It can fly.",
+                "vi": "Giờ nó là một chú bướm thật đẹp! Nó bay được rồi."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "Egg, caterpillar, cocoon, butterfly!",
+            "vi": "Trứng, sâu non, kén, bướm!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:life-cycle",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What is on the leaf? There are tiny eggs on the leaf."
+          },
+          "options": [
+            "caterpillar-eat",
+            "bug-eggs",
+            "cocoon-hang"
+          ],
+          "answerId": "bug-eggs",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is on the leaf?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "There are tiny eggs on the leaf."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What does the caterpillar do? It eats and eats."
+          },
+          "options": [
+            "caterpillar-eat",
+            "butterfly-out"
+          ],
+          "answerId": "caterpillar-eat",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What does the caterpillar do?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It eats and eats."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What comes out of the cocoon? A beautiful butterfly!"
+          },
+          "options": [
+            "cocoon-hang",
+            "butterfly-out"
+          ],
+          "answerId": "butterfly-out",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What comes out of the cocoon?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "A beautiful butterfly!"
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where does it sleep? It sleeps inside the cocoon."
+          },
+          "options": [
+            "bug-eggs",
+            "cocoon-hang",
+            "caterpillar-eat"
+          ],
+          "answerId": "cocoon-hang",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where does it sleep?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It sleeps inside the cocoon."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "logic:life-cycle",
+      "instruction": {
+        "en": "What happens first? Tap the pictures in order.",
+        "vi": "Chuyện gì xảy ra trước? Bé chạm các tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "egg",
+              "pic": "bug-eggs"
+            },
+            {
+              "id": "p1",
+              "text": "caterpillar",
+              "pic": "caterpillar-eat"
+            },
+            {
+              "id": "p2",
+              "text": "cocoon",
+              "pic": "cocoon-hang"
+            },
+            {
+              "id": "p3",
+              "text": "butterfly",
+              "pic": "butterfly-out"
+            }
+          ],
+          "sentence": {
+            "en": "Egg, caterpillar, cocoon, and then a butterfly!",
+            "vi": "Trứng, sâu non, kén, rồi thành bướm!"
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "caterpillar",
+              "pic": "caterpillar-eat"
+            },
+            {
+              "id": "p1",
+              "text": "butterfly",
+              "pic": "butterfly-out"
+            }
+          ],
+          "sentence": {
+            "en": "First a caterpillar, and now a butterfly.",
+            "vi": "Lúc đầu là sâu non, giờ là bướm."
+          }
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-abc",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "caterpillar"
+            },
+            {
+              "id": "r2",
+              "icon": "cocoon"
+            },
+            {
+              "id": "r3",
+              "icon": "butterfly"
+            },
+            {
+              "id": "r4",
+              "icon": "caterpillar"
+            },
+            {
+              "id": "r5",
+              "icon": "butterfly"
+            }
+          ],
+          "gap": 4,
+          "options": [
+            {
+              "id": "a",
+              "icon": "cocoon"
+            },
+            {
+              "id": "b",
+              "icon": "ladybug"
+            },
+            {
+              "id": "c",
+              "icon": "caterpillar"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Caterpillar, cocoon, butterfly!",
+            "vi": "Sâu non, kén, bướm!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "ladybug"
+            },
+            {
+              "id": "r2",
+              "icon": "ladybug"
+            },
+            {
+              "id": "r3",
+              "icon": "caterpillar"
+            },
+            {
+              "id": "r4",
+              "icon": "ladybug"
+            },
+            {
+              "id": "r5",
+              "icon": "ladybug"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "caterpillar"
+            },
+            {
+              "id": "b",
+              "icon": "ladybug"
+            },
+            {
+              "id": "c",
+              "icon": "butterfly"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Ladybug, ladybug, caterpillar!",
+            "vi": "Bọ rùa, bọ rùa, sâu non!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "The caterpillar"
+            },
+            {
+              "id": "w1",
+              "text": "eats"
+            },
+            {
+              "id": "w2",
+              "text": "and eats."
+            }
+          ],
+          "sentence": {
+            "en": "The caterpillar eats and eats.",
+            "vi": "Chú sâu non ăn và ăn."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "Now"
+            },
+            {
+              "id": "w1",
+              "text": "it is"
+            },
+            {
+              "id": "w2",
+              "text": "a butterfly!"
+            }
+          ],
+          "sentence": {
+            "en": "Now it is a butterfly!",
+            "vi": "Giờ nó là một chú bướm!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "First, there is a tiny egg on the leaf.",
+          "vi": "Đầu tiên, có một quả trứng nhỏ xíu trên lá."
+        },
+        {
+          "en": "The caterpillar eats and eats.",
+          "vi": "Chú sâu non ăn và ăn."
+        },
+        {
+          "en": "Now it is a beautiful butterfly!",
+          "vi": "Giờ nó là một chú bướm thật đẹp!"
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many caterpillars? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy chú sâu non nào?"
+          },
+          "object": "caterpillar",
+          "count": 7,
+          "options": [
+            7,
+            6,
+            8
+          ],
+          "conclusion": {
+            "en": "Seven hungry caterpillars!",
+            "vi": "Bảy chú sâu non đói bụng!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many ladybugs? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con bọ rùa nào?"
+          },
+          "object": "ladybug",
+          "count": 9,
+          "options": [
+            9,
+            8,
+            10
+          ],
+          "conclusion": {
+            "en": "Nine little ladybugs!",
+            "vi": "Chín chú bọ rùa nhỏ!"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-family-u01",
+  "level": 2,
+  "world": "my-family",
+  "title": {
+    "en": "What Is Dad Doing?",
+    "vi": "Bố đang làm gì?"
+  },
+  "patterns": [
+    "What is {person} doing?",
+    "He is {verb}ing. / She is {verb}ing."
+  ],
+  "vocab": [
+    "reading",
+    "cooking",
+    "singing",
+    "dancing",
+    "sleeping",
+    "he",
+    "she",
+    "doing"
+  ],
+  "sticker": "family-doing",
+  "outro": {
+    "en": "What is Momo doing? Momo is waving. Bye-bye!",
+    "vi": "Momo đang làm gì? Momo đang vẫy tay. Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "family",
+          "text": {
+            "en": "This is my family. Look! What are they doing?",
+            "vi": "Đây là gia đình tớ. Nhìn kìa! Mọi người đang làm gì nhỉ?"
+          }
+        },
+        {
+          "pose": "dad-reading",
+          "text": {
+            "en": "What is Dad doing? He is reading. Dad is reading a book.",
+            "vi": "Bố đang làm gì? Bố đang đọc. Bố đang đọc sách."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is Dad doing?",
+                "vi": "Bố đang làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "He is reading. Dad is reading a book.",
+                "vi": "Bố đang đọc. Bố đang đọc sách."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "mom-cooking",
+          "text": {
+            "en": "What is Mom doing? She is cooking. Yummy!",
+            "vi": "Mẹ đang làm gì? Mẹ đang nấu ăn. Ngon quá!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is Mom doing?",
+                "vi": "Mẹ đang làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "She is cooking. Yummy!",
+                "vi": "Mẹ đang nấu ăn. Ngon quá!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "grandpa-singing",
+          "text": {
+            "en": "What is Grandpa doing? He is singing. La, la, la!",
+            "vi": "Ông đang làm gì? Ông đang hát. La la la!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is Grandpa doing?",
+                "vi": "Ông đang làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "He is singing. La, la, la!",
+                "vi": "Ông đang hát. La la la!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "grandma-dancing",
+          "text": {
+            "en": "What is Grandma doing? She is dancing!",
+            "vi": "Bà đang làm gì? Bà đang nhảy múa!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is Grandma doing?",
+                "vi": "Bà đang làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "She is dancing!",
+                "vi": "Bà đang nhảy múa!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "baby-sleeping",
+          "text": {
+            "en": "What is the baby doing? Shh! The baby is sleeping.",
+            "vi": "Em bé đang làm gì? Suỵt! Em bé đang ngủ."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is the baby doing?",
+                "vi": "Em bé đang làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Shh! The baby is sleeping.",
+                "vi": "Suỵt! Em bé đang ngủ."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "I love my family!",
+            "vi": "Tớ yêu gia đình tớ!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:doing",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What is Mom doing? She is reading."
+          },
+          "options": [
+            "mom-reading",
+            "mom-cooking",
+            "dad-reading"
+          ],
+          "answerId": "mom-reading",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is Mom doing?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "She is reading."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What is Dad doing? He is cooking."
+          },
+          "options": [
+            "dad-singing",
+            "mom-cooking",
+            "dad-cooking"
+          ],
+          "answerId": "dad-cooking",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is Dad doing?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "He is cooking."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What is Grandpa doing? He is sleeping."
+          },
+          "options": [
+            "grandpa-sleeping",
+            "grandpa-dancing",
+            "baby-sleeping"
+          ],
+          "answerId": "grandpa-sleeping",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is Grandpa doing?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "He is sleeping."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What is Grandma doing? She is singing."
+          },
+          "options": [
+            "grandma-reading",
+            "grandpa-singing",
+            "grandma-singing"
+          ],
+          "answerId": "grandma-singing",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is Grandma doing?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "She is singing."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heshe",
+      "type": "listen_pick",
+      "skill": "grammar:he-she",
+      "instruction": {
+        "en": "He or she? Listen and tap.",
+        "vi": "Bạn trai hay bạn gái? Bé nghe rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "He is cooking."
+          },
+          "options": [
+            "mom-cooking",
+            "dad-cooking"
+          ],
+          "answerId": "dad-cooking",
+          "conclusion": {
+            "en": "He is cooking. Dad is cooking.",
+            "vi": "Bố đang nấu ăn."
+          }
+        },
+        {
+          "prompt": {
+            "en": "She is dancing."
+          },
+          "options": [
+            "grandma-dancing",
+            "grandpa-dancing"
+          ],
+          "answerId": "grandma-dancing",
+          "conclusion": {
+            "en": "She is dancing. Grandma is dancing.",
+            "vi": "Bà đang nhảy múa."
+          }
+        },
+        {
+          "prompt": {
+            "en": "He is reading."
+          },
+          "options": [
+            "grandpa-reading",
+            "grandma-reading"
+          ],
+          "answerId": "grandpa-reading",
+          "conclusion": {
+            "en": "He is reading. Grandpa is reading.",
+            "vi": "Ông đang đọc sách."
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "He"
+            },
+            {
+              "id": "w1",
+              "text": "is"
+            },
+            {
+              "id": "w2",
+              "text": "reading."
+            }
+          ],
+          "sentence": {
+            "en": "He is reading.",
+            "vi": "Bố đang đọc sách."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "She"
+            },
+            {
+              "id": "w1",
+              "text": "is"
+            },
+            {
+              "id": "w2",
+              "text": "cooking."
+            }
+          ],
+          "sentence": {
+            "en": "She is cooking.",
+            "vi": "Mẹ đang nấu ăn."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "The baby"
+            },
+            {
+              "id": "w1",
+              "text": "is"
+            },
+            {
+              "id": "w2",
+              "text": "sleeping."
+            }
+          ],
+          "sentence": {
+            "en": "The baby is sleeping.",
+            "vi": "Em bé đang ngủ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "What is Dad doing?",
+          "vi": "Bố đang làm gì?"
+        },
+        {
+          "en": "He is reading.",
+          "vi": "Bố đang đọc sách."
+        },
+        {
+          "en": "What is Mom doing? She is cooking.",
+          "vi": "Mẹ đang làm gì? Mẹ đang nấu ăn."
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "type": "pattern",
+      "skill": "math:pattern",
+      "instruction": {
+        "en": "What comes next? Find it and put it in the box.",
+        "vi": "Tiếp theo là hình gì? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r2",
+              "shape": "square",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "r3",
+              "shape": "triangle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "r4",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r5",
+              "shape": "square",
+              "color": "#4f9be8"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "triangle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "c",
+              "shape": "square",
+              "color": "#4f9be8"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Circle, square, triangle. Circle, square, triangle!",
+            "vi": "Tròn, vuông, tam giác. Tròn, vuông, tam giác!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r2",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r3",
+              "shape": "circle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "r4",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r5",
+              "shape": "heart",
+              "color": "#e8564a"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#4f9be8"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "Star, heart, circle. Star, heart, circle!",
+            "vi": "Sao, tim, tròn. Sao, tim, tròn!"
+          }
+        }
+      ]
+    }
+  ]
+}

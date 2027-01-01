@@ -1,0 +1,495 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-school-u02",
+  "level": 2,
+  "world": "at-school",
+  "title": {
+    "en": "Can I Have the Red Crayon?",
+    "vi": "Cho tớ mượn bút sáp đỏ nhé?"
+  },
+  "patterns": [
+    "Can I have the {color} crayon, please?",
+    "Yes, here you are.",
+    "Thank you! You are welcome."
+  ],
+  "vocab": [
+    "can I have",
+    "please",
+    "here you are",
+    "thank you",
+    "you are welcome",
+    "crayon",
+    "draw",
+    "picture",
+    "share"
+  ],
+  "sticker": "sharing",
+  "outro": {
+    "en": "Sharing is fun. Thank you, my friend! Bye-bye!",
+    "vi": "Chia sẻ thật vui. Cảm ơn bạn nhé! Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. I am at school today. Let's draw pictures with Pip!",
+            "vi": "Chào bạn! Tớ là Momo. Hôm nay tớ ở trường. Mình cùng Pip vẽ tranh nào!"
+          }
+        },
+        {
+          "pose": "give-crayon",
+          "text": {
+            "en": "Can I have the red crayon, please? Yes, here you are.",
+            "vi": "Cho tớ mượn bút sáp đỏ nhé? Ừ, của cậu đây."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Can I have the red crayon, please?",
+                "vi": "Cho tớ mượn bút sáp đỏ nhé?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, here you are.",
+                "vi": "Ừ, của cậu đây."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "say-thanks",
+          "text": {
+            "en": "Thank you, Momo! I am drawing a big red heart. You are welcome!",
+            "vi": "Cảm ơn Momo! Tớ vẽ một trái tim đỏ thật to. Không có gì đâu!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Thank you, Momo! I am drawing a big red heart.",
+                "vi": "Cảm ơn Momo! Tớ vẽ một trái tim đỏ thật to."
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "You are welcome!",
+                "vi": "Không có gì đâu!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "draw-sun",
+          "text": {
+            "en": "What are you drawing, Momo? I am drawing a big yellow sun with my yellow crayon.",
+            "vi": "Momo đang vẽ gì thế? Tớ đang vẽ ông mặt trời vàng thật to bằng bút sáp vàng."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What are you drawing, Momo?",
+                "vi": "Momo đang vẽ gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am drawing a big yellow sun with my yellow crayon.",
+                "vi": "Tớ đang vẽ ông mặt trời vàng thật to bằng bút sáp vàng."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "pictures-wall",
+          "text": {
+            "en": "I like your picture! Thank you! I like your picture too.",
+            "vi": "Tớ thích tranh của cậu! Cảm ơn cậu! Tớ cũng thích tranh của cậu."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "I like your picture!",
+                "vi": "Tớ thích tranh của cậu!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Thank you! I like your picture too.",
+                "vi": "Cảm ơn cậu! Tớ cũng thích tranh của cậu."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "We share our crayons. Sharing is fun!",
+            "vi": "Bọn tớ chia nhau bút sáp. Chia sẻ thật vui!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:please",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Can I have the red crayon, please? Yes, here you are."
+          },
+          "options": [
+            "give-crayon",
+            "draw-sun"
+          ],
+          "answerId": "give-crayon",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Can I have the red crayon, please?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes, here you are."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What are you drawing? I am drawing a big yellow sun."
+          },
+          "options": [
+            "pictures-wall",
+            "draw-sun"
+          ],
+          "answerId": "draw-sun",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What are you drawing?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am drawing a big yellow sun."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Thank you, Momo! You are welcome!"
+          },
+          "options": [
+            "say-thanks",
+            "draw-sun"
+          ],
+          "answerId": "say-thanks",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Thank you, Momo!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "You are welcome!"
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "I like your picture! Thank you! I like your picture too."
+          },
+          "options": [
+            "give-crayon",
+            "pictures-wall"
+          ],
+          "answerId": "pictures-wall",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "I like your picture!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Thank you! I like your picture too."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing",
+      "type": "pattern",
+      "skill": "math:pattern-abc",
+      "instruction": {
+        "en": "What is missing? Find it and put it in the box.",
+        "vi": "Còn thiếu gì nhỉ? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "crayon-red"
+            },
+            {
+              "id": "r2",
+              "icon": "crayon-yellow"
+            },
+            {
+              "id": "r3",
+              "icon": "crayon-blue"
+            },
+            {
+              "id": "r4",
+              "icon": "crayon-red"
+            },
+            {
+              "id": "r5",
+              "icon": "crayon-yellow"
+            }
+          ],
+          "gap": 5,
+          "options": [
+            {
+              "id": "a",
+              "icon": "crayon-red"
+            },
+            {
+              "id": "b",
+              "icon": "crayon-blue"
+            },
+            {
+              "id": "c",
+              "icon": "crayon-yellow"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Red, yellow, blue! Red, yellow, blue!",
+            "vi": "Đỏ, vàng, xanh! Đỏ, vàng, xanh!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "crayon-blue"
+            },
+            {
+              "id": "r2",
+              "icon": "crayon-red"
+            },
+            {
+              "id": "r3",
+              "icon": "crayon-blue"
+            },
+            {
+              "id": "r4",
+              "icon": "crayon-red"
+            },
+            {
+              "id": "r5",
+              "icon": "crayon-yellow"
+            }
+          ],
+          "gap": 2,
+          "options": [
+            {
+              "id": "a",
+              "icon": "crayon-yellow"
+            },
+            {
+              "id": "b",
+              "icon": "crayon-blue"
+            },
+            {
+              "id": "c",
+              "icon": "crayon-red"
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "Blue, red, yellow! Blue, red, yellow!",
+            "vi": "Xanh, đỏ, vàng! Xanh, đỏ, vàng!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "Can I have"
+            },
+            {
+              "id": "w1",
+              "text": "the red crayon,",
+              "icon": "crayon-red"
+            },
+            {
+              "id": "w2",
+              "text": "please?"
+            }
+          ],
+          "sentence": {
+            "en": "Can I have the red crayon, please?",
+            "vi": "Cho tớ mượn bút sáp đỏ nhé?"
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "Yes,"
+            },
+            {
+              "id": "w1",
+              "text": "here"
+            },
+            {
+              "id": "w2",
+              "text": "you are."
+            }
+          ],
+          "sentence": {
+            "en": "Yes, here you are.",
+            "vi": "Ừ, của cậu đây."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "Can I have the red crayon, please?",
+          "vi": "Cho tớ mượn bút sáp đỏ nhé?"
+        },
+        {
+          "en": "Yes, here you are.",
+          "vi": "Ừ, của cậu đây."
+        },
+        {
+          "en": "Thank you! You are welcome!",
+          "vi": "Cảm ơn! Không có gì!"
+        }
+      ]
+    },
+    {
+      "id": "puzzle",
+      "type": "puzzle",
+      "skill": "math:puzzle",
+      "instruction": {
+        "en": "Put the picture back together.",
+        "vi": "Bé ghép lại bức tranh nhé!"
+      },
+      "items": [
+        {
+          "pic": "draw-sun",
+          "pieces": 3,
+          "conclusion": {
+            "en": "I am drawing a big yellow sun.",
+            "vi": "Tớ đang vẽ ông mặt trời vàng thật to."
+          }
+        },
+        {
+          "pic": "pictures-wall",
+          "pieces": 4,
+          "conclusion": {
+            "en": "I like your picture!",
+            "vi": "Tớ thích tranh của cậu!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many crayons? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy cây bút sáp nào?"
+          },
+          "object": "crayon",
+          "count": 9,
+          "options": [
+            9,
+            8,
+            10
+          ],
+          "conclusion": {
+            "en": "Nine crayons! Let us share them.",
+            "vi": "Chín cây bút sáp! Mình chia nhau dùng nhé."
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many crayons now? Tap and count.",
+            "vi": "Giờ có mấy cây bút sáp? Bé chạm và đếm nhé!"
+          },
+          "object": "crayon",
+          "count": 6,
+          "options": [
+            5,
+            6,
+            7
+          ],
+          "conclusion": {
+            "en": "Six crayons: three for Momo and three for Pip!",
+            "vi": "Sáu cây bút sáp: ba cây cho Momo, ba cây cho Pip!"
+          }
+        }
+      ]
+    }
+  ]
+}

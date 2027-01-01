@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "id": "L3-review-r3",
+  "level": 3,
+  "world": "review",
+  "title": {
+    "en": "Review Time 15",
+    "vi": "Ôn tập 15"
+  },
+  "patterns": [
+    "What did you do yesterday?",
+    "What did you do at Tết?"
+  ],
+  "vocab": [
+    "Tết",
+    "before",
+    "carried",
+    "cleaned",
+    "cleaned up",
+    "fireworks",
+    "helped",
+    "hugged",
+    "jumped",
+    "listened",
+    "painted",
+    "peach tree",
+    "picture",
+    "played",
+    "red envelope",
+    "story"
+  ],
+  "sticker": "review-3-3",
+  "outro": {
+    "en": "Great job! You remember everything. Bye-bye!",
+    "vi": "Giỏi quá! Bạn nhớ hết rồi. Tạm biệt nhé!"
+  },
+  "review": [
+    "L3-school-u01",
+    "L3-party-u01"
+  ],
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Let's remember! We learned two lessons. Can you say them with me?",
+            "vi": "Mình cùng ôn lại nhé! Bọn mình đã học hai bài. Bạn nói cùng tớ nhé!"
+          }
+        },
+        {
+          "pose": "draw-sun",
+          "text": {
+            "en": "What did you do yesterday? Yesterday, I painted a big yellow sun.",
+            "vi": "Hôm qua Momo đã làm gì? Hôm qua, tớ đã vẽ một ông mặt trời vàng thật to."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What did you do yesterday?",
+                "vi": "Hôm qua Momo đã làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yesterday, I painted a big yellow sun.",
+                "vi": "Hôm qua, tớ đã vẽ một ông mặt trời vàng thật to."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "toys-away",
+          "text": {
+            "en": "What did you do before Tết? Before Tết, we cleaned our house together.",
+            "vi": "Trước Tết Momo đã làm gì? Trước Tết, cả nhà tớ đã cùng dọn dẹp nhà cửa."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What did you do before Tết?",
+                "vi": "Trước Tết Momo đã làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Before Tết, we cleaned our house together.",
+                "vi": "Trước Tết, cả nhà tớ đã cùng dọn dẹp nhà cửa."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "clap",
+          "text": {
+            "en": "You remember so much! Now let us play.",
+            "vi": "Bạn nhớ nhiều quá! Giờ mình cùng chơi nhé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:review",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What did you do yesterday? Yesterday, I painted a big yellow sun."
+          },
+          "options": [
+            "help-plants",
+            "draw-sun",
+            "toys-away"
+          ],
+          "answerId": "draw-sun",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What did you do yesterday?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yesterday, I painted a big yellow sun."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What did you do before Tết? We cleaned our house together."
+          },
+          "options": [
+            "fireworks",
+            "toys-away",
+            "peach-blossom"
+          ],
+          "answerId": "toys-away",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What did you do before Tết?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "We cleaned our house together."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "Before Tết,"
+            },
+            {
+              "id": "w1",
+              "text": "we cleaned"
+            },
+            {
+              "id": "w2",
+              "text": "our house"
+            },
+            {
+              "id": "w3",
+              "text": "together."
+            }
+          ],
+          "sentence": {
+            "en": "Before Tết, we cleaned our house together.",
+            "vi": "Trước Tết, cả nhà tớ đã cùng dọn dẹp nhà cửa."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "Yesterday,"
+            },
+            {
+              "id": "w1",
+              "text": "I painted"
+            },
+            {
+              "id": "w2",
+              "text": "a big yellow sun."
+            }
+          ],
+          "sentence": {
+            "en": "Yesterday, I painted a big yellow sun.",
+            "vi": "Hôm qua, tớ đã vẽ một ông mặt trời vàng thật to."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "What did you do yesterday?",
+          "vi": "Hôm qua bạn đã làm gì?"
+        }
+      ]
+    },
+    {
+      "id": "grow",
+      "type": "pattern",
+      "skill": "math:skip-count",
+      "instruction": {
+        "en": "Two, four, six ... What comes next? Put it in the box.",
+        "vi": "Hai, bốn, sáu ... Tiếp theo là gì? Bé đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "present",
+              "n": 2
+            },
+            {
+              "id": "r2",
+              "icon": "present",
+              "n": 4
+            },
+            {
+              "id": "r3",
+              "icon": "present",
+              "n": 6
+            }
+          ],
+          "gap": 3,
+          "options": [
+            {
+              "id": "a",
+              "icon": "present",
+              "n": 7
+            },
+            {
+              "id": "b",
+              "icon": "present",
+              "n": 8
+            },
+            {
+              "id": "c",
+              "icon": "present",
+              "n": 9
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Two, four, six, eight! We count by twos.",
+            "vi": "Hai, bốn, sáu, tám! Mình đếm cách hai."
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "balloon-red",
+              "n": 1
+            },
+            {
+              "id": "r2",
+              "icon": "balloon-red",
+              "n": 3
+            },
+            {
+              "id": "r3",
+              "icon": "balloon-red",
+              "n": 7
+            }
+          ],
+          "gap": 2,
+          "options": [
+            {
+              "id": "a",
+              "icon": "balloon-red",
+              "n": 4
+            },
+            {
+              "id": "b",
+              "icon": "balloon-red",
+              "n": 5
+            },
+            {
+              "id": "c",
+              "icon": "balloon-red",
+              "n": 6
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "One, three, five, seven! It grows by two.",
+            "vi": "Một, ba, năm, bảy! Mỗi lần thêm hai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-20",
+      "items": [
+        {
+          "instruction": {
+            "en": "Count the red envelopes on the peach tree! Tap and count.",
+            "vi": "Bé đếm phong lì xì trên cây đào nhé! Chạm và đếm nào."
+          },
+          "object": "envelope",
+          "count": 20,
+          "options": [
+            20,
+            19,
+            18
+          ],
+          "conclusion": {
+            "en": "Twenty red envelopes! Happy New Year!",
+            "vi": "Hai mươi phong lì xì! Chúc mừng năm mới!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "Count the red envelopes on the peach tree! Tap and count.",
+            "vi": "Bé đếm phong lì xì trên cây đào nhé! Chạm và đếm nào."
+          },
+          "object": "envelope",
+          "count": 20,
+          "options": [
+            20,
+            19,
+            18
+          ],
+          "conclusion": {
+            "en": "Twenty red envelopes! Happy New Year!",
+            "vi": "Hai mươi phong lì xì! Chúc mừng năm mới!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sums",
+      "type": "count_tap",
+      "skill": "math:add-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "Momo painted three pictures. Pip painted five. How many pictures?",
+            "vi": "Momo đã vẽ ba bức tranh. Pip đã vẽ năm bức. Có tất cả mấy bức tranh nào?"
+          },
+          "object": "crayon",
+          "count": 8,
+          "options": [
+            7,
+            8,
+            9
+          ],
+          "conclusion": {
+            "en": "Three and five make eight!",
+            "vi": "Ba thêm năm là tám!"
+          },
+          "plus": 5
+        },
+        {
+          "instruction": {
+            "en": "There were ten pencils. Momo gave four to friends. Tap them, then count what is left.",
+            "vi": "Có mười cái bút chì. Momo đã cho bạn bốn cái. Bé chạm vào chúng, rồi đếm xem còn mấy cái nào."
+          },
+          "object": "pencil",
+          "count": 6,
+          "options": [
+            6,
+            5,
+            7
+          ],
+          "conclusion": {
+            "en": "Ten take away four is six.",
+            "vi": "Mười bớt bốn còn sáu."
+          },
+          "minus": 4
+        }
+      ]
+    }
+  ]
+}

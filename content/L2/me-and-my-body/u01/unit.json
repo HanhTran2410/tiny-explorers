@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-body-u01",
+  "level": 2,
+  "world": "me-and-my-body",
+  "title": {
+    "en": "I Wash My Hands",
+    "vi": "Tớ rửa tay"
+  },
+  "patterns": [
+    "I {do} before I {do}.",
+    "I {do} after I {do}.",
+    "What do you do before you {do}?"
+  ],
+  "vocab": [
+    "wash",
+    "hands",
+    "brush",
+    "teeth",
+    "take a bath",
+    "before",
+    "after",
+    "go to bed",
+    "clean",
+    "healthy"
+  ],
+  "sticker": "clean-hands",
+  "outro": {
+    "en": "Wash your hands, brush your teeth, and stay healthy. Bye-bye!",
+    "vi": "Rửa tay, đánh răng để luôn khoẻ mạnh nhé. Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. I keep my body clean and healthy!",
+            "vi": "Chào bạn! Tớ là Momo. Tớ giữ cơ thể sạch sẽ và khoẻ mạnh!"
+          }
+        },
+        {
+          "pose": "wash-hands",
+          "text": {
+            "en": "What are you doing, Momo? I am washing my hands. I wash my hands before I eat.",
+            "vi": "Momo đang làm gì thế? Tớ đang rửa tay. Tớ rửa tay trước khi ăn."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What are you doing, Momo?",
+                "vi": "Momo đang làm gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am washing my hands. I wash my hands before I eat.",
+                "vi": "Tớ đang rửa tay. Tớ rửa tay trước khi ăn."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "eat",
+          "text": {
+            "en": "Yummy! Can I eat too? Yes! But wash your hands first, Pip.",
+            "vi": "Ngon quá! Tớ ăn cùng được không? Được chứ! Nhưng Pip rửa tay trước đã nhé."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Yummy! Can I eat too?",
+                "vi": "Ngon quá! Tớ ăn cùng được không?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Yes! But wash your hands first, Pip.",
+                "vi": "Được chứ! Nhưng Pip rửa tay trước đã nhé."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "take-bath",
+          "text": {
+            "en": "Splash! What are you doing now? I take a bath after I play.",
+            "vi": "Tõm! Giờ Momo làm gì thế? Tớ tắm sau khi chơi."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Splash! What are you doing now?",
+                "vi": "Tõm! Giờ Momo làm gì thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I take a bath after I play.",
+                "vi": "Tớ tắm sau khi chơi."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "brush-teeth",
+          "text": {
+            "en": "What do you do before you go to bed? I brush my teeth before I go to bed.",
+            "vi": "Trước khi đi ngủ Momo làm gì? Tớ đánh răng trước khi đi ngủ."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do before you go to bed?",
+                "vi": "Trước khi đi ngủ Momo làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I brush my teeth before I go to bed.",
+                "vi": "Tớ đánh răng trước khi đi ngủ."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "sleepy",
+          "text": {
+            "en": "Good night! My body is clean and happy.",
+            "vi": "Chúc ngủ ngon! Cơ thể tớ sạch sẽ và vui vẻ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:before",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What do you do before you eat? I wash my hands before I eat."
+          },
+          "options": [
+            "take-bath",
+            "wash-hands"
+          ],
+          "answerId": "wash-hands",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do before you eat?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I wash my hands before I eat."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you do before you go to bed? I brush my teeth before I go to bed."
+          },
+          "options": [
+            "brush-teeth",
+            "eat"
+          ],
+          "answerId": "brush-teeth",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do before you go to bed?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I brush my teeth before I go to bed."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you do after you play? I take a bath after I play."
+          },
+          "options": [
+            "take-bath",
+            "sleepy"
+          ],
+          "answerId": "take-bath",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do after you play?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I take a bath after I play."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you do after you wash your hands? I eat after I wash my hands."
+          },
+          "options": [
+            "eat",
+            "brush-teeth"
+          ],
+          "answerId": "eat",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do after you wash your hands?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I eat after I wash my hands."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "math:sequence",
+      "instruction": {
+        "en": "What comes first? Tap the pictures in order.",
+        "vi": "Việc nào làm trước? Bé chạm các tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "wash my hands",
+              "pic": "wash-hands"
+            },
+            {
+              "id": "p1",
+              "text": "eat",
+              "pic": "eat"
+            },
+            {
+              "id": "p2",
+              "text": "brush my teeth",
+              "pic": "brush-teeth"
+            }
+          ],
+          "sentence": {
+            "en": "First I wash my hands, then I eat, then I brush my teeth.",
+            "vi": "Đầu tiên tớ rửa tay, rồi tớ ăn, sau đó tớ đánh răng."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "play",
+              "pic": "jump"
+            },
+            {
+              "id": "p1",
+              "text": "take a bath",
+              "pic": "take-bath"
+            },
+            {
+              "id": "p2",
+              "text": "go to bed",
+              "pic": "sleepy"
+            }
+          ],
+          "sentence": {
+            "en": "First I play, then I take a bath, now I go to bed.",
+            "vi": "Đầu tiên tớ chơi, rồi tớ tắm, giờ tớ đi ngủ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I wash my hands"
+            },
+            {
+              "id": "w1",
+              "text": "before"
+            },
+            {
+              "id": "w2",
+              "text": "I eat."
+            }
+          ],
+          "sentence": {
+            "en": "I wash my hands before I eat.",
+            "vi": "Tớ rửa tay trước khi ăn."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I brush my teeth"
+            },
+            {
+              "id": "w1",
+              "text": "before"
+            },
+            {
+              "id": "w2",
+              "text": "I go to bed."
+            }
+          ],
+          "sentence": {
+            "en": "I brush my teeth before I go to bed.",
+            "vi": "Tớ đánh răng trước khi đi ngủ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I wash my hands before I eat.",
+          "vi": "Tớ rửa tay trước khi ăn."
+        },
+        {
+          "en": "I brush my teeth before I go to bed.",
+          "vi": "Tớ đánh răng trước khi đi ngủ."
+        },
+        {
+          "en": "I take a bath after I play.",
+          "vi": "Tớ tắm sau khi chơi."
+        }
+      ]
+    },
+    {
+      "id": "puzzle",
+      "type": "puzzle",
+      "skill": "math:puzzle",
+      "instruction": {
+        "en": "Put the picture back together.",
+        "vi": "Bé ghép lại bức tranh nhé!"
+      },
+      "items": [
+        {
+          "pic": "take-bath",
+          "pieces": 3,
+          "conclusion": {
+            "en": "I take a bath after I play.",
+            "vi": "Tớ tắm sau khi chơi."
+          }
+        },
+        {
+          "pic": "wash-hands",
+          "pieces": 4,
+          "conclusion": {
+            "en": "I wash my hands before I eat.",
+            "vi": "Tớ rửa tay trước khi ăn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many rubber ducks? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con vịt cao su nào?"
+          },
+          "object": "rubber-duck",
+          "count": 8,
+          "options": [
+            8,
+            7,
+            9
+          ],
+          "conclusion": {
+            "en": "Eight rubber ducks in my bath!",
+            "vi": "Tám con vịt cao su trong bồn tắm của tớ!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many toothbrushes? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy cái bàn chải nào?"
+          },
+          "object": "toothbrush",
+          "count": 10,
+          "options": [
+            10,
+            9,
+            8
+          ],
+          "conclusion": {
+            "en": "Ten toothbrushes! One, two, three, four, five, six, seven, eight, nine, ten.",
+            "vi": "Mười cái bàn chải! Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười."
+          }
+        }
+      ]
+    }
+  ]
+}

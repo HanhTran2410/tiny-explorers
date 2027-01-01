@@ -1,0 +1,430 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-garden-u01",
+  "level": 1,
+  "world": "nature-garden",
+  "title": {
+    "en": "My Garden",
+    "vi": "Khu vườn của tớ"
+  },
+  "patterns": [
+    "This is a {thing}.",
+    "The {thing} is {color/size}.",
+    "First ..., then ..."
+  ],
+  "vocab": [
+    "tree",
+    "flower",
+    "leaf",
+    "butterfly",
+    "bee",
+    "seed",
+    "tall",
+    "green",
+    "pink",
+    "grow"
+  ],
+  "sticker": "garden",
+  "outro": {
+    "en": "I love my garden! Bye-bye!",
+    "vi": "Tớ yêu khu vườn của tớ! Tạm biệt bé nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Come to my garden!",
+            "vi": "Chào bạn! Tớ là Momo. Vào vườn của tớ chơi nhé!"
+          }
+        },
+        {
+          "pose": "tree",
+          "text": {
+            "en": "This is a tree. The tree is tall.",
+            "vi": "Đây là cái cây. Cái cây cao lắm."
+          }
+        },
+        {
+          "pose": "flower",
+          "text": {
+            "en": "This is a flower. The flower is pink.",
+            "vi": "Đây là bông hoa. Bông hoa màu hồng."
+          }
+        },
+        {
+          "pose": "leaf",
+          "text": {
+            "en": "This is a leaf. The leaf is green.",
+            "vi": "Đây là chiếc lá. Chiếc lá màu xanh lá."
+          }
+        },
+        {
+          "pose": "butterfly",
+          "text": {
+            "en": "This is a butterfly. The butterfly can fly.",
+            "vi": "Đây là con bướm. Con bướm biết bay."
+          }
+        },
+        {
+          "pose": "bee",
+          "text": {
+            "en": "This is a bee. The bee says buzz!",
+            "vi": "Đây là con ong. Con ong kêu vo ve!"
+          }
+        },
+        {
+          "pose": "sprout",
+          "text": {
+            "en": "I plant a seed. It grows and grows!",
+            "vi": "Tớ gieo một hạt giống. Nó lớn dần, lớn dần!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "vocab:nature",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "This is a tree."
+          },
+          "options": [
+            "flower",
+            "tree"
+          ],
+          "answerId": "tree"
+        },
+        {
+          "prompt": {
+            "en": "This is a butterfly."
+          },
+          "options": [
+            "butterfly",
+            "bee"
+          ],
+          "answerId": "butterfly"
+        },
+        {
+          "prompt": {
+            "en": "This is a leaf."
+          },
+          "options": [
+            "leaf",
+            "tree"
+          ],
+          "answerId": "leaf"
+        },
+        {
+          "prompt": {
+            "en": "This is a bee."
+          },
+          "options": [
+            "butterfly",
+            "bee"
+          ],
+          "answerId": "bee"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "The flower is pink.",
+          "vi": "Bông hoa màu hồng."
+        },
+        {
+          "en": "This is a flower. The flower is pink.",
+          "vi": "Đây là bông hoa. Bông hoa màu hồng."
+        },
+        {
+          "en": "The tree is tall.",
+          "vi": "Cái cây cao lắm."
+        },
+        {
+          "en": "This is a tree. The tree is tall.",
+          "vi": "Đây là cái cây. Cái cây cao lắm."
+        }
+      ]
+    },
+    {
+      "id": "grow",
+      "type": "listen_pick",
+      "skill": "logic:grow",
+      "instruction": {
+        "en": "What comes next? Think and tap.",
+        "vi": "Tiếp theo là gì nhỉ? Bé nghĩ rồi chạm nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "First a seed. What comes next?"
+          },
+          "options": [
+            "bloom",
+            "sprout"
+          ],
+          "answerId": "sprout",
+          "conclusion": {
+            "en": "First a seed. Then a little plant.",
+            "vi": "Đầu tiên là hạt giống. Rồi thành cây non."
+          }
+        },
+        {
+          "prompt": {
+            "en": "The little plant grows and grows. What comes next?"
+          },
+          "options": [
+            "seed",
+            "bloom"
+          ],
+          "answerId": "bloom",
+          "conclusion": {
+            "en": "Then a flower! The flower is pink.",
+            "vi": "Rồi nở hoa! Bông hoa màu hồng."
+          }
+        },
+        {
+          "prompt": {
+            "en": "Buzz, buzz! Who says buzz?"
+          },
+          "options": [
+            "bee",
+            "butterfly"
+          ],
+          "answerId": "bee",
+          "conclusion": {
+            "en": "The bee says buzz!",
+            "vi": "Con ong kêu vo ve!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-3",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many butterflies? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con bướm nào?"
+          },
+          "object": "butterfly",
+          "count": 3,
+          "options": [
+            3,
+            2,
+            1
+          ],
+          "conclusion": {
+            "en": "Three butterflies. They can fly!",
+            "vi": "Ba con bướm. Bướm biết bay!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many bees? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con ong nào?"
+          },
+          "object": "bee",
+          "count": 2,
+          "options": [
+            1,
+            2,
+            3
+          ],
+          "conclusion": {
+            "en": "Two bees. Buzz, buzz!",
+            "vi": "Hai con ong. Vo ve, vo ve!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:odd-one-out",
+      "instruction": {
+        "en": "Which one is different? Tap it.",
+        "vi": "Hình nào khác các hình còn lại? Bé chạm nhé!"
+      },
+      "items": [
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#5cbf6e"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "The pink one. The others are green.",
+            "vi": "Hình màu hồng. Các hình kia màu xanh lá."
+          }
+        },
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "heart",
+              "color": "#e8564a",
+              "size": "small"
+            },
+            {
+              "id": "c",
+              "shape": "heart",
+              "color": "#e8564a"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "This heart is small. The others are big.",
+            "vi": "Trái tim này nhỏ. Các trái tim kia to."
+          }
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "type": "pattern",
+      "skill": "math:pattern",
+      "instruction": {
+        "en": "What comes next? Find it and put it in the box.",
+        "vi": "Tiếp theo là hình gì? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "circle",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "r2",
+              "shape": "circle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "r3",
+              "shape": "circle",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "r4",
+              "shape": "circle",
+              "color": "#5cbf6e"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "b",
+              "shape": "circle",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "c",
+              "shape": "square",
+              "color": "#ff6f91"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Pink, green, pink, green, pink!",
+            "vi": "Hồng, xanh, hồng, xanh, hồng!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "triangle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "r2",
+              "shape": "triangle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "r3",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r4",
+              "shape": "triangle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "r5",
+              "shape": "triangle",
+              "color": "#5cbf6e"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "triangle",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "heart",
+              "color": "#ff6f91"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Triangle, triangle, star. Triangle, triangle, star!",
+            "vi": "Tam giác, tam giác, sao. Tam giác, tam giác, sao!"
+          }
+        }
+      ]
+    }
+  ]
+}

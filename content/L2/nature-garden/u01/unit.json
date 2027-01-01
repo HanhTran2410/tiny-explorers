@@ -1,0 +1,509 @@
+{
+  "schemaVersion": 1,
+  "id": "L2-garden-u01",
+  "level": 2,
+  "world": "nature-garden",
+  "title": {
+    "en": "Grow, Little Seed",
+    "vi": "Lớn lên nào, hạt nhỏ"
+  },
+  "patterns": [
+    "What is this? It is a {noun}.",
+    "First ___, then ___, now ___."
+  ],
+  "vocab": [
+    "seed",
+    "sprout",
+    "flower",
+    "leaf",
+    "bee",
+    "butterfly",
+    "first",
+    "then",
+    "now",
+    "grow"
+  ],
+  "sticker": "garden-grow",
+  "outro": {
+    "en": "First a seed, then a sprout, now a flower. Bye-bye!",
+    "vi": "Đầu tiên là hạt, rồi là mầm, giờ là bông hoa. Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Hi! I am Momo. Let's plant a seed!",
+            "vi": "Chào bạn! Tớ là Momo. Mình cùng gieo hạt nhé!"
+          }
+        },
+        {
+          "pose": "seed",
+          "text": {
+            "en": "What is this? It is a seed. A little seed.",
+            "vi": "Cái gì đây? Đây là hạt. Một hạt nhỏ."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is this?",
+                "vi": "Cái gì đây?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is a seed. A little seed.",
+                "vi": "Đây là hạt. Một hạt nhỏ."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "sprout",
+          "text": {
+            "en": "What is this? It is a sprout! The seed is growing.",
+            "vi": "Cái gì đây? Đây là mầm cây! Hạt đang lớn lên."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is this?",
+                "vi": "Cái gì đây?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is a sprout! The seed is growing.",
+                "vi": "Đây là mầm cây! Hạt đang lớn lên."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "bloom",
+          "text": {
+            "en": "Wow! What is this? It is a flower! A big, pink flower.",
+            "vi": "Ồ! Cái gì đây? Đây là bông hoa! Một bông hoa to màu hồng."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Wow! What is this?",
+                "vi": "Ồ! Cái gì đây?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is a flower! A big, pink flower.",
+                "vi": "Đây là bông hoa! Một bông hoa to màu hồng."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "bee",
+          "text": {
+            "en": "A bee likes my flower. Buzz, buzz!",
+            "vi": "Một chú ong thích bông hoa của tớ. Vo ve, vo ve!"
+          }
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "First a seed, then a sprout, now a flower!",
+            "vi": "Đầu tiên là hạt, rồi là mầm, giờ là bông hoa!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:what",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What is this? It is a sprout."
+          },
+          "options": [
+            "seed",
+            "sprout",
+            "bloom"
+          ],
+          "answerId": "sprout",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is this?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is a sprout."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What is this? It is a butterfly."
+          },
+          "options": [
+            "bee",
+            "flower",
+            "butterfly"
+          ],
+          "answerId": "butterfly",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is this?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is a butterfly."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What is this? It is a seed."
+          },
+          "options": [
+            "leaf",
+            "seed",
+            "tree"
+          ],
+          "answerId": "seed",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What is this?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It is a seed."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "math:sequence",
+      "instruction": {
+        "en": "What comes first? Tap the pictures in order.",
+        "vi": "Cái gì trước, cái gì sau? Bé chạm tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "a seed",
+              "pic": "seed"
+            },
+            {
+              "id": "p1",
+              "text": "a sprout",
+              "pic": "sprout"
+            },
+            {
+              "id": "p2",
+              "text": "a flower",
+              "pic": "bloom"
+            }
+          ],
+          "sentence": {
+            "en": "First a seed, then a sprout, now a flower!",
+            "vi": "Đầu tiên là hạt, rồi là mầm, giờ là bông hoa!"
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "one duck",
+              "pic": "many-duck-1"
+            },
+            {
+              "id": "p1",
+              "text": "two ducks",
+              "pic": "many-duck-2"
+            },
+            {
+              "id": "p2",
+              "text": "three ducks",
+              "pic": "many-duck-3"
+            }
+          ],
+          "sentence": {
+            "en": "One duck, two ducks, three ducks!",
+            "vi": "Một con vịt, hai con vịt, ba con vịt!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:sentence",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "It"
+            },
+            {
+              "id": "w1",
+              "text": "is"
+            },
+            {
+              "id": "w2",
+              "text": "a"
+            },
+            {
+              "id": "w3",
+              "text": "flower."
+            }
+          ],
+          "sentence": {
+            "en": "It is a flower.",
+            "vi": "Đây là bông hoa."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "It"
+            },
+            {
+              "id": "w1",
+              "text": "is"
+            },
+            {
+              "id": "w2",
+              "text": "a"
+            },
+            {
+              "id": "w3",
+              "text": "seed."
+            }
+          ],
+          "sentence": {
+            "en": "It is a seed.",
+            "vi": "Đây là hạt."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "What is this? It is a seed.",
+          "vi": "Cái gì đây? Đây là hạt."
+        },
+        {
+          "en": "It is a sprout.",
+          "vi": "Đây là mầm cây."
+        },
+        {
+          "en": "First a seed, then a sprout, now a flower!",
+          "vi": "Đầu tiên là hạt, rồi là mầm, giờ là bông hoa!"
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "type": "pattern",
+      "skill": "math:pattern",
+      "instruction": {
+        "en": "What comes next? Find it and put it in the box.",
+        "vi": "Tiếp theo là hình gì? Bé tìm rồi đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r2",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r3",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "r4",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "r5",
+              "shape": "heart",
+              "color": "#e8564a"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#f5c02e"
+            },
+            {
+              "id": "c",
+              "shape": "circle",
+              "color": "#4f9be8"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "Heart, heart, star. Heart, heart, star!",
+            "vi": "Tim, tim, sao. Tim, tim, sao!"
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "shape": "circle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "r2",
+              "shape": "circle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "r3",
+              "shape": "square",
+              "color": "#5cbf6e"
+            },
+            {
+              "id": "r4",
+              "shape": "circle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "r5",
+              "shape": "circle",
+              "color": "#4f9be8"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "shape": "circle",
+              "color": "#4f9be8"
+            },
+            {
+              "id": "b",
+              "shape": "triangle",
+              "color": "#e8564a"
+            },
+            {
+              "id": "c",
+              "shape": "square",
+              "color": "#5cbf6e"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "Circle, circle, square. Circle, circle, square!",
+            "vi": "Tròn, tròn, vuông. Tròn, tròn, vuông!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many flowers? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy bông hoa nào?"
+          },
+          "object": "flower",
+          "count": 8,
+          "options": [
+            7,
+            8,
+            9
+          ],
+          "conclusion": {
+            "en": "Eight flowers!",
+            "vi": "Tám bông hoa!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many butterflies? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy con bướm nào?"
+          },
+          "object": "butterfly",
+          "count": 10,
+          "options": [
+            9,
+            10,
+            8
+          ],
+          "conclusion": {
+            "en": "Ten butterflies! One, two, three, four, five, six, seven, eight, nine, ten.",
+            "vi": "Mười con bướm! Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười."
+          }
+        }
+      ]
+    }
+  ]
+}
