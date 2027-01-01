@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2027.01.01-18",
+  "contentVersion": "2027.01.01-19",
   "units": [
     {
       "id": "L1-body-u01",
@@ -870,6 +870,17 @@
       },
       "path": "content/L3/playground/u01/unit.json",
       "sticker": "higher"
+    },
+    {
+      "id": "L3-garden-u01",
+      "level": 3,
+      "world": "nature-garden",
+      "title": {
+        "en": "The Seed Needs Water and Sun to Grow",
+        "vi": "Hạt cần nước và nắng để lớn"
+      },
+      "path": "content/L3/nature-garden/u01/unit.json",
+      "sticker": "seed-grow"
     }
   ],
   "comingSoon": []

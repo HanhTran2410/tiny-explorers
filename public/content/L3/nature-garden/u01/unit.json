@@ -1,0 +1,563 @@
+{
+  "schemaVersion": 1,
+  "id": "L3-garden-u01",
+  "level": 3,
+  "world": "nature-garden",
+  "title": {
+    "en": "The Seed Needs Water and Sun to Grow",
+    "vi": "Hạt cần nước và nắng để lớn"
+  },
+  "patterns": [
+    "The seed needs water and sun to grow.",
+    "If there is no water, the plant is dry.",
+    "If there is no sun, the plant is pale and weak."
+  ],
+  "vocab": [
+    "seed",
+    "pot",
+    "water",
+    "sun",
+    "grow",
+    "needs",
+    "if",
+    "dry",
+    "pale",
+    "window",
+    "flower"
+  ],
+  "sticker": "seed-grow",
+  "outro": {
+    "en": "Water and sun help my flower grow. Bye-bye!",
+    "vi": "Nước và nắng giúp bông hoa của tớ lớn lên. Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "seed",
+          "text": {
+            "en": "I plant a little seed in a pot.",
+            "vi": "Tớ gieo một hạt giống nhỏ vào chậu."
+          }
+        },
+        {
+          "pose": "plant-water",
+          "text": {
+            "en": "What does the seed need? The seed needs water, so I water it every day.",
+            "vi": "Hạt giống cần gì? Hạt cần nước, nên ngày nào tớ cũng tưới."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What does the seed need?",
+                "vi": "Hạt giống cần gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "The seed needs water, so I water it every day.",
+                "vi": "Hạt cần nước, nên ngày nào tớ cũng tưới."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "plant-sun",
+          "text": {
+            "en": "What else does it need? It needs the sun, so I put the pot by the window.",
+            "vi": "Nó còn cần gì nữa? Nó cần ánh nắng, nên tớ đặt chậu cạnh cửa sổ."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What else does it need?",
+                "vi": "Nó còn cần gì nữa?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "It needs the sun, so I put the pot by the window.",
+                "vi": "Nó cần ánh nắng, nên tớ đặt chậu cạnh cửa sổ."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "plant-dry",
+          "text": {
+            "en": "What happens if there is no water? If there is no water, the plant is dry and sad.",
+            "vi": "Nếu không có nước thì sao? Nếu không có nước, cây sẽ khô héo và buồn."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What happens if there is no water?",
+                "vi": "Nếu không có nước thì sao?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "If there is no water, the plant is dry and sad.",
+                "vi": "Nếu không có nước, cây sẽ khô héo và buồn."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "plant-dark",
+          "text": {
+            "en": "What happens if there is no sun? If there is no sun, the plant is pale and weak.",
+            "vi": "Nếu không có nắng thì sao? Nếu không có nắng, cây sẽ nhợt nhạt và yếu ớt."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What happens if there is no sun?",
+                "vi": "Nếu không có nắng thì sao?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "If there is no sun, the plant is pale and weak.",
+                "vi": "Nếu không có nắng, cây sẽ nhợt nhạt và yếu ớt."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "plant-grow",
+          "text": {
+            "en": "Look! Water and sun help my seed grow. Now it has a flower!",
+            "vi": "Nhìn này! Nước và nắng giúp hạt của tớ lớn lên. Giờ nó có hoa rồi!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:if",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What happens if there is no water? If there is no water, the plant is dry."
+          },
+          "options": [
+            "plant-grow",
+            "plant-dry",
+            "plant-dark"
+          ],
+          "answerId": "plant-dry",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What happens if there is no water?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "If there is no water, the plant is dry."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What happens if there is no sun? If there is no sun, the plant is pale."
+          },
+          "options": [
+            "plant-dark",
+            "plant-water"
+          ],
+          "answerId": "plant-dark",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What happens if there is no sun?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "If there is no sun, the plant is pale."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you do every day? I water my plant every day."
+          },
+          "options": [
+            "plant-sun",
+            "plant-water",
+            "plant-dry"
+          ],
+          "answerId": "plant-water",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do every day?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I water my plant every day."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Where do you put the pot? I put the pot by the window."
+          },
+          "options": [
+            "plant-sun",
+            "plant-dark"
+          ],
+          "answerId": "plant-sun",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where do you put the pot?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I put the pot by the window."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "riddle",
+      "type": "listen_pick",
+      "skill": "logic:riddle",
+      "instruction": {
+        "en": "Listen to the riddle and find the answer.",
+        "vi": "Bé nghe câu đố rồi tìm đáp án nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "It is not red. It is not long. It is orange and round. What is it?"
+          },
+          "options": [
+            "apple",
+            "banana",
+            "orange"
+          ],
+          "answerId": "orange",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "It is not red. It is not long. It is orange and round. What is it?"
+              }
+            }
+          ],
+          "conclusion": {
+            "en": "It is an orange!",
+            "vi": "Đó là quả cam!"
+          }
+        },
+        {
+          "prompt": {
+            "en": "It is green. It is not a vegetable. It is very big. What is it?"
+          },
+          "options": [
+            "broccoli",
+            "watermelon",
+            "apple"
+          ],
+          "answerId": "watermelon",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "It is green. It is not a vegetable. It is very big. What is it?"
+              }
+            }
+          ],
+          "conclusion": {
+            "en": "It is a watermelon!",
+            "vi": "Đó là quả dưa hấu!"
+          }
+        },
+        {
+          "prompt": {
+            "en": "It is long. It is not yellow. It is orange. What is it?"
+          },
+          "options": [
+            "corn",
+            "banana",
+            "carrot"
+          ],
+          "answerId": "carrot",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "It is long. It is not yellow. It is orange. What is it?"
+              }
+            }
+          ],
+          "conclusion": {
+            "en": "It is a carrot!",
+            "vi": "Đó là củ cà rốt!"
+          }
+        },
+        {
+          "prompt": {
+            "en": "It is not a fruit. It is yellow. It grows tall in the garden. What is it?"
+          },
+          "options": [
+            "corn",
+            "banana",
+            "broccoli"
+          ],
+          "answerId": "corn",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "It is not a fruit. It is yellow. It grows tall in the garden. What is it?"
+              }
+            }
+          ],
+          "conclusion": {
+            "en": "It is corn!",
+            "vi": "Đó là bắp ngô!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "logic:order-4",
+      "instruction": {
+        "en": "How does the seed grow? Tap the pictures in order.",
+        "vi": "Hạt lớn lên thế nào? Bé chạm các tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "seed",
+              "pic": "seed"
+            },
+            {
+              "id": "p1",
+              "text": "water",
+              "pic": "plant-water"
+            },
+            {
+              "id": "p2",
+              "text": "sprout",
+              "pic": "sprout"
+            },
+            {
+              "id": "p3",
+              "text": "flower",
+              "pic": "bloom"
+            }
+          ],
+          "sentence": {
+            "en": "First, a seed. Then, I water it. Then, a sprout. Finally, a flower!",
+            "vi": "Đầu tiên là hạt. Rồi tớ tưới nước. Rồi mầm nhú lên. Cuối cùng là bông hoa!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:if",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "The seed needs"
+            },
+            {
+              "id": "w1",
+              "text": "water and sun"
+            },
+            {
+              "id": "w2",
+              "text": "to grow."
+            }
+          ],
+          "sentence": {
+            "en": "The seed needs water and sun to grow.",
+            "vi": "Hạt cần nước và nắng để lớn lên."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "If there is"
+            },
+            {
+              "id": "w1",
+              "text": "no water,"
+            },
+            {
+              "id": "w2",
+              "text": "the plant is dry."
+            }
+          ],
+          "sentence": {
+            "en": "If there is no water, the plant is dry.",
+            "vi": "Nếu không có nước, cây sẽ khô héo."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I put the pot"
+            },
+            {
+              "id": "w1",
+              "text": "by the window."
+            }
+          ],
+          "sentence": {
+            "en": "I put the pot by the window.",
+            "vi": "Tớ đặt chậu cạnh cửa sổ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "The seed needs water and sun to grow.",
+          "vi": "Hạt cần nước và nắng để lớn lên."
+        },
+        {
+          "en": "If there is no water, the plant is dry.",
+          "vi": "Nếu không có nước, cây sẽ khô héo."
+        },
+        {
+          "en": "Now it has a flower!",
+          "vi": "Giờ nó có hoa rồi!"
+        }
+      ]
+    },
+    {
+      "id": "add",
+      "type": "count_tap",
+      "skill": "math:add-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "Six flowers bloom today. Three more bloom tomorrow. How many flowers?",
+            "vi": "Hôm nay sáu bông hoa nở. Ngày mai thêm ba bông nữa. Có mấy bông hoa nào?"
+          },
+          "object": "flower",
+          "count": 9,
+          "options": [
+            8,
+            9,
+            10
+          ],
+          "conclusion": {
+            "en": "Six and three make nine!",
+            "vi": "Sáu thêm ba là chín!"
+          },
+          "plus": 3
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "type": "count_tap",
+      "skill": "math:take-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "There are seven bees in the garden. Three fly away! Tap them, then count what is left.",
+            "vi": "Trong vườn có bảy con ong. Ba con bay đi! Bé chạm vào chúng, rồi đếm xem còn mấy con nào."
+          },
+          "object": "bee",
+          "count": 4,
+          "options": [
+            4,
+            3,
+            5
+          ],
+          "conclusion": {
+            "en": "Seven take away three is four.",
+            "vi": "Bảy bớt ba còn bốn."
+          },
+          "minus": 3
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-20",
+      "items": [
+        {
+          "instruction": {
+            "en": "So many ladybugs on the leaves! Tap and count.",
+            "vi": "Thật nhiều bọ rùa trên lá! Bé chạm và đếm nhé."
+          },
+          "object": "ladybug",
+          "count": 17,
+          "options": [
+            16,
+            17,
+            18
+          ],
+          "conclusion": {
+            "en": "Seventeen ladybugs!",
+            "vi": "Mười bảy con bọ rùa!"
+          }
+        }
+      ]
+    }
+  ]
+}
