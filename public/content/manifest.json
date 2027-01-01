@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2027.01.01-21",
+  "contentVersion": "2027.01.01-22",
   "units": [
     {
       "id": "L1-body-u01",
@@ -915,6 +915,17 @@
       },
       "path": "content/L3/at-school/u01/unit.json",
       "sticker": "yesterday"
+    },
+    {
+      "id": "L3-party-u01",
+      "level": 3,
+      "world": "festivals-fun",
+      "title": {
+        "en": "What Did You Do at Tết?",
+        "vi": "Tết vừa rồi bạn đã làm gì?"
+      },
+      "path": "content/L3/festivals-fun/u01/unit.json",
+      "sticker": "tet-memories"
     }
   ],
   "comingSoon": []

@@ -71,6 +71,7 @@ const SKILL_NAMES: Record<string, string> = {
   'listening:past': 'Nghe câu thì quá khứ (-ed)',
   'grammar:past': 'Câu thì quá khứ Yesterday, I ___ed',
   'math:number-after': 'Số liền trước / liền sau',
+  'math:skip-count': 'Đếm cách 2',
   'math:count-10': 'Đếm đến 10',
   'math:count-20': 'Đếm đến 20',
   'math:add-10': 'Cộng trong 10 bằng hình',

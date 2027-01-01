@@ -41,6 +41,7 @@ const STICKERS: Record<string, { pic: Pic; bg: string; name: Say }> = {
   'seed-grow': { pic: 'plant-grow', bg: '#fff8ec', name: { en: 'The seed needs water and sun to grow.', vi: 'Hạt cần nước và ánh nắng để lớn lên.' } },
   'fire-dad': { pic: 'fire-hero', bg: '#fff4d6', name: { en: 'My dad is a firefighter. He helps people when there is a fire.', vi: 'Bố tớ là lính cứu hỏa. Bố giúp mọi người khi có đám cháy.' } },
   'yesterday': { pic: 'draw-sun', bg: '#fff4d6', name: { en: 'Yesterday, I painted a big yellow sun.', vi: 'Hôm qua, tớ đã vẽ một ông mặt trời vàng thật to.' } },
+  'tet-memories': { pic: 'fireworks', bg: '#1f2a4d', name: { en: 'At night, we watched the fireworks. What a happy Tết!', vi: 'Buổi tối, cả nhà đã xem pháo hoa. Tết vui quá!' } },
   'feel-better': { pic: 'take-medicine', bg: '#f3fbea', name: { en: 'I take my medicine, and now I feel better!', vi: 'Tớ uống thuốc, và giờ tớ khỏe hơn rồi!' } },
   'take-turns': { pic: 'my-turn', bg: '#e3f3ff', name: { en: 'It is my turn. Whee!', vi: 'Đến lượt tớ rồi. Vèo!' } },
   'school-day': { pic: 'class-sing', bg: '#fff3dc', name: { en: 'At school, we sing songs together.', vi: 'Ở trường, bọn tớ cùng hát.' } },
