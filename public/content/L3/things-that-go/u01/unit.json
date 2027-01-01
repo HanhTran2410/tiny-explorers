@@ -1,0 +1,504 @@
+{
+  "schemaVersion": 1,
+  "id": "L3-vehicles-u01",
+  "level": 3,
+  "world": "things-that-go",
+  "title": {
+    "en": "We Take the Bus to Visit Grandpa",
+    "vi": "Đi xe buýt thăm ông"
+  },
+  "patterns": [
+    "We wait at the bus stop, and then we take the bus.",
+    "Three people get on, and two people get off.",
+    "We take the bus to visit Grandpa."
+  ],
+  "vocab": [
+    "bus stop",
+    "wait",
+    "take the bus",
+    "get on",
+    "get off",
+    "window",
+    "visit",
+    "Grandpa",
+    "far away",
+    "people"
+  ],
+  "sticker": "visit-grandpa",
+  "outro": {
+    "en": "I love visiting my grandpa. See you next time! Bye-bye!",
+    "vi": "Tớ thích đi thăm ông lắm. Hẹn gặp lại lần sau nhé! Tạm biệt!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Today Mom and I visit Grandpa. He lives far away.",
+            "vi": "Hôm nay mẹ và tớ đi thăm ông. Nhà ông ở xa lắm."
+          }
+        },
+        {
+          "pose": "bus-stop",
+          "text": {
+            "en": "How do you go to Grandpa's house? We wait at the bus stop, and then we take the bus.",
+            "vi": "Momo đến nhà ông bằng gì? Chúng tớ đợi ở bến xe buýt, rồi lên xe buýt."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How do you go to Grandpa's house?",
+                "vi": "Momo đến nhà ông bằng gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "We wait at the bus stop, and then we take the bus.",
+                "vi": "Chúng tớ đợi ở bến xe buýt, rồi lên xe buýt."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "go-bus",
+          "text": {
+            "en": "What do you see from the bus? I look out of the window. I see the sun and the hills.",
+            "vi": "Từ xe buýt Momo thấy gì? Tớ nhìn qua cửa sổ. Tớ thấy mặt trời và những ngọn đồi."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you see from the bus?",
+                "vi": "Từ xe buýt Momo thấy gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I look out of the window. I see the sun and the hills.",
+                "vi": "Tớ nhìn qua cửa sổ. Tớ thấy mặt trời và những ngọn đồi."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "bus-people",
+          "text": {
+            "en": "Look, the bus stops! Three people get on, and two people get off.",
+            "vi": "Nhìn kìa, xe buýt dừng rồi! Ba người lên xe, và hai người xuống xe."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Look, the bus stops!",
+                "vi": "Nhìn kìa, xe buýt dừng rồi!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Three people get on, and two people get off.",
+                "vi": "Ba người lên xe, và hai người xuống xe."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "grandpa-house",
+          "text": {
+            "en": "Who is waiting for you? Grandpa is waiting for us at the door!",
+            "vi": "Ai đang đợi Momo thế? Ông đang đợi chúng tớ ở cửa!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who is waiting for you?",
+                "vi": "Ai đang đợi Momo thế?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Grandpa is waiting for us at the door!",
+                "vi": "Ông đang đợi chúng tớ ở cửa!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "We take the bus to visit Grandpa. I love my grandpa!",
+            "vi": "Chúng tớ đi xe buýt đến thăm ông. Tớ yêu ông lắm!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:trip",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Where do you wait? We wait at the bus stop."
+          },
+          "options": [
+            "go-bus",
+            "bus-stop",
+            "grandpa-house"
+          ],
+          "answerId": "bus-stop",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Where do you wait?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "We wait at the bus stop."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Who is waiting at the door? Grandpa is waiting for us at the door."
+          },
+          "options": [
+            "grandpa-house",
+            "bus-people"
+          ],
+          "answerId": "grandpa-house",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who is waiting at the door?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Grandpa is waiting for us at the door."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you see? I look out of the window."
+          },
+          "options": [
+            "bus-stop",
+            "go-bus"
+          ],
+          "answerId": "go-bus",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you see?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I look out of the window."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What happens at the bus stop? Three people get on, and two people get off."
+          },
+          "options": [
+            "bus-people",
+            "grandpa-house",
+            "bus-stop"
+          ],
+          "answerId": "bus-people",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What happens at the bus stop?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Three people get on, and two people get off."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "logic:order-4",
+      "instruction": {
+        "en": "What happens first? Tap the pictures in order.",
+        "vi": "Chuyện gì xảy ra trước? Bé chạm các tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "wait",
+              "pic": "bus-stop"
+            },
+            {
+              "id": "p1",
+              "text": "bus",
+              "pic": "go-bus"
+            },
+            {
+              "id": "p2",
+              "text": "stop",
+              "pic": "bus-people"
+            },
+            {
+              "id": "p3",
+              "text": "Grandpa",
+              "pic": "grandpa-house"
+            }
+          ],
+          "sentence": {
+            "en": "First, we wait at the bus stop. Then, we take the bus. Finally, we visit Grandpa.",
+            "vi": "Đầu tiên chúng tớ đợi xe. Rồi chúng tớ đi xe buýt. Cuối cùng chúng tớ thăm ông."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "bus",
+              "pic": "go-bus"
+            },
+            {
+              "id": "p1",
+              "text": "Grandpa",
+              "pic": "grandpa-house"
+            }
+          ],
+          "sentence": {
+            "en": "We take the bus, and then we see Grandpa.",
+            "vi": "Chúng tớ đi xe buýt, rồi gặp ông."
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:to-visit",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "We take"
+            },
+            {
+              "id": "w1",
+              "text": "the bus"
+            },
+            {
+              "id": "w2",
+              "text": "to visit"
+            },
+            {
+              "id": "w3",
+              "text": "Grandpa."
+            }
+          ],
+          "sentence": {
+            "en": "We take the bus to visit Grandpa.",
+            "vi": "Chúng tớ đi xe buýt đến thăm ông."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "We wait"
+            },
+            {
+              "id": "w1",
+              "text": "at the bus stop."
+            }
+          ],
+          "sentence": {
+            "en": "We wait at the bus stop.",
+            "vi": "Chúng tớ đợi ở bến xe buýt."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "Three people"
+            },
+            {
+              "id": "w1",
+              "text": "get on"
+            },
+            {
+              "id": "w2",
+              "text": "the bus."
+            }
+          ],
+          "sentence": {
+            "en": "Three people get on the bus.",
+            "vi": "Ba người lên xe buýt."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "We wait at the bus stop.",
+          "vi": "Chúng tớ đợi ở bến xe buýt."
+        },
+        {
+          "en": "We take the bus to visit Grandpa.",
+          "vi": "Chúng tớ đi xe buýt đến thăm ông."
+        },
+        {
+          "en": "Three people get on the bus.",
+          "vi": "Ba người lên xe buýt."
+        }
+      ]
+    },
+    {
+      "id": "maze",
+      "type": "maze",
+      "skill": "math:maze",
+      "instruction": {
+        "en": "Help Momo walk from the bus stop to Grandpa's house.",
+        "vi": "Bé giúp Momo đi từ bến xe đến nhà ông nhé!"
+      },
+      "items": [
+        {
+          "grid": [
+            "S.#.....",
+            "..#.##.#",
+            "#...#..G"
+          ],
+          "goal": "grandpa-house",
+          "conclusion": {
+            "en": "We are here! Hello, Grandpa!",
+            "vi": "Đến nơi rồi! Cháu chào ông ạ!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "add",
+      "type": "count_tap",
+      "skill": "math:add-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "Four people are on the bus. Three more people get on. How many people now?",
+            "vi": "Trên xe có bốn người. Thêm ba người lên xe. Giờ có mấy người nào?"
+          },
+          "object": "family",
+          "count": 7,
+          "options": [
+            6,
+            7,
+            8
+          ],
+          "conclusion": {
+            "en": "Four and three make seven!",
+            "vi": "Bốn thêm ba là bảy!"
+          },
+          "plus": 3
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "type": "count_tap",
+      "skill": "math:take-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "Nine people are on the bus. Four people get off. Tap them, then count who is left.",
+            "vi": "Trên xe có chín người. Bốn người xuống xe. Bé chạm vào họ, rồi đếm xem còn mấy người nào."
+          },
+          "object": "family",
+          "count": 5,
+          "options": [
+            5,
+            4,
+            6
+          ],
+          "conclusion": {
+            "en": "Nine take away four is five.",
+            "vi": "Chín bớt bốn còn năm."
+          },
+          "minus": 4
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-20",
+      "items": [
+        {
+          "instruction": {
+            "en": "So many cars on the road! Tap and count.",
+            "vi": "Thật nhiều ô tô trên đường! Bé chạm và đếm nhé."
+          },
+          "object": "car",
+          "count": 15,
+          "options": [
+            14,
+            15,
+            16
+          ],
+          "conclusion": {
+            "en": "Fifteen cars!",
+            "vi": "Mười lăm chiếc ô tô!"
+          }
+        }
+      ]
+    }
+  ]
+}

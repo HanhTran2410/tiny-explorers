@@ -27,7 +27,7 @@ function Road() {
   );
 }
 
-function Bus() {
+export function Bus() {
   return (
     <g>
       <Road />
@@ -200,7 +200,7 @@ function MomoHead({ x, y, s }: { x: number; y: number; s: number }) {
 }
 
 /** Momo looking out of a window: the head is clipped to the window and the frame drawn again on top. */
-function InWindow({ id, win, head, frame }: { id: string; win: [number, number, number, number]; head: [number, number, number]; frame: string }) {
+export function InWindow({ id, win, head, frame }: { id: string; win: [number, number, number, number]; head: [number, number, number]; frame: string }) {
   const [x, y, w, h] = win;
   return (
     <g>
@@ -216,7 +216,7 @@ function InWindow({ id, win, head, frame }: { id: string; win: [number, number, 
 }
 
 /** Sky, sun, clouds and hills behind a vehicle, so every puzzle piece has something to see. */
-function Outdoors({ hills = '#a8dc8c' }: { hills?: string }) {
+export function Outdoors({ hills = '#a8dc8c' }: { hills?: string }) {
   return (
     <g>
       <rect x="0" y="0" width="200" height="240" rx="24" fill="#e3f3ff" />

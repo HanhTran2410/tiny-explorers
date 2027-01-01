@@ -59,6 +59,8 @@ const SKILL_NAMES: Record<string, string> = {
   'logic:size-order': 'Xếp từ nhỏ đến to',
   'math:sort-size': 'Phân loại to / nhỏ',
   'grammar:compare': 'Câu so sánh ___er than',
+  'listening:trip': 'Nghe câu kể chuyến đi',
+  'grammar:to-visit': 'Câu ___ to visit ___',
   'math:count-10': 'Đếm đến 10',
   'math:count-20': 'Đếm đến 20',
   'math:add-10': 'Cộng trong 10 bằng hình',
