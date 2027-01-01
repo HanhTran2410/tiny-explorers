@@ -66,6 +66,8 @@ const SKILL_NAMES: Record<string, string> = {
   'listening:if': 'Nghe câu If … (nếu … thì …)',
   'logic:riddle': 'Câu đố loại trừ',
   'grammar:if': 'Câu If …, … (nếu … thì …)',
+  'listening:when': 'Nghe câu … when … (khi …)',
+  'grammar:when': 'Câu … when … (khi …)',
   'math:count-10': 'Đếm đến 10',
   'math:count-20': 'Đếm đến 20',
   'math:add-10': 'Cộng trong 10 bằng hình',

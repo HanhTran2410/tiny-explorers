@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2027.01.01-19",
+  "contentVersion": "2027.01.01-20",
   "units": [
     {
       "id": "L1-body-u01",
@@ -881,6 +881,29 @@
       },
       "path": "content/L3/nature-garden/u01/unit.json",
       "sticker": "seed-grow"
+    },
+    {
+      "id": "L3-jobs-u01",
+      "level": 3,
+      "world": "jobs-helpers",
+      "title": {
+        "en": "My Dad Is a Firefighter",
+        "vi": "Bố tớ là lính cứu hỏa"
+      },
+      "path": "content/L3/jobs-helpers/u01/unit.json",
+      "sticker": "fire-dad"
+    },
+    {
+      "id": "L3-review-r2",
+      "level": 3,
+      "world": "review",
+      "title": {
+        "en": "Review Time 13",
+        "vi": "Ôn tập 13"
+      },
+      "path": "content/L3/review/r2/unit.json",
+      "sticker": "review-3-2",
+      "review": true
     }
   ],
   "comingSoon": []
