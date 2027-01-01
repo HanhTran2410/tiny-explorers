@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "L1-review-r5",
+  "level": 1,
+  "world": "review",
+  "title": {
+    "en": "Review Time 5",
+    "vi": "Ôn tập 5"
+  },
+  "patterns": [
+    "I see {number} {things}.",
+    "Happy New Year!"
+  ],
+  "vocab": [
+    "Happy New Year",
+    "bee",
+    "bees",
+    "butterflies",
+    "butterfly",
+    "five",
+    "flower",
+    "flowers",
+    "four",
+    "new",
+    "one",
+    "peach flowers",
+    "pink",
+    "red",
+    "red envelope",
+    "rice cake"
+  ],
+  "sticker": "review-1-5",
+  "outro": {
+    "en": "Great job! You remember everything. Bye-bye!",
+    "vi": "Giỏi quá! Bạn nhớ hết rồi. Tạm biệt nhé!"
+  },
+  "review": [
+    "L1-garden-u02",
+    "L1-party-u02"
+  ],
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Let's remember! We learned two lessons. Can you say them with me?",
+            "vi": "Mình cùng ôn lại nhé! Bọn mình đã học hai bài. Bạn nói cùng tớ nhé!"
+          }
+        },
+        {
+          "pose": "see-bee-1",
+          "text": {
+            "en": "I see one bee. Buzz!",
+            "vi": "Tớ thấy một con ong. Vo ve!"
+          }
+        },
+        {
+          "pose": "peach-blossom",
+          "text": {
+            "en": "I see pink peach flowers.",
+            "vi": "Tớ thấy hoa đào màu hồng."
+          }
+        },
+        {
+          "pose": "clap",
+          "text": {
+            "en": "You remember so much! Now let us play.",
+            "vi": "Bạn nhớ nhiều quá! Giờ mình cùng chơi nhé."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:review",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "I see two butterflies."
+          },
+          "options": [
+            "see-butterfly-3",
+            "see-butterfly-2"
+          ],
+          "answerId": "see-butterfly-2"
+        },
+        {
+          "prompt": {
+            "en": "I get a red envelope."
+          },
+          "options": [
+            "rice-cake",
+            "get-envelope"
+          ],
+          "answerId": "get-envelope"
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I see one bee.",
+          "vi": "Tớ thấy một con ong."
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "type": "odd_one_out",
+      "skill": "math:color-sort",
+      "instruction": {
+        "en": "Which one is not red?",
+        "vi": "Hình nào không phải màu đỏ?"
+      },
+      "items": [
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "heart",
+              "color": "#e8564a"
+            },
+            {
+              "id": "c",
+              "shape": "heart",
+              "color": "#f5c02e"
+            }
+          ],
+          "answerId": "c",
+          "conclusion": {
+            "en": "This heart is yellow. It is not red.",
+            "vi": "Trái tim này màu vàng. Không phải màu đỏ."
+          }
+        },
+        {
+          "options": [
+            {
+              "id": "a",
+              "shape": "star",
+              "color": "#e8564a"
+            },
+            {
+              "id": "b",
+              "shape": "star",
+              "color": "#ff6f91"
+            },
+            {
+              "id": "c",
+              "shape": "star",
+              "color": "#e8564a"
+            },
+            {
+              "id": "d",
+              "shape": "star",
+              "color": "#e8564a"
+            }
+          ],
+          "answerId": "b",
+          "conclusion": {
+            "en": "This star is pink. The others are red.",
+            "vi": "Ngôi sao này màu hồng. Mấy ngôi sao kia màu đỏ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-5",
+      "items": [
+        {
+          "instruction": {
+            "en": "How many red envelopes? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy phong bao lì xì nào?"
+          },
+          "object": "envelope",
+          "count": 5,
+          "options": [
+            5,
+            4,
+            3
+          ],
+          "conclusion": {
+            "en": "Five red envelopes! Happy New Year!",
+            "vi": "Năm phong bao lì xì! Chúc mừng năm mới!"
+          }
+        },
+        {
+          "instruction": {
+            "en": "How many red envelopes? Tap and count.",
+            "vi": "Bé chạm và đếm xem có mấy phong bao lì xì nào?"
+          },
+          "object": "envelope",
+          "count": 5,
+          "options": [
+            5,
+            4,
+            3
+          ],
+          "conclusion": {
+            "en": "Five red envelopes! Happy New Year!",
+            "vi": "Năm phong bao lì xì! Chúc mừng năm mới!"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -90,7 +90,7 @@ def review_unit(level, n, no, lessons):
             'sticker': unit['sticker'], 'review': True}
 
 
-TAIL = {3}  # the end of Level 3 gets a review of its last two lessons
+TAIL = {1, 3}  # these levels end with a review of their leftover lessons
 mp = f'{ROOT}/content/manifest.json'
 m = json.load(open(mp))
 lessons = [e for e in m['units'] if not e.get('review')]
