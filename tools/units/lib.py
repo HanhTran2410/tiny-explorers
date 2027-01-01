@@ -46,6 +46,14 @@ def missing(skill,instr,items):
         out.append({'row':[{'id':'r%d'%(i+1),'icon':r} for i,r in enumerate(rest)],'gap':gap,
                     'options':[{'id':chr(97+i),'icon':o} for i,o in enumerate(opts)],'answerId':chr(97+opts.index(ans)),'conclusion':t(*c)})
     return {'id':'missing','type':'pattern','skill':skill,'instruction':t(*instr),'items':out}
+def grow(skill,instr,items):
+    """A growing pattern: items are (icon, counts in the row with None at the gap, option counts, answer count, conclusion)."""
+    out=[]
+    for icon,row,opts,ans,c in items:
+        gap=row.index(None); rest=[r for r in row if r is not None]
+        out.append({'row':[{'id':'r%d'%(i+1),'icon':icon,'n':r} for i,r in enumerate(rest)],'gap':gap,
+                    'options':[{'id':chr(97+i),'icon':icon,'n':o} for i,o in enumerate(opts)],'answerId':chr(97+opts.index(ans)),'conclusion':t(*c)})
+    return {'id':'grow','type':'pattern','skill':skill,'instruction':t(*instr),'items':out}
 def match(skill,instr,items):
     """Find the same shape: items are (target (shape, color), options [(shape, color), ...], answer id, conclusion)."""
     return {'id':'match','type':'pattern','skill':skill,'instruction':t(*instr),

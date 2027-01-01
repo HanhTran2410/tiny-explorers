@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2027.01.01-17",
+  "contentVersion": "2027.01.01-18",
   "units": [
     {
       "id": "L1-body-u01",
@@ -859,6 +859,17 @@
       },
       "path": "content/L3/things-that-go/u01/unit.json",
       "sticker": "visit-grandpa"
+    },
+    {
+      "id": "L3-play-u01",
+      "level": 3,
+      "world": "playground",
+      "title": {
+        "en": "I Can Swing Higher Than My Brother",
+        "vi": "Tớ đánh đu cao hơn em trai"
+      },
+      "path": "content/L3/playground/u01/unit.json",
+      "sticker": "higher"
     }
   ],
   "comingSoon": []

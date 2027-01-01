@@ -115,11 +115,13 @@ export type SeasonPicId = 'season-spring' | 'season-summer' | 'season-autumn' | 
 export type ZooThing = 'turtle' | 'rabbit' | 'elephant' | 'mouse' | 'giraffe';
 export type ZooPicId = 'rabbit-fast' | 'turtle-slow' | 'rabbit-nap' | 'turtle-wins' | 'elephant-mouse' | 'zoo-mouse' | 'zoo-rabbit' | 'zoo-turtle' | 'zoo-elephant' | 'zoo-giraffe';
 export type TripPicId = 'bus-stop' | 'bus-people' | 'grandpa-house';
-export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId | DoingPicId | SizePicId | GoPicId | PlayWithPicId | MoonPicId | CarePicId | HabitatPicId | MealPicId | TrafficPicId | ColorPicId | ShapePicId | FeedPicId | ToyPicId | SeePicId | TetPicId | ChorePicId | HousePicId | ClothesPicId | SharePicId | HidePicId | DayPicId | XmasPicId | HealthPicId | SaladPicId | WhosePicId | TablePicId | RainbowPicId | SchoolDayPicId | TurnPicId | BugPicId | BirthdayPicId | SickPicId | FeelPicId | BedtimePicId | LRPicId | DinnerPicId | SeasonPicId | ZooPicId | TripPicId;
+export type HigherPicId = 'swing-higher' | 'jump-rope' | 'race-run' | 'podium';
+export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId | DoingPicId | SizePicId | GoPicId | PlayWithPicId | MoonPicId | CarePicId | HabitatPicId | MealPicId | TrafficPicId | ColorPicId | ShapePicId | FeedPicId | ToyPicId | SeePicId | TetPicId | ChorePicId | HousePicId | ClothesPicId | SharePicId | HidePicId | DayPicId | XmasPicId | HealthPicId | SaladPicId | WhosePicId | TablePicId | RainbowPicId | SchoolDayPicId | TurnPicId | BugPicId | BirthdayPicId | SickPicId | FeelPicId | BedtimePicId | LRPicId | DinnerPicId | SeasonPicId | ZooPicId | TripPicId | HigherPicId;
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
 export type ShapeItem = { id: string; shape: ShapeKind; color: string; size?: 'big' | 'small' };
-export type IconItem = { id: string; icon: ThingIconKind };
+/** n: that many of the picture in one card (a growing pattern: 1, 2, 3 ...). */
+export type IconItem = { id: string; icon: ThingIconKind; n?: number };
 export type PatternThing = ShapeItem | IconItem;
 export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy' | 'orange' | 'banana' | 'umbrella' | 'boot' | 'pencil' | 'book' | 'duck' | 'fish' | 'cat' | 'dog' | 'bird' | 'car' | 'bike' | 'kite' | 'soccer' | 'butterfly' | 'bee' | 'carrot' | 'helmet' | 'candle' | 'gift' | 'lantern' | 'mooncake' | 'toothbrush' | 'rubber-duck' | 'crab' | 'rice' | 'juice' | 'bone' | 'envelope' | 'cup' | 'toy' | 'sock' | 'shoe' | 'crayon' | 'star' | 'bandage' | 'pan' | 'bauble' | 'candy' | 'sailboat' | 'baby-bottle' | 'snail' | 'caterpillar' | 'ladybug' | 'block' | 'ice-cream' | 'leaf' | 'turtle' | 'rabbit' | 'mouse';
 

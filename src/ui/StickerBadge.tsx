@@ -37,6 +37,7 @@ const STICKERS: Record<string, { pic: Pic; bg: string; name: Say }> = {
   'seasons': { pic: 'season-autumn', bg: '#fff0d9', name: { en: 'In autumn, the leaves fall from the trees.', vi: 'Mùa thu, lá rơi khỏi cây.' } },
   'turtle-race': { pic: 'turtle-wins', bg: '#fff4d6', name: { en: 'The turtle is slow, but he wins the race!', vi: 'Rùa chậm, nhưng rùa thắng cuộc đua!' } },
   'visit-grandpa': { pic: 'grandpa-house', bg: '#e3f3ff', name: { en: 'We take the bus to visit Grandpa.', vi: 'Chúng tớ đi xe buýt đến thăm ông.' } },
+  'higher': { pic: 'swing-higher', bg: '#dff1ff', name: { en: 'I can swing higher than my little brother!', vi: 'Tớ đánh đu cao hơn em trai tớ!' } },
   'feel-better': { pic: 'take-medicine', bg: '#f3fbea', name: { en: 'I take my medicine, and now I feel better!', vi: 'Tớ uống thuốc, và giờ tớ khỏe hơn rồi!' } },
   'take-turns': { pic: 'my-turn', bg: '#e3f3ff', name: { en: 'It is my turn. Whee!', vi: 'Đến lượt tớ rồi. Vèo!' } },
   'school-day': { pic: 'class-sing', bg: '#fff3dc', name: { en: 'At school, we sing songs together.', vi: 'Ở trường, bọn tớ cùng hát.' } },

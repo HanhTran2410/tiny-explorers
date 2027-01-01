@@ -9,8 +9,16 @@ const DRAG_THRESHOLD_PX = 10;
 
 type Drag = { id: string; el: HTMLElement; x0: number; y0: number; moved: boolean };
 
-const label = (t: PatternThing) => ('icon' in t ? t.icon : t.shape);
+const label = (t: PatternThing) => ('icon' in t ? (t.n ? `${t.n} ${t.icon}` : t.icon) : t.shape);
 function Thing({ t }: { t: PatternThing }) {
+  if ('icon' in t && t.n)
+    return (
+      <span className={`many-icons n${t.n}`}>
+        {Array.from({ length: t.n }, (_, i) => (
+          <ThingIcon key={i} kind={t.icon} />
+        ))}
+      </span>
+    );
   return 'icon' in t ? <ThingIcon kind={t.icon} /> : <Shape shape={t.shape} color={t.color} />;
 }
 

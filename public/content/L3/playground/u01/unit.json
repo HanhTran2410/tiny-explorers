@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "id": "L3-play-u01",
+  "level": 3,
+  "world": "playground",
+  "title": {
+    "en": "I Can Swing Higher Than My Brother",
+    "vi": "Tớ đánh đu cao hơn em trai"
+  },
+  "patterns": [
+    "I can swing higher than my little brother.",
+    "I can jump rope ten times!",
+    "I am first, Pip is second, and my brother is third."
+  ],
+  "vocab": [
+    "swing",
+    "higher than",
+    "little brother",
+    "jump rope",
+    "times",
+    "race",
+    "ready, set, go",
+    "first",
+    "second",
+    "third"
+  ],
+  "sticker": "higher",
+  "outro": {
+    "en": "Playing together is the most fun! Bye-bye!",
+    "vi": "Chơi cùng nhau là vui nhất! Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "Let's go to the playground with my little brother!",
+            "vi": "Mình cùng em trai tớ ra sân chơi nhé!"
+          }
+        },
+        {
+          "pose": "swing-higher",
+          "text": {
+            "en": "Who swings higher? I can swing higher than my little brother.",
+            "vi": "Ai đánh đu cao hơn? Tớ đánh đu cao hơn em trai tớ."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who swings higher?",
+                "vi": "Ai đánh đu cao hơn?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I can swing higher than my little brother.",
+                "vi": "Tớ đánh đu cao hơn em trai tớ."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "jump-rope",
+          "text": {
+            "en": "What can you do? I can jump rope. One, two, three ... ten times!",
+            "vi": "Momo làm được gì nào? Tớ nhảy dây được. Một, hai, ba ... mười lần!"
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What can you do?",
+                "vi": "Momo làm được gì nào?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I can jump rope. One, two, three ... ten times!",
+                "vi": "Tớ nhảy dây được. Một, hai, ba ... mười lần!"
+              }
+            }
+          ]
+        },
+        {
+          "pose": "race-run",
+          "text": {
+            "en": "Let's run a race! Ready, set, go! We run very fast.",
+            "vi": "Mình thi chạy nhé! Chuẩn bị, sẵn sàng, chạy! Bọn tớ chạy thật nhanh."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Let's run a race!",
+                "vi": "Mình thi chạy nhé!"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Ready, set, go! We run very fast.",
+                "vi": "Chuẩn bị, sẵn sàng, chạy! Bọn tớ chạy thật nhanh."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "podium",
+          "text": {
+            "en": "Who is first? I am first, Pip is second, and my brother is third.",
+            "vi": "Ai về nhất? Tớ về nhất, Pip về nhì, và em trai tớ về ba."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who is first?",
+                "vi": "Ai về nhất?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am first, Pip is second, and my brother is third.",
+                "vi": "Tớ về nhất, Pip về nhì, và em trai tớ về ba."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "clap",
+          "text": {
+            "en": "We all play together. We are all winners!",
+            "vi": "Tất cả cùng chơi với nhau. Ai cũng giỏi cả!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:ordinal",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "Who swings higher? I can swing higher than my little brother."
+          },
+          "options": [
+            "jump-rope",
+            "swing-higher",
+            "podium"
+          ],
+          "answerId": "swing-higher",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who swings higher?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I can swing higher than my little brother."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "Who is first? I am first, and Pip is second."
+          },
+          "options": [
+            "podium",
+            "race-run"
+          ],
+          "answerId": "podium",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "Who is first?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I am first, and Pip is second."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "How many times can you jump? I can jump rope ten times!"
+          },
+          "options": [
+            "swing-higher",
+            "jump-rope"
+          ],
+          "answerId": "jump-rope",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "How many times can you jump?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "I can jump rope ten times!"
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you say? Ready, set, go!"
+          },
+          "options": [
+            "race-run",
+            "podium",
+            "jump-rope"
+          ],
+          "answerId": "race-run",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you say?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "Ready, set, go!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grow",
+      "type": "pattern",
+      "skill": "math:pattern-grow",
+      "instruction": {
+        "en": "One, two, three ... What comes next? Put it in the box.",
+        "vi": "Một, hai, ba ... Tiếp theo là gì? Bé đặt vào ô trống nhé!"
+      },
+      "items": [
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "ball",
+              "n": 1
+            },
+            {
+              "id": "r2",
+              "icon": "ball",
+              "n": 2
+            },
+            {
+              "id": "r3",
+              "icon": "ball",
+              "n": 3
+            }
+          ],
+          "gap": 3,
+          "options": [
+            {
+              "id": "a",
+              "icon": "ball",
+              "n": 4
+            },
+            {
+              "id": "b",
+              "icon": "ball",
+              "n": 2
+            },
+            {
+              "id": "c",
+              "icon": "ball",
+              "n": 5
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "One, two, three, four balls! It grows by one.",
+            "vi": "Một, hai, ba, bốn quả bóng! Mỗi lần thêm một."
+          }
+        },
+        {
+          "row": [
+            {
+              "id": "r1",
+              "icon": "balloon-red",
+              "n": 1
+            },
+            {
+              "id": "r2",
+              "icon": "balloon-red",
+              "n": 2
+            },
+            {
+              "id": "r3",
+              "icon": "balloon-red",
+              "n": 4
+            }
+          ],
+          "gap": 2,
+          "options": [
+            {
+              "id": "a",
+              "icon": "balloon-red",
+              "n": 3
+            },
+            {
+              "id": "b",
+              "icon": "balloon-red",
+              "n": 1
+            },
+            {
+              "id": "c",
+              "icon": "balloon-red",
+              "n": 5
+            }
+          ],
+          "answerId": "a",
+          "conclusion": {
+            "en": "One, two, three, four balloons!",
+            "vi": "Một, hai, ba, bốn quả bóng bay!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:compare",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I can swing"
+            },
+            {
+              "id": "w1",
+              "text": "higher than"
+            },
+            {
+              "id": "w2",
+              "text": "my little brother."
+            }
+          ],
+          "sentence": {
+            "en": "I can swing higher than my little brother.",
+            "vi": "Tớ đánh đu cao hơn em trai tớ."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I am first,"
+            },
+            {
+              "id": "w1",
+              "text": "Pip is second,"
+            },
+            {
+              "id": "w2",
+              "text": "and my brother is third."
+            }
+          ],
+          "sentence": {
+            "en": "I am first, Pip is second, and my brother is third.",
+            "vi": "Tớ về nhất, Pip về nhì, và em trai tớ về ba."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "I can jump rope"
+            },
+            {
+              "id": "w1",
+              "text": "ten times!"
+            }
+          ],
+          "sentence": {
+            "en": "I can jump rope ten times!",
+            "vi": "Tớ nhảy dây được mười lần!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "I can swing higher than my brother.",
+          "vi": "Tớ đánh đu cao hơn em trai."
+        },
+        {
+          "en": "Ready, set, go!",
+          "vi": "Chuẩn bị, sẵn sàng, chạy!"
+        },
+        {
+          "en": "I am first, and Pip is second.",
+          "vi": "Tớ về nhất, và Pip về nhì."
+        }
+      ]
+    },
+    {
+      "id": "add",
+      "type": "count_tap",
+      "skill": "math:add-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "Five kids are on the slide. Four more kids come. How many kids now?",
+            "vi": "Có năm bạn ở cầu trượt. Thêm bốn bạn nữa đến. Giờ có mấy bạn nào?"
+          },
+          "object": "family",
+          "count": 9,
+          "options": [
+            8,
+            9,
+            10
+          ],
+          "conclusion": {
+            "en": "Five and four make nine!",
+            "vi": "Năm thêm bốn là chín!"
+          },
+          "plus": 4
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "type": "count_tap",
+      "skill": "math:take-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "There are seven kites in the sky. Two kites fall down! Tap them, then count what is left.",
+            "vi": "Trên trời có bảy con diều. Hai con rơi xuống! Bé chạm vào chúng, rồi đếm xem còn mấy con nào."
+          },
+          "object": "kite",
+          "count": 5,
+          "options": [
+            5,
+            6,
+            4
+          ],
+          "conclusion": {
+            "en": "Seven take away two is five.",
+            "vi": "Bảy bớt hai còn năm."
+          },
+          "minus": 2
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-20",
+      "items": [
+        {
+          "instruction": {
+            "en": "Momo jumps rope. Count the balls with Momo! Tap and count.",
+            "vi": "Momo nhảy dây. Bé đếm bóng cùng Momo nhé! Chạm và đếm nào."
+          },
+          "object": "soccer",
+          "count": 20,
+          "options": [
+            19,
+            20,
+            18
+          ],
+          "conclusion": {
+            "en": "Twenty! Wow, twenty balls!",
+            "vi": "Hai mươi! Oa, hai mươi quả bóng!"
+          }
+        }
+      ]
+    }
+  ]
+}
