@@ -10,6 +10,7 @@ import { OwnIcon } from '../art/Whose';
 import { SnailIcon } from '../art/Rainbow';
 import { BugIcon } from '../art/Bugs';
 import { FeelIcon } from '../art/Feelings';
+import { ZooIcon } from '../art/Zoo';
 import { BoneIcon } from '../art/Feed';
 import { MealIcon } from '../art/Meals';
 import { CrabIcon } from '../art/Habitat';
@@ -98,6 +99,7 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
       return <MealIcon kind={kind} className="" />;
     case 'butterfly':
     case 'bee':
+    case 'leaf':
       return <GardenIcon kind={kind} />;
     case 'carrot':
     case 'helmet':
@@ -123,6 +125,10 @@ function Thing({ kind, n }: { kind: CountObject; n: number }) {
       return <OwnIcon kind="baby-bottle" className="" />;
     case 'sailboat':
       return <TransportIcon kind="sailboat" className="" />;
+    case 'turtle':
+    case 'rabbit':
+    case 'mouse':
+      return <ZooIcon kind={kind} className="" />;
     case 'block':
       return <FeelIcon kind="block" n={n} className="" />;
     case 'ice-cream':

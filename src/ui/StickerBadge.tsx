@@ -34,6 +34,8 @@ const STICKERS: Record<string, { pic: Pic; bg: string; name: Say }> = {
   'bedtime': { pic: 'grandma-story', bg: '#e9e4fb', name: { en: 'My grandma reads me a story every night.', vi: 'Bà đọc truyện cho tớ mỗi tối.' } },
   'left-right': { pic: 'lr-tidy', bg: '#fff4e0', name: { en: 'My teddy is on the left, and my ball is on the right.', vi: 'Gấu bông ở bên trái, quả bóng ở bên phải.' } },
   'please': { pic: 'ask-rice', bg: '#fff0d6', name: { en: 'Can I have some more rice, please?', vi: 'Cho con thêm cơm được không ạ?' } },
+  'seasons': { pic: 'season-autumn', bg: '#fff0d9', name: { en: 'In autumn, the leaves fall from the trees.', vi: 'Mùa thu, lá rơi khỏi cây.' } },
+  'turtle-race': { pic: 'turtle-wins', bg: '#fff4d6', name: { en: 'The turtle is slow, but he wins the race!', vi: 'Rùa chậm, nhưng rùa thắng cuộc đua!' } },
   'feel-better': { pic: 'take-medicine', bg: '#f3fbea', name: { en: 'I take my medicine, and now I feel better!', vi: 'Tớ uống thuốc, và giờ tớ khỏe hơn rồi!' } },
   'take-turns': { pic: 'my-turn', bg: '#e3f3ff', name: { en: 'It is my turn. Whee!', vi: 'Đến lượt tớ rồi. Vèo!' } },
   'school-day': { pic: 'class-sing', bg: '#fff3dc', name: { en: 'At school, we sing songs together.', vi: 'Ở trường, bọn tớ cùng hát.' } },

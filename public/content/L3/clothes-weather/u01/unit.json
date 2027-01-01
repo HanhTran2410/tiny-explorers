@@ -1,0 +1,566 @@
+{
+  "schemaVersion": 1,
+  "id": "L3-weather-u01",
+  "level": 3,
+  "world": "clothes-weather",
+  "title": {
+    "en": "The Four Seasons",
+    "vi": "Bốn mùa"
+  },
+  "patterns": [
+    "In spring, the flowers bloom and the birds sing.",
+    "In summer, it is hot, so we go swimming.",
+    "In autumn, the leaves fall from the trees.",
+    "In winter, it is cold, so I wear my coat."
+  ],
+  "vocab": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter",
+    "season",
+    "bloom",
+    "hot",
+    "cold",
+    "leaves",
+    "fall",
+    "coat",
+    "scarf"
+  ],
+  "sticker": "seasons",
+  "outro": {
+    "en": "Spring, summer, autumn, winter. I love every season! Bye-bye!",
+    "vi": "Xuân, hạ, thu, đông. Mùa nào tớ cũng thích! Tạm biệt nhé!"
+  },
+  "activities": [
+    {
+      "id": "story",
+      "type": "story",
+      "skill": "listening",
+      "pages": [
+        {
+          "pose": "wave",
+          "text": {
+            "en": "There are four seasons in a year. Let's look at my tree!",
+            "vi": "Một năm có bốn mùa. Mình cùng ngắm cái cây của tớ nhé!"
+          }
+        },
+        {
+          "pose": "season-spring",
+          "text": {
+            "en": "What happens in spring? In spring, the flowers bloom and the birds sing.",
+            "vi": "Mùa xuân thì sao? Mùa xuân, hoa nở và chim hót."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What happens in spring?",
+                "vi": "Mùa xuân thì sao?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In spring, the flowers bloom and the birds sing.",
+                "vi": "Mùa xuân, hoa nở và chim hót."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "season-summer",
+          "text": {
+            "en": "What do you do in summer? In summer, it is hot, so we go swimming.",
+            "vi": "Mùa hè Momo làm gì? Mùa hè trời nóng, nên chúng tớ đi bơi."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do in summer?",
+                "vi": "Mùa hè Momo làm gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In summer, it is hot, so we go swimming.",
+                "vi": "Mùa hè trời nóng, nên chúng tớ đi bơi."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "season-autumn",
+          "text": {
+            "en": "What happens in autumn? In autumn, the leaves turn orange and fall from the trees.",
+            "vi": "Mùa thu thì sao? Mùa thu, lá chuyển màu cam và rơi khỏi cây."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What happens in autumn?",
+                "vi": "Mùa thu thì sao?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In autumn, the leaves turn orange and fall from the trees.",
+                "vi": "Mùa thu, lá chuyển màu cam và rơi khỏi cây."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "season-winter",
+          "text": {
+            "en": "What do you wear in winter? In winter, it is cold, so I wear my coat and scarf.",
+            "vi": "Mùa đông Momo mặc gì? Mùa đông trời lạnh, nên tớ mặc áo khoác và quàng khăn."
+          },
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you wear in winter?",
+                "vi": "Mùa đông Momo mặc gì?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In winter, it is cold, so I wear my coat and scarf.",
+                "vi": "Mùa đông trời lạnh, nên tớ mặc áo khoác và quàng khăn."
+              }
+            }
+          ]
+        },
+        {
+          "pose": "happy",
+          "text": {
+            "en": "Then spring comes again, and the flowers bloom again!",
+            "vi": "Rồi mùa xuân lại đến, và hoa lại nở!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "type": "listen_pick",
+      "skill": "listening:seasons",
+      "instruction": {
+        "en": "Listen and tap the right picture.",
+        "vi": "Bé nghe và chạm vào tranh đúng nhé!"
+      },
+      "items": [
+        {
+          "prompt": {
+            "en": "What happens in autumn? In autumn, the leaves fall from the trees."
+          },
+          "options": [
+            "season-spring",
+            "season-autumn",
+            "season-winter"
+          ],
+          "answerId": "season-autumn",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What happens in autumn?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In autumn, the leaves fall from the trees."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you wear in winter? In winter, it is cold, so I wear my coat."
+          },
+          "options": [
+            "season-winter",
+            "season-summer"
+          ],
+          "answerId": "season-winter",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you wear in winter?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In winter, it is cold, so I wear my coat."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What happens in spring? In spring, the flowers bloom and the birds sing."
+          },
+          "options": [
+            "season-autumn",
+            "season-summer",
+            "season-spring"
+          ],
+          "answerId": "season-spring",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What happens in spring?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In spring, the flowers bloom and the birds sing."
+              }
+            }
+          ]
+        },
+        {
+          "prompt": {
+            "en": "What do you do in summer? In summer, it is hot, so we go swimming."
+          },
+          "options": [
+            "season-summer",
+            "season-winter"
+          ],
+          "answerId": "season-summer",
+          "lines": [
+            {
+              "who": "pip",
+              "text": {
+                "en": "What do you do in summer?"
+              }
+            },
+            {
+              "who": "momo",
+              "text": {
+                "en": "In summer, it is hot, so we go swimming."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "type": "sentence_build",
+      "skill": "logic:season-order",
+      "instruction": {
+        "en": "Which season comes next? Tap the pictures in order.",
+        "vi": "Mùa nào đến tiếp theo? Bé chạm các tranh theo thứ tự nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "spring",
+              "pic": "season-spring"
+            },
+            {
+              "id": "p1",
+              "text": "summer",
+              "pic": "season-summer"
+            },
+            {
+              "id": "p2",
+              "text": "autumn",
+              "pic": "season-autumn"
+            },
+            {
+              "id": "p3",
+              "text": "winter",
+              "pic": "season-winter"
+            }
+          ],
+          "sentence": {
+            "en": "Spring, summer, autumn, winter!",
+            "vi": "Xuân, hạ, thu, đông!"
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "p0",
+              "text": "autumn",
+              "pic": "season-autumn"
+            },
+            {
+              "id": "p1",
+              "text": "winter",
+              "pic": "season-winter"
+            },
+            {
+              "id": "p2",
+              "text": "spring",
+              "pic": "season-spring"
+            }
+          ],
+          "sentence": {
+            "en": "After autumn comes winter, and then spring.",
+            "vi": "Sau mùa thu là mùa đông, rồi đến mùa xuân."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "type": "sort",
+      "skill": "math:sort-2",
+      "instruction": {
+        "en": "Hot or cold? Put each thing with the right season.",
+        "vi": "Nóng hay lạnh? Bé đặt mỗi đồ vào đúng mùa nhé!"
+      },
+      "groups": [
+        {
+          "id": "summer",
+          "icon": "sun",
+          "label": {
+            "en": "summer",
+            "vi": "mùa hè"
+          }
+        },
+        {
+          "id": "winter",
+          "icon": "snow",
+          "label": {
+            "en": "winter",
+            "vi": "mùa đông"
+          }
+        }
+      ],
+      "items": [
+        {
+          "id": "s1",
+          "icon": "sunglasses",
+          "group": "summer"
+        },
+        {
+          "id": "s2",
+          "icon": "hat",
+          "group": "summer"
+        },
+        {
+          "id": "s3",
+          "icon": "ice-cream",
+          "group": "summer"
+        },
+        {
+          "id": "s4",
+          "icon": "juice",
+          "group": "summer"
+        },
+        {
+          "id": "w1",
+          "icon": "coat",
+          "group": "winter"
+        },
+        {
+          "id": "w2",
+          "icon": "scarf",
+          "group": "winter"
+        },
+        {
+          "id": "w3",
+          "icon": "sock",
+          "group": "winter"
+        },
+        {
+          "id": "w4",
+          "icon": "boots",
+          "group": "winter"
+        }
+      ],
+      "conclusion": {
+        "en": "Sunglasses, a hat, ice cream and juice for hot summer. A coat, a scarf, socks and boots for cold winter.",
+        "vi": "Kính râm, mũ, kem và nước cam cho mùa hè nóng. Áo khoác, khăn, tất và ủng cho mùa đông lạnh."
+      }
+    },
+    {
+      "id": "build",
+      "type": "sentence_build",
+      "skill": "grammar:so",
+      "instruction": {
+        "en": "Tap the cards in order to make the sentence.",
+        "vi": "Bé chạm các thẻ theo thứ tự để ghép thành câu nhé!"
+      },
+      "items": [
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "In winter,"
+            },
+            {
+              "id": "w1",
+              "text": "it is cold,"
+            },
+            {
+              "id": "w2",
+              "text": "so I wear"
+            },
+            {
+              "id": "w3",
+              "text": "my coat."
+            }
+          ],
+          "sentence": {
+            "en": "In winter, it is cold, so I wear my coat.",
+            "vi": "Mùa đông trời lạnh, nên tớ mặc áo khoác."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "In autumn,"
+            },
+            {
+              "id": "w1",
+              "text": "the leaves fall"
+            },
+            {
+              "id": "w2",
+              "text": "from the trees."
+            }
+          ],
+          "sentence": {
+            "en": "In autumn, the leaves fall from the trees.",
+            "vi": "Mùa thu, lá rơi khỏi cây."
+          }
+        },
+        {
+          "cards": [
+            {
+              "id": "w0",
+              "text": "In summer,"
+            },
+            {
+              "id": "w1",
+              "text": "it is hot,"
+            },
+            {
+              "id": "w2",
+              "text": "so we go swimming."
+            }
+          ],
+          "sentence": {
+            "en": "In summer, it is hot, so we go swimming.",
+            "vi": "Mùa hè trời nóng, nên chúng tớ đi bơi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "say",
+      "type": "say_it",
+      "skill": "speaking",
+      "instruction": {
+        "en": "Listen and say it with Momo.",
+        "vi": "Bé nghe rồi nói theo Momo nhé!"
+      },
+      "lines": [
+        {
+          "en": "In spring, the flowers bloom.",
+          "vi": "Mùa xuân, hoa nở."
+        },
+        {
+          "en": "In summer, it is hot, so we go swimming.",
+          "vi": "Mùa hè trời nóng, nên chúng tớ đi bơi."
+        },
+        {
+          "en": "In winter, it is cold, so I wear my coat.",
+          "vi": "Mùa đông trời lạnh, nên tớ mặc áo khoác."
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "type": "count_tap",
+      "skill": "math:take-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "There are nine leaves on the tree. Four leaves fall down! Tap them, then count what is left.",
+            "vi": "Trên cây có chín chiếc lá. Bốn chiếc rơi xuống! Bé chạm vào chúng, rồi đếm xem còn mấy chiếc nào."
+          },
+          "object": "leaf",
+          "count": 5,
+          "options": [
+            5,
+            4,
+            6
+          ],
+          "conclusion": {
+            "en": "Nine take away four is five.",
+            "vi": "Chín bớt bốn còn năm."
+          },
+          "minus": 4
+        }
+      ]
+    },
+    {
+      "id": "add",
+      "type": "count_tap",
+      "skill": "math:add-10",
+      "items": [
+        {
+          "instruction": {
+            "en": "Three butterflies in spring. Four more come. How many butterflies?",
+            "vi": "Mùa xuân có ba con bướm. Thêm bốn con nữa bay đến. Có mấy con bướm nào?"
+          },
+          "object": "butterfly",
+          "count": 7,
+          "options": [
+            6,
+            7,
+            8
+          ],
+          "conclusion": {
+            "en": "Three and four make seven!",
+            "vi": "Ba thêm bốn là bảy!"
+          },
+          "plus": 4
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "type": "count_tap",
+      "skill": "math:count-20",
+      "items": [
+        {
+          "instruction": {
+            "en": "So many flowers in spring! Tap and count.",
+            "vi": "Mùa xuân có thật nhiều hoa! Bé chạm và đếm nhé."
+          },
+          "object": "flower",
+          "count": 14,
+          "options": [
+            13,
+            14,
+            15
+          ],
+          "conclusion": {
+            "en": "Fourteen flowers!",
+            "vi": "Mười bốn bông hoa!"
+          }
+        }
+      ]
+    }
+  ]
+}

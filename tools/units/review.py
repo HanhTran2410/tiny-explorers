@@ -62,6 +62,17 @@ def review_unit(level, n, no, lessons):
         acts.append({'id': 'count', 'type': 'count_tap', 'skill': act(units[-1], 'count')['skill'] if act(units[-1], 'count') else 'math:count',
                      'items': [counts[1 % len(counts)], counts[-1]] if len(counts) > 1 else counts})
 
+    # Level 3 sums: one adding and one taking-away item from the lessons, when they have them.
+    sums = []
+    for kind in ('plus', 'minus'):
+        for u in units:
+            item = next((copy.deepcopy(i) for a in u['activities'] if a['type'] == 'count_tap' for i in a['items'] if kind in i), None)
+            if item:
+                sums.append(item)
+                break
+    if sums:
+        acts.append({'id': 'sums', 'type': 'count_tap', 'skill': 'math:add-10', 'items': sums})
+
     uid = f'L{level}-review-r{n}'
     pats = [u['patterns'][0] for u in units if u.get('patterns')]
     vocab = sorted({v for u in units for v in u.get('vocab', [])})[:16]

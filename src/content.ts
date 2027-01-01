@@ -111,13 +111,16 @@ export type WeatherThing = 'hat' | 'umbrella' | 'boots' | 'coat' | 'scarf' | 'su
 export type BedtimePicId = 'put-pajamas' | 'grandma-story' | 'good-night';
 export type LRPicId = 'lr-teddy-ball' | 'lr-ball-teddy' | 'lr-book-car' | 'lr-car-book' | 'lr-tidy';
 export type DinnerPicId = 'ask-rice' | 'ask-water' | 'ask-bread' | 'ask-juice' | 'family-dinner';
-export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId | DoingPicId | SizePicId | GoPicId | PlayWithPicId | MoonPicId | CarePicId | HabitatPicId | MealPicId | TrafficPicId | ColorPicId | ShapePicId | FeedPicId | ToyPicId | SeePicId | TetPicId | ChorePicId | HousePicId | ClothesPicId | SharePicId | HidePicId | DayPicId | XmasPicId | HealthPicId | SaladPicId | WhosePicId | TablePicId | RainbowPicId | SchoolDayPicId | TurnPicId | BugPicId | BirthdayPicId | SickPicId | FeelPicId | BedtimePicId | LRPicId | DinnerPicId;
+export type SeasonPicId = 'season-spring' | 'season-summer' | 'season-autumn' | 'season-winter';
+export type ZooThing = 'turtle' | 'rabbit' | 'elephant' | 'mouse' | 'giraffe';
+export type ZooPicId = 'rabbit-fast' | 'turtle-slow' | 'rabbit-nap' | 'turtle-wins' | 'elephant-mouse' | 'zoo-mouse' | 'zoo-rabbit' | 'zoo-turtle' | 'zoo-elephant' | 'zoo-giraffe';
+export type Pic = Pose | FamilyMember | 'family' | HomePicId | FoodPicId | WeatherPicId | SchoolPicId | AnimalPicId | VehiclePicId | PlayPicId | GardenPicId | JobPicId | PartyPicId | RoomPicId | LikePicId | GroupPicId | DoingPicId | SizePicId | GoPicId | PlayWithPicId | MoonPicId | CarePicId | HabitatPicId | MealPicId | TrafficPicId | ColorPicId | ShapePicId | FeedPicId | ToyPicId | SeePicId | TetPicId | ChorePicId | HousePicId | ClothesPicId | SharePicId | HidePicId | DayPicId | XmasPicId | HealthPicId | SaladPicId | WhosePicId | TablePicId | RainbowPicId | SchoolDayPicId | TurnPicId | BugPicId | BirthdayPicId | SickPicId | FeelPicId | BedtimePicId | LRPicId | DinnerPicId | SeasonPicId | ZooPicId;
 export type BodyPart = 'eyes' | 'ears' | 'hands' | 'feet' | 'nose' | 'mouth';
 export type ShapeKind = 'circle' | 'square' | 'triangle' | 'star' | 'heart';
 export type ShapeItem = { id: string; shape: ShapeKind; color: string; size?: 'big' | 'small' };
 export type IconItem = { id: string; icon: ThingIconKind };
 export type PatternThing = ShapeItem | IconItem;
-export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy' | 'orange' | 'banana' | 'umbrella' | 'boot' | 'pencil' | 'book' | 'duck' | 'fish' | 'cat' | 'dog' | 'bird' | 'car' | 'bike' | 'kite' | 'soccer' | 'butterfly' | 'bee' | 'carrot' | 'helmet' | 'candle' | 'gift' | 'lantern' | 'mooncake' | 'toothbrush' | 'rubber-duck' | 'crab' | 'rice' | 'juice' | 'bone' | 'envelope' | 'cup' | 'toy' | 'sock' | 'shoe' | 'crayon' | 'star' | 'bandage' | 'pan' | 'bauble' | 'candy' | 'sailboat' | 'baby-bottle' | 'snail' | 'caterpillar' | 'ladybug' | 'block' | 'ice-cream';
+export type CountObject = 'eye' | 'balloon' | 'apple' | 'flower' | 'heart' | 'family' | 'ball' | 'teddy' | 'orange' | 'banana' | 'umbrella' | 'boot' | 'pencil' | 'book' | 'duck' | 'fish' | 'cat' | 'dog' | 'bird' | 'car' | 'bike' | 'kite' | 'soccer' | 'butterfly' | 'bee' | 'carrot' | 'helmet' | 'candle' | 'gift' | 'lantern' | 'mooncake' | 'toothbrush' | 'rubber-duck' | 'crab' | 'rice' | 'juice' | 'bone' | 'envelope' | 'cup' | 'toy' | 'sock' | 'shoe' | 'crayon' | 'star' | 'bandage' | 'pan' | 'bauble' | 'candy' | 'sailboat' | 'baby-bottle' | 'snail' | 'caterpillar' | 'ladybug' | 'block' | 'ice-cream' | 'leaf' | 'turtle' | 'rabbit' | 'mouse';
 
 type Base = { id: string; skill: string };
 export type DialogueLine = { who: 'momo' | 'pip' | 'mom'; text: Say };
@@ -181,7 +184,7 @@ export type FindItActivity = Base & {
 };
 /** A word card: the words, and a small picture for nouns. */
 /** A small picture on a word card, a thing to sort, or a sort group: a toy, furniture, a food, or a fruit bowl / vegetable basket. */
-export type ThingIconKind = RoomThing | RoomFurniture | 'shelf' | FoodKind | 'bowl' | 'basket' | WeatherThing | HabitatThing | MealThing | TrafficThing | PaintThing | HouseThing | ClothesThing | ShareThing | DayThing | ToolThing | XmasThing | HealthThing | TransportThing | OwnThing | BugThing | BirthdayThing | FeelThing;
+export type ThingIconKind = RoomThing | RoomFurniture | 'shelf' | FoodKind | 'bowl' | 'basket' | WeatherThing | HabitatThing | MealThing | TrafficThing | PaintThing | HouseThing | ClothesThing | ShareThing | DayThing | ToolThing | XmasThing | HealthThing | TransportThing | OwnThing | BugThing | BirthdayThing | FeelThing | ZooThing;
 /** pic: a picture card, for putting pictures in order (seed, sprout, flower); its text is read when it is placed. */
 export type WordCard = { id: string; text: string; icon?: ThingIconKind; pic?: Pic };
 /** Level 2: tap (or drag) the cards in order to build the sentence. Cards are listed in the right order. */

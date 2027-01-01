@@ -1,4 +1,4 @@
-import type { DinnerPicId, LRPicId, BedtimePicId, FeelPicId, SickPicId, BirthdayPicId, BugPicId, TurnPicId, SchoolDayPicId, RainbowPicId, TablePicId, WhosePicId, SaladPicId, HealthPicId, XmasPicId, DayPicId, HidePicId, SharePicId, ClothesPicId, HousePicId, ChorePicId, TetPicId, SeePicId, ToyPicId, FeedPicId, ShapePicId, ColorPicId, TrafficPicId, MealPicId, HabitatPicId, CarePicId, MoonPicId, PlayWithPicId, GoPicId, AnimalPicId, BodyPart, FamilyMember, DoingPicId, FoodPicId, GardenPicId, GroupPicId, LikePicId, SizePicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
+import type { ZooPicId, SeasonPicId, DinnerPicId, LRPicId, BedtimePicId, FeelPicId, SickPicId, BirthdayPicId, BugPicId, TurnPicId, SchoolDayPicId, RainbowPicId, TablePicId, WhosePicId, SaladPicId, HealthPicId, XmasPicId, DayPicId, HidePicId, SharePicId, ClothesPicId, HousePicId, ChorePicId, TetPicId, SeePicId, ToyPicId, FeedPicId, ShapePicId, ColorPicId, TrafficPicId, MealPicId, HabitatPicId, CarePicId, MoonPicId, PlayWithPicId, GoPicId, AnimalPicId, BodyPart, FamilyMember, DoingPicId, FoodPicId, GardenPicId, GroupPicId, LikePicId, SizePicId, HomePicId, JobPicId, PartyPicId, Pic, RoomPicId, PlayPicId, Pose, SchoolPicId, VehiclePicId, WeatherPicId } from '../content';
 import { AnimalPic, GroupPic } from './Animals';
 import { RoomPic } from './Bedroom';
 import { DoingPic } from './Doing';
@@ -31,6 +31,8 @@ import { TurnPic } from './Turns';
 import { BugPic } from './Bugs';
 import { BirthdayPic } from './Birthday';
 import { SickPic } from './Sick';
+import { ZooPic } from './Zoo';
+import { SeasonPic } from './Seasons';
 import { DinnerPic } from './Dinner';
 import { LRPic } from './LeftRight';
 import { BedtimePic } from './Bedtime';
@@ -98,6 +100,8 @@ export function Picture({ pic, highlight = null, className = '' }: { pic: Pic; h
   if (pic === 'put-pajamas' || pic === 'grandma-story' || pic === 'good-night') return <BedtimePic id={pic as BedtimePicId} className={className} />;
   if (pic === 'lr-teddy-ball' || pic === 'lr-ball-teddy' || pic === 'lr-book-car' || pic === 'lr-car-book' || pic === 'lr-tidy') return <LRPic id={pic as LRPicId} className={className} />;
   if (pic === 'ask-rice' || pic === 'ask-water' || pic === 'ask-bread' || pic === 'ask-juice' || pic === 'family-dinner') return <DinnerPic id={pic as DinnerPicId} className={className} />;
+  if (pic === 'season-spring' || pic === 'season-summer' || pic === 'season-autumn' || pic === 'season-winter') return <SeasonPic id={pic as SeasonPicId} className={className} />;
+  if (pic === 'rabbit-fast' || pic === 'turtle-slow' || pic === 'rabbit-nap' || pic === 'turtle-wins' || pic === 'elephant-mouse' || pic === 'zoo-mouse' || pic === 'zoo-rabbit' || pic === 'zoo-turtle' || pic === 'zoo-elephant' || pic === 'zoo-giraffe') return <ZooPic id={pic as ZooPicId} className={className} />;
   if (pic === 'have-cold' || pic === 'tummy-ache' || pic === 'take-medicine' || pic === 'rest-bed') return <SickPic id={pic as SickPicId} className={className} />;
   if (pic === 'puddle-jump' || pic === 'see-rainbow' || pic === 'snail-leaf') return <RainbowPic id={pic as RainbowPicId} className={className} />;
   if (/^table-(cup|plate|apple)-\d$/.test(pic)) return <TablePic id={pic as TablePicId} className={className} />;

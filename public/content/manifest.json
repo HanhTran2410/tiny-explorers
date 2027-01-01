@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2027.01.01-14",
+  "contentVersion": "2027.01.01-16",
   "units": [
     {
       "id": "L1-body-u01",
@@ -814,6 +814,40 @@
       },
       "path": "content/L3/yummy-food/u01/unit.json",
       "sticker": "please"
+    },
+    {
+      "id": "L3-weather-u01",
+      "level": 3,
+      "world": "clothes-weather",
+      "title": {
+        "en": "The Four Seasons",
+        "vi": "Bốn mùa"
+      },
+      "path": "content/L3/clothes-weather/u01/unit.json",
+      "sticker": "seasons"
+    },
+    {
+      "id": "L3-review-r1",
+      "level": 3,
+      "world": "review",
+      "title": {
+        "en": "Review Time 12",
+        "vi": "Ôn tập 12"
+      },
+      "path": "content/L3/review/r1/unit.json",
+      "sticker": "review-3-1",
+      "review": true
+    },
+    {
+      "id": "L3-animals-u01",
+      "level": 3,
+      "world": "animals",
+      "title": {
+        "en": "The Turtle Is Slow, but the Rabbit Is Fast",
+        "vi": "Rùa chậm, còn thỏ nhanh"
+      },
+      "path": "content/L3/animals/u01/unit.json",
+      "sticker": "turtle-race"
     }
   ],
   "comingSoon": []
